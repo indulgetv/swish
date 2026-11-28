@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:55:39Z",
+ "generatedAt": "2026-11-28T22:00:40Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -92,10 +92,10 @@
  },
  "clv": {
   "leans": {
-   "n": 344,
+   "n": 347,
    "ourWay": 84,
-   "against": 161,
-   "avg": -0.0212
+   "against": 164,
+   "avg": -0.0213
   },
   "strong": {
    "n": 0,
@@ -104,10 +104,10 @@
    "avg": null
   },
   "noLean": {
-   "n": 536,
-   "ourWay": 169,
-   "against": 216,
-   "avg": -0.0058
+   "n": 553,
+   "ourWay": 178,
+   "against": 220,
+   "avg": -0.0055
   },
   "over": {
    "n": 139,
@@ -116,9 +116,9 @@
    "avg": -0.0033
   },
   "under": {
-   "n": 205,
+   "n": 208,
    "ourWay": 45,
-   "against": 115,
+   "against": 118,
    "avg": -0.0334
   },
   "onHold": {
@@ -128,23 +128,23 @@
    "avg": -0.0142
   },
   "clear": {
-   "n": 272,
+   "n": 275,
    "ourWay": 66,
-   "against": 129,
-   "avg": -0.0231
+   "against": 132,
+   "avg": -0.0232
   },
   "byMarket": {
    "PTS": {
-    "n": 172,
+    "n": 174,
     "ourWay": 44,
-    "against": 85,
-    "avg": -0.0229
+    "against": 87,
+    "avg": -0.023
    },
    "REB": {
-    "n": 122,
+    "n": 123,
     "ourWay": 30,
-    "against": 54,
-    "avg": -0.0157
+    "against": 55,
+    "avg": -0.0159
    },
    "AST": {
     "n": 50,
@@ -165,7 +165,7 @@
     "avg": null
    }
   },
-  "lineMoved": 82,
+  "lineMoved": 83,
   "tol": 0.005
  },
  "byMarket": {
@@ -1772,7 +1772,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1798,7 +1798,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1824,7 +1824,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1850,7 +1850,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
