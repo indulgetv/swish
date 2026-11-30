@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-11-30T01:29:23Z",
+ "generatedAt": "2026-11-30T01:31:05Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
   "saved": 5989,
-  "graded": 5846,
+  "graded": 5850,
   "void": 18,
-  "pending": 125
+  "pending": 121
  },
  "strong": {
   "n": 31,
@@ -31,30 +31,30 @@
   "avgPrice": 1.895
  },
  "all": {
-  "n": 5846,
-  "wins": 2932,
+  "n": 5850,
+  "wins": 2936,
   "losses": 2914,
   "pushes": 0,
-  "hitRate": 0.5015,
-  "profit": -3289.56,
-  "roi": -0.0563,
+  "hitRate": 0.5019,
+  "profit": -3256.3,
+  "roi": -0.0557,
   "avgPrice": 1.895
  },
  "accuracy": {
-  "n": 5846,
-  "brierMarket": 0.24784,
-  "brierSwish": 0.24819,
-  "brierModel": 0.25463,
+  "n": 5850,
+  "brierMarket": 0.24783,
+  "brierSwish": 0.24818,
+  "brierModel": 0.25459,
   "skillSwish": -0.0014,
-  "skillModel": -0.0274
+  "skillModel": -0.0273
  },
  "calibration": [
   {
    "from": 0.5,
    "to": 0.53,
-   "n": 1980,
+   "n": 1983,
    "predicted": 0.5145,
-   "actual": 0.5157
+   "actual": 0.5164
   },
   {
    "from": 0.53,
@@ -86,7 +86,7 @@
   }
  ],
  "projection": {
-  "n": 5846,
+  "n": 5850,
   "maeSwish": 3.575,
   "maeLine": 3.473
  },
@@ -1259,9 +1259,9 @@
    "slate": "2026-11-29",
    "saved": 250,
    "games": 10,
-   "graded": 125,
+   "graded": 129,
    "void": 0,
-   "pending": 125,
+   "pending": 121,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1299,13 +1299,13 @@
    "predicted": 0.4998
   },
   "allOvers": {
-   "n": 5846,
+   "n": 5850,
    "wins": 2806,
-   "losses": 3040,
+   "losses": 3044,
    "pushes": 0,
-   "hitRate": 0.48,
-   "profit": -5555.74,
-   "roi": -0.095,
+   "hitRate": 0.4797,
+   "profit": -5595.74,
+   "roi": -0.0957,
    "avgPrice": 1.899,
    "predicted": 0.4954
   },
@@ -1395,7 +1395,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1421,7 +1421,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1447,7 +1447,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
