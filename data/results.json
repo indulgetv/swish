@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-11-30T23:00:35Z",
+ "generatedAt": "2026-11-30T23:05:35Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 6110,
+  "saved": 6106,
   "graded": 5971,
   "void": 18,
-  "pending": 121
+  "pending": 117
  },
  "strong": {
   "n": 31,
@@ -1287,11 +1287,11 @@
   },
   {
    "slate": "2026-11-30",
-   "saved": 121,
+   "saved": 117,
    "games": 7,
    "graded": 0,
    "void": 0,
-   "pending": 121,
+   "pending": 117,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1830,6 +1830,35 @@
    "value": false,
    "verdict": "slight",
    "flags": [],
+   "actual": null,
+   "result": null,
+   "profit": null,
+   "backfilled": false,
+   "locked": null,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
+  {
+   "slate": "2026-11-30",
+   "game": "401910062",
+   "away": "DEN",
+   "home": "DET",
+   "tipoff": "2026-12-01T00:00Z",
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "market": "PTS",
+   "line": 11.5,
+   "side": "over",
+   "price": -128,
+   "projection": 14.692,
+   "modelP": 0.54065,
+   "mktP": 0.52893,
+   "edge": 0.01172,
+   "value": false,
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3469,34 +3498,6 @@
    "actual": 14,
    "result": "win",
    "profit": 9.09,
-   "backfilled": false,
-   "locked": true,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-11-27",
-   "game": "401909332",
-   "away": "DAL",
-   "home": "PHX",
-   "tipoff": "2026-11-28T02:00Z",
-   "player": "Daniel Gafford",
-   "team": "DAL",
-   "market": "REB",
-   "line": 6.5,
-   "side": "under",
-   "price": -102,
-   "projection": 5.797,
-   "modelP": 0.48502,
-   "mktP": 0.47268,
-   "edge": 0.01234,
-   "value": false,
-   "verdict": "check",
-   "flags": [
-    "injury_after_line"
-   ],
-   "actual": 8,
-   "result": "loss",
-   "profit": -10.0,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
