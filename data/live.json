@@ -1,11 +1,11 @@
 {
  "meta": {
   "slateDate": "2026-11-30",
-  "mode": "light",
+  "mode": "odds",
   "errors": [],
   "lastFullAt": "2026-11-30T14:00:31Z",
   "season": 2027,
-  "writtenAt": "2026-11-30T22:50:36Z"
+  "writtenAt": "2026-11-30T22:55:36Z"
  },
  "games": [
   {
@@ -244677,7 +244677,7 @@
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-11-30T22:50:35Z",
+   "fetchedAt": "2026-11-30T22:55:35Z",
    "ok": true,
    "count": 7
   },
@@ -244702,7 +244702,7 @@
   },
   "odds": {
    "source": "The Odds API (US books = reference only; UK game lines)",
-   "fetchedAt": "2026-11-30T21:25:35Z",
+   "fetchedAt": "2026-11-30T22:55:36Z",
    "ok": true,
    "creditsUsed": 0,
    "creditsRemaining": 3,
@@ -244762,6 +244762,16 @@
      "game": "401910067",
      "for": [
       "Zach LaVine"
+     ]
+    },
+    {
+     "at": "2026-11-30T22:55:36Z",
+     "window": "reprice",
+     "games": [],
+     "credits": 0,
+     "game": "401910062",
+     "for": [
+      "Jamal Murray"
      ]
     }
    ],
