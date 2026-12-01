@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:12:23Z",
+ "generatedAt": "2026-12-01T22:17:24Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -1659,8 +1659,10 @@
    "mktP": 0.50416,
    "edge": 0.01345,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1685,8 +1687,10 @@
    "mktP": 0.51941,
    "edge": 0.01161,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
