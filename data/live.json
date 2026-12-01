@@ -1,96 +1,140 @@
 {
  "meta": {
-  "slateDate": "2026-11-30",
+  "slateDate": "2026-12-01",
   "mode": "light",
   "errors": [],
   "lastFullAt": "2026-11-30T14:00:31Z",
   "season": 2027,
-  "writtenAt": "2026-12-01T04:55:49Z"
+  "writtenAt": "2026-12-01T05:00:50Z"
  },
  "games": [
   {
-   "id": "401910061",
-   "away": "WAS",
-   "home": "CHA",
-   "tipoff": "2026-12-01T00:00Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "103",
-   "homeScore": "115",
-   "espnLine": null
-  },
-  {
-   "id": "401910062",
-   "away": "DEN",
-   "home": "DET",
-   "tipoff": "2026-12-01T00:00Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "99",
-   "homeScore": "112",
-   "espnLine": null
-  },
-  {
-   "id": "401910063",
-   "away": "OKC",
-   "home": "BKN",
-   "tipoff": "2026-12-01T00:30Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "109",
-   "homeScore": "101",
-   "espnLine": null
-  },
-  {
-   "id": "401910064",
-   "away": "LAL",
-   "home": "HOU",
-   "tipoff": "2026-12-01T00:30Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "105",
-   "homeScore": "110",
-   "espnLine": null
-  },
-  {
-   "id": "401910065",
-   "away": "BOS",
-   "home": "DAL",
-   "tipoff": "2026-12-01T01:00Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "125",
-   "homeScore": "101",
-   "espnLine": null
-  },
-  {
-   "id": "401910066",
-   "away": "SAS",
-   "home": "MIL",
-   "tipoff": "2026-12-01T01:00Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "125",
-   "homeScore": "132",
-   "espnLine": null
-  },
-  {
-   "id": "401910067",
-   "away": "NOP",
-   "home": "SAC",
-   "tipoff": "2026-12-01T03:00Z",
-   "state": "in",
-   "status": "11:00 - 4th",
+   "id": "401910068",
+   "away": "IND",
+   "home": "CLE",
+   "tipoff": "2026-12-02T00:00Z",
+   "state": "pre",
+   "status": "12/1 - 7:00 PM EST",
    "completed": false,
-   "awayScore": "82",
-   "homeScore": "74",
-   "espnLine": null
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "CLE -3.5",
+    "overUnder": 238.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910069",
+   "away": "MEM",
+   "home": "PHI",
+   "tipoff": "2026-12-02T00:00Z",
+   "state": "pre",
+   "status": "12/1 - 7:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "PHI -5.5",
+    "overUnder": 227.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910070",
+   "away": "ATL",
+   "home": "MIA",
+   "tipoff": "2026-12-02T00:30Z",
+   "state": "pre",
+   "status": "12/1 - 7:30 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "MIA -2.5",
+    "overUnder": 235.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910071",
+   "away": "NYK",
+   "home": "CHI",
+   "tipoff": "2026-12-02T01:00Z",
+   "state": "pre",
+   "status": "12/1 - 8:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "NY -7.5",
+    "overUnder": 220.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910072",
+   "away": "TOR",
+   "home": "HOU",
+   "tipoff": "2026-12-02T01:30Z",
+   "state": "pre",
+   "status": "12/1 - 8:30 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "HOU -7.5",
+    "overUnder": 219.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910073",
+   "away": "LAC",
+   "home": "PHX",
+   "tipoff": "2026-12-02T02:00Z",
+   "state": "pre",
+   "status": "12/1 - 9:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "PHX -6.5",
+    "overUnder": 221.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910075",
+   "away": "UTA",
+   "home": "GSW",
+   "tipoff": "2026-12-02T03:00Z",
+   "state": "pre",
+   "status": "12/1 - 10:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "GS -3.5",
+    "overUnder": 215.5,
+    "provider": "Draft Kings"
+   }
+  },
+  {
+   "id": "401910074",
+   "away": "MIN",
+   "home": "POR",
+   "tipoff": "2026-12-02T04:00Z",
+   "state": "pre",
+   "status": "12/1 - 11:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "POR -3.5",
+    "overUnder": 219.5,
+    "provider": "Draft Kings"
+   }
   }
  ],
  "teams": {
@@ -622,8 +666,8 @@
    "comment": "Landale (toe) is out for Tuesday's game against Miami.",
    "updated": "2026-11-30T22:13Z",
    "returnDate": "2026-12-04",
-   "news": null,
-   "checks": 2439,
+   "news": "status",
+   "checks": 2440,
    "since": "2026-11-19T22:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -639,7 +683,7 @@
    "updated": "2026-11-17T21:16Z",
    "returnDate": "2027-03-17",
    "news": "injury",
-   "checks": 4759,
+   "checks": 4760,
    "since": "2026-11-08T22:20:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -655,7 +699,7 @@
    "updated": "2026-11-17T21:08Z",
    "returnDate": "2026-12-19",
    "news": "status",
-   "checks": 2873,
+   "checks": 2874,
    "since": "2026-11-17T21:20:38Z",
    "confirmed": true
   },
@@ -670,7 +714,7 @@
    "updated": "2026-11-13T00:06Z",
    "returnDate": "2026-12-12",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-19T19:38Z",
    "confirmed": true
   },
@@ -685,7 +729,7 @@
    "updated": "2026-09-21T19:50Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-09-21T19:50Z",
    "confirmed": true
   },
@@ -693,18 +737,17 @@
    "team": "BOS",
    "player": "Paul George",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Rest",
    "comment": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
    "updated": "2026-12-01T04:24Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 104,
-   "since": "2026-11-30T19:50:47Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "BKN",
@@ -717,7 +760,7 @@
    "updated": "2026-11-30T23:18Z",
    "returnDate": "2026-12-07",
    "news": null,
-   "checks": 287,
+   "checks": 288,
    "since": "2026-11-29T22:20:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -733,7 +776,7 @@
    "updated": "2026-11-23T15:22Z",
    "returnDate": "2027-01-27",
    "news": "injury",
-   "checks": 1787,
+   "checks": 1788,
    "since": "2026-11-22T20:50:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -749,7 +792,7 @@
    "updated": "2026-11-24T22:32Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 5236,
+   "checks": 5237,
    "since": "2026-11-06T18:26:02Z",
    "was": "Questionable",
    "confirmed": true
@@ -765,7 +808,7 @@
    "updated": "2026-11-08T22:31Z",
    "returnDate": "2026-12-12",
    "news": "injury",
-   "checks": 5408,
+   "checks": 5409,
    "since": "2026-11-05T22:15:29Z",
    "was": "Questionable",
    "confirmed": true
@@ -780,8 +823,8 @@
    "comment": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
    "updated": "2026-11-30T20:41Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 92,
+   "news": "status",
+   "checks": 93,
    "since": "2026-11-30T20:50:35Z",
    "confirmed": true
   },
@@ -795,8 +838,8 @@
    "comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
    "updated": "2026-11-30T20:39Z",
    "returnDate": "2026-12-03",
-   "news": null,
-   "checks": 1842,
+   "news": "status",
+   "checks": 1843,
    "since": "2026-11-22T15:45:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -805,16 +848,18 @@
    "team": "CHI",
    "player": "Josh Giddey",
    "pos": "G",
-   "status": "Questionable",
+   "status": "Probable",
    "rawStatus": "Day-To-Day",
    "detail": "Right Ankle Soreness",
    "comment": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
    "updated": "2026-11-30T20:36Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 438,
-   "since": "2026-11-29T05:00:45Z",
-   "was": "Out",
+   "espnStatus": "Questionable",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -828,7 +873,7 @@
    "updated": "2026-11-12T21:35Z",
    "returnDate": "2026-12-13",
    "news": "status",
-   "checks": 3923,
+   "checks": 3924,
    "since": "2026-11-12T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -844,7 +889,7 @@
    "updated": "2026-11-30T18:16Z",
    "returnDate": "2026-12-15",
    "news": "injury",
-   "checks": 3689,
+   "checks": 3690,
    "since": "2026-11-13T23:40:31Z",
    "confirmed": true
   },
@@ -859,7 +904,7 @@
    "updated": "2026-11-30T18:11Z",
    "returnDate": "2026-12-10",
    "news": "status",
-   "checks": 3279,
+   "checks": 3280,
    "since": "2026-11-15T22:00:44Z",
    "was": "Questionable",
    "confirmed": true
@@ -868,19 +913,17 @@
    "team": "DAL",
    "player": "Caleb Martin",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Ankle Sprain",
    "comment": "Martin (ankle) won't play Monday against the Celtics.",
    "updated": "2026-12-01T04:26Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 66,
-   "since": "2026-11-30T23:20:36Z",
-   "was": "Doubtful",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DAL",
@@ -892,8 +935,8 @@
    "comment": "Lawal (groin) has been ruled out for Monday's game against the Celtics.",
    "updated": "2026-11-29T22:59Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 1800,
+   "news": null,
+   "checks": 1801,
    "since": "2026-11-22T19:15:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -908,8 +951,8 @@
    "comment": "Lively (foot) has been ruled out for Monday's game against Boston.",
    "updated": "2026-11-29T22:57Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 6699,
+   "news": null,
+   "checks": 6700,
    "since": "2026-10-22T20:10Z",
    "confirmed": true
   },
@@ -924,7 +967,7 @@
    "updated": "2026-11-26T23:59Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-29T22:06Z",
    "confirmed": true
   },
@@ -939,7 +982,7 @@
    "updated": "2026-11-26T23:53Z",
    "returnDate": "2026-12-04",
    "news": null,
-   "checks": 6668,
+   "checks": 6669,
    "since": "2026-10-30T22:20:29Z",
    "confirmed": true
   },
@@ -947,73 +990,65 @@
    "team": "DEN",
    "player": "Jamal Murray",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Knee",
    "comment": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
    "updated": "2026-12-01T04:09Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 70,
-   "since": "2026-11-30T22:50:35Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DEN",
    "player": "Aaron Gordon",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Rest",
    "comment": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
    "updated": "2026-12-01T04:09Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 68,
-   "since": "2026-11-30T23:05:35Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DEN",
    "player": "DeMar DeRozan",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Back Spasms",
    "comment": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
    "updated": "2026-12-01T04:09Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 68,
-   "since": "2026-11-30T23:05:35Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DEN",
    "player": "Christian Braun",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Illness",
    "comment": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
    "updated": "2026-12-01T04:09Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 68,
-   "since": "2026-11-30T23:05:35Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DEN",
@@ -1025,8 +1060,8 @@
    "comment": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
    "updated": "2026-11-30T18:32Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 114,
+   "news": null,
+   "checks": 115,
    "since": "2026-11-30T18:30:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -1035,37 +1070,33 @@
    "team": "DET",
    "player": "Paul Reed",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Right Wrist Sprain",
    "comment": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
    "updated": "2026-12-01T04:20Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 57,
-   "since": "2026-12-01T00:05:36Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DET",
    "player": "Kevin Huerter",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Calf Bruise",
    "comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
    "updated": "2026-12-01T04:19Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
    "news": "status",
-   "checks": 57,
-   "since": "2026-12-01T00:05:36Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DET",
@@ -1077,8 +1108,8 @@
    "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
    "updated": "2026-11-30T18:25Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 6699,
+   "news": null,
+   "checks": 6700,
    "since": "2026-10-25T14:56Z",
    "confirmed": true
   },
@@ -1092,8 +1123,8 @@
    "comment": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
    "updated": "2026-11-30T18:20Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 491,
+   "news": null,
+   "checks": 492,
    "since": "2026-11-29T00:25:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -1109,7 +1140,7 @@
    "updated": "2026-11-24T18:37Z",
    "returnDate": "2026-12-13",
    "news": "status",
-   "checks": 1558,
+   "checks": 1559,
    "since": "2026-11-23T22:25:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1125,7 +1156,7 @@
    "updated": "2026-11-24T18:33Z",
    "returnDate": "2026-12-26",
    "news": "injury",
-   "checks": 2443,
+   "checks": 2444,
    "since": "2026-11-19T22:00:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -1140,8 +1171,8 @@
    "comment": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
    "updated": "2026-11-30T22:39Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 72,
+   "news": "status",
+   "checks": 73,
    "since": "2026-11-30T22:40:35Z",
    "confirmed": true
   },
@@ -1155,8 +1186,8 @@
    "comment": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
    "updated": "2026-11-30T22:36Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 72,
+   "news": "status",
+   "checks": 73,
    "since": "2026-11-30T22:40:35Z",
    "confirmed": true
   },
@@ -1170,8 +1201,8 @@
    "comment": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
    "updated": "2026-11-30T22:32Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 72,
+   "news": "status",
+   "checks": 73,
    "since": "2026-11-30T22:40:35Z",
    "confirmed": true
   },
@@ -1186,7 +1217,7 @@
    "updated": "2026-11-30T20:31Z",
    "returnDate": "2026-12-07",
    "news": null,
-   "checks": 3969,
+   "checks": 3970,
    "since": "2026-11-12T17:10:34Z",
    "was": "Questionable",
    "confirmed": true
@@ -1202,7 +1233,7 @@
    "updated": "2026-11-06T21:26Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-28T14:25Z",
    "confirmed": true
   },
@@ -1217,7 +1248,7 @@
    "updated": "2026-10-16T16:14Z",
    "returnDate": "2026-12-07",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-16T16:14Z",
    "confirmed": true
   },
@@ -1232,7 +1263,7 @@
    "updated": "2026-10-16T16:11Z",
    "returnDate": "2027-01-02",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-16T16:11Z",
    "confirmed": true
   },
@@ -1246,8 +1277,8 @@
    "comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
    "updated": "2026-11-30T19:10Z",
    "returnDate": "2026-12-01",
-   "news": "status",
-   "checks": 105,
+   "news": null,
+   "checks": 106,
    "since": "2026-11-30T19:15:33Z",
    "confirmed": true
   },
@@ -1261,8 +1292,8 @@
    "comment": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
    "updated": "2026-11-30T22:18Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 75,
+   "news": "status",
+   "checks": 76,
    "since": "2026-11-30T22:25:37Z",
    "confirmed": true
   },
@@ -1270,15 +1301,18 @@
    "team": "IND",
    "player": "Tyrese Haliburton",
    "pos": "G",
-   "status": "Out",
+   "status": "Probable",
    "rawStatus": "Out",
    "detail": "Left Hamstring Strain",
    "comment": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
    "updated": "2026-11-30T22:02Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 78,
-   "since": "2026-11-30T22:10:36Z",
+   "espnStatus": "Out",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
    "confirmed": true
   },
   {
@@ -1292,7 +1326,7 @@
    "updated": "2026-11-28T22:22Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 513,
+   "checks": 514,
    "since": "2026-11-28T22:30:39Z",
    "confirmed": true
   },
@@ -1307,7 +1341,7 @@
    "updated": "2026-10-28T21:41Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-28T21:41Z",
    "confirmed": true
   },
@@ -1321,8 +1355,8 @@
    "comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
    "updated": "2026-12-01T00:03Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 152,
+   "news": "status",
+   "checks": 153,
    "since": "2026-11-30T13:50:46Z",
    "was": "Out",
    "confirmed": true
@@ -1338,7 +1372,7 @@
    "updated": "2026-10-15T01:03Z",
    "returnDate": "2026-12-06",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-15T01:03Z",
    "confirmed": true
   },
@@ -1353,7 +1387,7 @@
    "updated": "2026-08-26T20:04Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-08-26T20:04Z",
    "confirmed": true
   },
@@ -1367,8 +1401,8 @@
    "comment": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
    "updated": "2026-11-30T22:24Z",
    "returnDate": "2026-12-02",
-   "news": null,
-   "checks": 73,
+   "news": "status",
+   "checks": 74,
    "since": "2026-11-30T22:35:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1383,8 +1417,8 @@
    "comment": "Stewart (hip) is questionable for Tuesday's game against the 76ers.",
    "updated": "2026-11-30T22:11Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 76,
+   "news": "status",
+   "checks": 77,
    "since": "2026-11-30T22:20:35Z",
    "confirmed": true
   },
@@ -1399,7 +1433,7 @@
    "updated": "2026-11-24T23:04Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 5815,
+   "checks": 5816,
    "since": "2026-11-03T23:25:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1415,7 +1449,7 @@
    "updated": "2026-11-23T23:07Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 1770,
+   "checks": 1771,
    "since": "2026-11-22T22:30:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1431,7 +1465,7 @@
    "updated": "2026-11-23T04:04Z",
    "returnDate": "2026-12-12",
    "news": "injury",
-   "checks": 1718,
+   "checks": 1719,
    "since": "2026-11-23T04:20:42Z",
    "was": "Questionable",
    "confirmed": true
@@ -1447,7 +1481,7 @@
    "updated": "2026-11-17T23:18Z",
    "returnDate": "2027-01-18",
    "news": "injury",
-   "checks": 3276,
+   "checks": 3277,
    "since": "2026-11-15T22:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1463,7 +1497,7 @@
    "updated": "2026-11-07T17:24Z",
    "returnDate": "2027-01-18",
    "news": null,
-   "checks": 5028,
+   "checks": 5029,
    "since": "2026-11-07T18:20:28Z",
    "confirmed": true
   },
@@ -1477,8 +1511,8 @@
    "comment": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
    "updated": "2026-11-30T22:27Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 75,
+   "news": "status",
+   "checks": 76,
    "since": "2026-11-30T22:25:37Z",
    "confirmed": true
   },
@@ -1492,8 +1526,8 @@
    "comment": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
    "updated": "2026-11-30T22:21Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 75,
+   "news": "status",
+   "checks": 76,
    "since": "2026-11-30T22:25:37Z",
    "confirmed": true
   },
@@ -1501,19 +1535,17 @@
    "team": "MIL",
    "player": "Jaime Jaquez Jr.",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Right Ankle",
    "comment": "Jaquez (ankle) won't play Monday against San Antonio.",
    "updated": "2026-12-01T04:23Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 52,
-   "since": "2026-12-01T00:30:36Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "MIL",
@@ -1525,8 +1557,8 @@
    "comment": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
    "updated": "2026-11-30T19:36Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 104,
+   "news": null,
+   "checks": 105,
    "since": "2026-11-30T19:50:47Z",
    "confirmed": true
   },
@@ -1541,7 +1573,7 @@
    "updated": "2026-11-30T19:18Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 281,
+   "checks": 282,
    "since": "2026-11-29T22:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1556,8 +1588,8 @@
    "comment": "Ball (ankle) is out for Tuesday's game against Portland.",
    "updated": "2026-11-30T22:49Z",
    "returnDate": "2026-12-02",
-   "news": null,
-   "checks": 69,
+   "news": "status",
+   "checks": 70,
    "since": "2026-11-30T23:00:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1573,7 +1605,7 @@
    "updated": "2026-11-29T19:07Z",
    "returnDate": "2026-12-10",
    "news": "injury",
-   "checks": 3270,
+   "checks": 3271,
    "since": "2026-11-15T22:45:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1589,7 +1621,7 @@
    "updated": "2026-11-24T17:10Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-05T20:53Z",
    "confirmed": true
   },
@@ -1604,7 +1636,7 @@
    "updated": "2026-10-29T18:33Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-29T18:33Z",
    "confirmed": true
   },
@@ -1612,52 +1644,49 @@
    "team": "NOP",
    "player": "Yves Missi",
    "pos": "C",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Knee Soreness",
    "comment": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
    "updated": "2026-12-01T04:28Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 97,
-   "since": "2026-11-30T20:25:35Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "NOP",
    "player": "Trey Murphy III",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Knee",
    "comment": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
    "updated": "2026-12-01T04:27Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 97,
-   "since": "2026-11-30T20:25:35Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "NOP",
    "player": "Herbert Jones",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Right Knee Tendinitis",
    "comment": "Jones (knee) has been ruled out for Monday's game against the Kings.",
    "updated": "2026-12-01T04:27Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 97,
-   "since": "2026-11-30T20:25:35Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "NOP",
@@ -1670,7 +1699,7 @@
    "updated": "2026-11-25T16:11Z",
    "returnDate": "2026-12-01",
    "news": null,
-   "checks": 1199,
+   "checks": 1200,
    "since": "2026-11-25T16:20:33Z",
    "confirmed": true
   },
@@ -1685,7 +1714,7 @@
    "updated": "2026-11-13T20:19Z",
    "returnDate": "2026-12-07",
    "news": null,
-   "checks": 3724,
+   "checks": 3725,
    "since": "2026-11-13T20:30:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -1700,8 +1729,8 @@
    "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
    "updated": "2026-12-01T01:40Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 38,
+   "news": "status",
+   "checks": 39,
    "since": "2026-12-01T01:50:49Z",
    "confirmed": true
   },
@@ -1715,8 +1744,8 @@
    "comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
    "updated": "2026-11-30T21:51Z",
    "returnDate": "2026-12-02",
-   "news": null,
-   "checks": 79,
+   "news": "status",
+   "checks": 80,
    "since": "2026-11-30T22:05:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1731,8 +1760,8 @@
    "comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
    "updated": "2026-11-30T21:49Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 152,
+   "news": "status",
+   "checks": 153,
    "since": "2026-11-30T13:50:46Z",
    "was": "Out",
    "confirmed": true
@@ -1747,8 +1776,8 @@
    "comment": "Williams (back) has been ruled out for Monday's game against the Nets.",
    "updated": "2026-11-29T22:21Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 1331,
+   "news": null,
+   "checks": 1332,
    "since": "2026-11-24T23:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1763,8 +1792,8 @@
    "comment": "Mara (shin) has been ruled out for Monday's game against the Nets.",
    "updated": "2026-11-29T22:18Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 1334,
+   "news": null,
+   "checks": 1335,
    "since": "2026-11-24T23:25:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1780,7 +1809,7 @@
    "updated": "2026-11-27T23:49Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 1593,
+   "checks": 1594,
    "since": "2026-11-23T18:55:42Z",
    "was": "Questionable",
    "confirmed": true
@@ -1795,8 +1824,8 @@
    "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
    "updated": "2026-11-23T18:43Z",
    "returnDate": "2027-03-02",
-   "news": "status",
-   "checks": 6699,
+   "news": null,
+   "checks": 6700,
    "since": "2026-10-28T23:41Z",
    "confirmed": true
   },
@@ -1811,7 +1840,7 @@
    "updated": "2026-11-18T00:01Z",
    "returnDate": "2027-01-31",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-27T21:43Z",
    "confirmed": true
   },
@@ -1826,7 +1855,7 @@
    "updated": "2026-10-31T01:16Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-26T22:05Z",
    "confirmed": true
   },
@@ -1841,7 +1870,7 @@
    "updated": "2026-10-31T01:02Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 6665,
+   "checks": 6666,
    "since": "2026-10-30T22:35:30Z",
    "confirmed": true
   },
@@ -1856,7 +1885,7 @@
    "updated": "2026-11-30T13:18Z",
    "returnDate": "2026-12-02",
    "news": null,
-   "checks": 152,
+   "checks": 153,
    "since": "2026-11-30T13:50:46Z",
    "was": "Out",
    "confirmed": true
@@ -1872,7 +1901,7 @@
    "updated": "2026-11-29T18:55Z",
    "returnDate": "2026-12-06",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-24T16:47Z",
    "confirmed": true
   },
@@ -1887,7 +1916,7 @@
    "updated": "2026-11-29T18:13Z",
    "returnDate": "2026-12-06",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-09-28T21:33Z",
    "confirmed": true
   },
@@ -1902,7 +1931,7 @@
    "updated": "2026-11-29T18:01Z",
    "returnDate": "2026-12-06",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-29T18:29Z",
    "confirmed": true
   },
@@ -1917,7 +1946,7 @@
    "updated": "2026-11-29T18:00Z",
    "returnDate": "2026-12-06",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-17T22:19Z",
    "confirmed": true
   },
@@ -1931,8 +1960,8 @@
    "comment": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
    "updated": "2026-11-30T22:29Z",
    "returnDate": "2026-12-02",
-   "news": null,
-   "checks": 74,
+   "news": "status",
+   "checks": 75,
    "since": "2026-11-30T22:30:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1941,16 +1970,18 @@
    "team": "PHI",
    "player": "Dominick Barlow",
    "pos": "F",
-   "status": "Questionable",
+   "status": "Probable",
    "rawStatus": "Day-To-Day",
    "detail": "Back",
    "comment": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
    "updated": "2026-11-30T22:15Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 438,
-   "since": "2026-11-29T05:00:45Z",
-   "was": "Out",
+   "espnStatus": "Questionable",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -1963,8 +1994,8 @@
    "comment": "Brown (hamstring) won't play Tuesday against Memphis.",
    "updated": "2026-11-30T22:07Z",
    "returnDate": "2026-12-02",
-   "news": null,
-   "checks": 77,
+   "news": "status",
+   "checks": 78,
    "since": "2026-11-30T22:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1980,7 +2011,7 @@
    "updated": "2026-10-06T19:17Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-06T19:17Z",
    "confirmed": true
   },
@@ -1995,7 +2026,7 @@
    "updated": "2026-09-11T16:03Z",
    "returnDate": "2027-02-03",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-09-11T16:03Z",
    "confirmed": true
   },
@@ -2003,16 +2034,18 @@
    "team": "POR",
    "player": "Chris Youngblood",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Out",
    "detail": "Right Heel Bruise",
    "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
    "updated": "2026-12-01T00:28Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 3265,
-   "since": "2026-11-15T23:15:38Z",
-   "was": "Questionable",
+   "espnStatus": "Out",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
    "confirmed": true
   },
   {
@@ -2025,8 +2058,8 @@
    "comment": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
    "updated": "2026-12-01T00:24Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 152,
+   "news": "status",
+   "checks": 153,
    "since": "2026-11-30T13:50:46Z",
    "was": "Out",
    "confirmed": true
@@ -2041,8 +2074,8 @@
    "comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
    "updated": "2026-12-01T00:23Z",
    "returnDate": "2026-12-03",
-   "news": null,
-   "checks": 51,
+   "news": "status",
+   "checks": 52,
    "since": "2026-12-01T00:35:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -2057,8 +2090,8 @@
    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
    "updated": "2026-12-01T00:21Z",
    "returnDate": "2026-12-03",
-   "news": null,
-   "checks": 54,
+   "news": "status",
+   "checks": 55,
    "since": "2026-12-01T00:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -2073,8 +2106,8 @@
    "comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
    "updated": "2026-12-01T00:19Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 256,
+   "news": "status",
+   "checks": 257,
    "since": "2026-11-30T01:00:41Z",
    "confirmed": true
   },
@@ -2089,7 +2122,7 @@
    "updated": "2026-11-11T19:56Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 5565,
+   "checks": 5566,
    "since": "2026-11-05T04:20:41Z",
    "confirmed": true
   },
@@ -2104,7 +2137,7 @@
    "updated": "2026-08-24T20:23Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-08-24T20:23Z",
    "confirmed": true
   },
@@ -2119,7 +2152,7 @@
    "updated": "2026-11-30T21:10Z",
    "returnDate": "2026-12-02",
    "news": null,
-   "checks": 87,
+   "checks": 88,
    "since": "2026-11-30T21:20:35Z",
    "confirmed": true
   },
@@ -2133,8 +2166,8 @@
    "comment": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
    "updated": "2026-11-30T21:04Z",
    "returnDate": "2026-12-02",
-   "news": "status",
-   "checks": 87,
+   "news": null,
+   "checks": 88,
    "since": "2026-11-30T21:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -2150,7 +2183,7 @@
    "updated": "2026-10-21T04:22Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-21T04:22Z",
    "confirmed": true
   },
@@ -2158,35 +2191,33 @@
    "team": "SAS",
    "player": "Victor Wembanyama",
    "pos": "F",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Back",
    "comment": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
    "updated": "2026-12-01T04:23Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 104,
-   "since": "2026-11-30T19:50:47Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "SAS",
    "player": "Dylan Harper",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Hip",
    "comment": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
    "updated": "2026-12-01T04:22Z",
    "returnDate": "2026-12-02",
-   "espnStatus": "Questionable",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 104,
-   "since": "2026-11-30T19:50:47Z",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-01T05:00:49Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "SAS",
@@ -2199,7 +2230,7 @@
    "updated": "2026-11-29T19:26Z",
    "returnDate": "2026-12-04",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-28T18:24Z",
    "confirmed": true
   },
@@ -2214,7 +2245,7 @@
    "updated": "2026-10-05T21:43Z",
    "returnDate": "2026-12-04",
    "news": null,
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-05T21:43Z",
    "confirmed": true
   },
@@ -2228,8 +2259,8 @@
    "comment": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
    "updated": "2026-11-30T21:25Z",
    "returnDate": "2026-12-01",
-   "news": null,
-   "checks": 85,
+   "news": "status",
+   "checks": 86,
    "since": "2026-11-30T21:35:35Z",
    "confirmed": true
   },
@@ -2244,7 +2275,7 @@
    "updated": "2026-11-24T21:15Z",
    "returnDate": "2026-12-07",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-29T15:39Z",
    "confirmed": true
   },
@@ -2259,7 +2290,7 @@
    "updated": "2026-11-19T21:13Z",
    "returnDate": "2026-12-13",
    "news": "injury",
-   "checks": 2452,
+   "checks": 2453,
    "since": "2026-11-19T21:15:34Z",
    "was": "Questionable",
    "confirmed": true
@@ -2274,8 +2305,8 @@
    "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
    "updated": "2026-12-01T01:11Z",
    "returnDate": "2026-12-03",
-   "news": null,
-   "checks": 44,
+   "news": "status",
+   "checks": 45,
    "since": "2026-12-01T01:10:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -2291,7 +2322,7 @@
    "updated": "2026-11-11T18:22Z",
    "returnDate": "2027-01-04",
    "news": "injury",
-   "checks": 4163,
+   "checks": 4164,
    "since": "2026-11-11T18:35:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -2307,7 +2338,7 @@
    "updated": "2026-10-27T19:25Z",
    "returnDate": "2026-12-14",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-27T19:25Z",
    "confirmed": true
   },
@@ -2322,7 +2353,7 @@
    "updated": "2026-11-29T22:24Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 286,
+   "checks": 287,
    "since": "2026-11-29T22:30:41Z",
    "confirmed": true
   },
@@ -2336,8 +2367,8 @@
    "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
    "updated": "2026-11-23T22:10Z",
    "returnDate": "2026-12-03",
-   "news": null,
-   "checks": 6699,
+   "news": "status",
+   "checks": 6700,
    "since": "2026-10-01T19:11Z",
    "confirmed": true
   },
@@ -2352,7 +2383,7 @@
    "updated": "2026-10-28T18:38Z",
    "returnDate": "2027-02-25",
    "news": "status",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-10-28T18:38Z",
    "confirmed": true
   },
@@ -2367,7 +2398,7 @@
    "updated": "2026-07-30T20:11Z",
    "returnDate": "2027-04-02",
    "news": "injury",
-   "checks": 6699,
+   "checks": 6700,
    "since": "2026-07-30T20:11Z",
    "confirmed": true
   }
@@ -240243,4340 +240274,8 @@
    ]
   }
  ],
- "h2h": {
-  "401910061": [
-   {
-    "d": "2026-10-30",
-    "home": "WAS",
-    "away": "CHA",
-    "hp": 95,
-    "ap": 79
-   },
-   {
-    "d": "2026-10-26",
-    "home": "CHA",
-    "away": "WAS",
-    "hp": 110,
-    "ap": 103
-   },
-   {
-    "d": "2026-02-22",
-    "home": "WAS",
-    "away": "CHA",
-    "hp": 112,
-    "ap": 129
-   },
-   {
-    "d": "2026-01-24",
-    "home": "CHA",
-    "away": "WAS",
-    "hp": 119,
-    "ap": 115
-   }
-  ],
-  "401910062": [
-   {
-    "d": "2026-02-04",
-    "home": "DET",
-    "away": "DEN",
-    "hp": 124,
-    "ap": 121
-   },
-   {
-    "d": "2026-01-28",
-    "home": "DEN",
-    "away": "DET",
-    "hp": 107,
-    "ap": 109
-   }
-  ],
-  "401910063": [
-   {
-    "d": "2026-03-18",
-    "home": "BKN",
-    "away": "OKC",
-    "hp": 92,
-    "ap": 121
-   },
-   {
-    "d": "2026-02-21",
-    "home": "OKC",
-    "away": "BKN",
-    "hp": 105,
-    "ap": 86
-   }
-  ],
-  "401910064": [
-   {
-    "d": "2026-03-19",
-    "home": "HOU",
-    "away": "LAL",
-    "hp": 116,
-    "ap": 124
-   },
-   {
-    "d": "2026-03-17",
-    "home": "HOU",
-    "away": "LAL",
-    "hp": 92,
-    "ap": 100
-   },
-   {
-    "d": "2025-12-26",
-    "home": "LAL",
-    "away": "HOU",
-    "hp": 96,
-    "ap": 119
-   }
-  ],
-  "401910065": [
-   {
-    "d": "2026-11-15",
-    "home": "BOS",
-    "away": "DAL",
-    "hp": 131,
-    "ap": 94
-   },
-   {
-    "d": "2026-03-07",
-    "home": "BOS",
-    "away": "DAL",
-    "hp": 120,
-    "ap": 100
-   },
-   {
-    "d": "2026-02-04",
-    "home": "DAL",
-    "away": "BOS",
-    "hp": 100,
-    "ap": 110
-   }
-  ],
-  "401910066": [
-   {
-    "d": "2026-03-28",
-    "home": "MIL",
-    "away": "SAS",
-    "hp": 95,
-    "ap": 127
-   },
-   {
-    "d": "2026-01-16",
-    "home": "SAS",
-    "away": "MIL",
-    "hp": 119,
-    "ap": 101
-   }
-  ],
-  "401910067": [
-   {
-    "d": "2026-10-30",
-    "home": "NOP",
-    "away": "SAC",
-    "hp": 132,
-    "ap": 120
-   },
-   {
-    "d": "2026-04-04",
-    "home": "SAC",
-    "away": "NOP",
-    "hp": 117,
-    "ap": 113
-   },
-   {
-    "d": "2026-03-06",
-    "home": "SAC",
-    "away": "NOP",
-    "hp": 123,
-    "ap": 133
-   },
-   {
-    "d": "2026-02-10",
-    "home": "NOP",
-    "away": "SAC",
-    "hp": 120,
-    "ap": 94
-   }
-  ]
- },
- "props": [
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -112,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -103,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -102,
-   "under": -126,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -104,
-   "under": -122,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -116,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -109,
-   "under": -117,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Grayson Allen",
-   "key": "graysonallen",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -104,
-   "under": -123,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Moussa Diabate",
-   "key": "moussadiabate",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -122,
-   "under": -104,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -112,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Bilal Coulibaly",
-   "key": "bilalcoulibaly",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -112,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Christian Anderson",
-   "key": "christiananderson",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -103,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Grant Williams",
-   "key": "grantwilliams",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -113,
-   "under": -113,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "PTS",
-   "line": 5.5,
-   "over": 102,
-   "under": -130,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Moussa Diabate",
-   "key": "moussadiabate",
-   "market": "REB",
-   "line": 10.5,
-   "over": -124,
-   "under": -106,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "REB",
-   "line": 9.5,
-   "over": -125,
-   "under": -105,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "REB",
-   "line": 8.5,
-   "over": -109,
-   "under": -120,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "REB",
-   "line": 6.5,
-   "over": -118,
-   "under": -111,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "REB",
-   "line": 5.5,
-   "over": -119,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "REB",
-   "line": 4.5,
-   "over": -103,
-   "under": -128,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "REB",
-   "line": 4.5,
-   "over": 105,
-   "under": -138,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "REB",
-   "line": 3.5,
-   "over": -107,
-   "under": -123,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 105,
-   "under": -139,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Bilal Coulibaly",
-   "key": "bilalcoulibaly",
-   "market": "REB",
-   "line": 3.5,
-   "over": 119,
-   "under": -157,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Grayson Allen",
-   "key": "graysonallen",
-   "market": "REB",
-   "line": 2.5,
-   "over": -108,
-   "under": -121,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "REB",
-   "line": 2.5,
-   "over": 111,
-   "under": -146,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:16Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 110,
-   "under": -150,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "REB",
-   "line": 3.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "REB",
-   "line": 9.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "REB",
-   "line": 2.5,
-   "over": 115,
-   "under": -155,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "REB",
-   "line": 6.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "REB",
-   "line": 4.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "REB",
-   "line": 5.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "REB",
-   "line": 8.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 120,
-   "under": -160,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "REB",
-   "line": 4.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:43Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Bilal Coulibaly",
-   "key": "bilalcoulibaly",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -125,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Moussa Diabate",
-   "key": "moussadiabate",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -122,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -111,
-   "under": -115,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "PTS",
-   "line": 16.5,
-   "over": 102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -118,
-   "under": -108,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Grayson Allen",
-   "key": "graysonallen",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 104,
-   "under": -132,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -106,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Christian Anderson",
-   "key": "christiananderson",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Bilal Coulibaly",
-   "key": "bilalcoulibaly",
-   "market": "REB",
-   "line": 3.5,
-   "over": 112,
-   "under": -142,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Sion James",
-   "key": "sionjames",
-   "market": "REB",
-   "line": 3.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Moussa Diabate",
-   "key": "moussadiabate",
-   "market": "REB",
-   "line": 10.5,
-   "over": -136,
-   "under": 106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Coby White",
-   "key": "cobywhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 118,
-   "under": -150,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Brandon Miller",
-   "key": "brandonmiller",
-   "market": "REB",
-   "line": 4.5,
-   "over": 104,
-   "under": -132,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Naz Reid",
-   "key": "nazreid",
-   "market": "REB",
-   "line": 8.5,
-   "over": 102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Alex Sarr",
-   "key": "alexsarr",
-   "market": "REB",
-   "line": 5.5,
-   "over": -128,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Trae Young",
-   "key": "traeyoung",
-   "market": "REB",
-   "line": 2.5,
-   "over": 126,
-   "under": -162,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Grayson Allen",
-   "key": "graysonallen",
-   "market": "REB",
-   "line": 2.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Anthony Davis",
-   "key": "anthonydavis",
-   "market": "REB",
-   "line": 9.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "AJ Dybantsa",
-   "key": "ajdybantsa",
-   "market": "REB",
-   "line": 6.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910061",
-   "player": "Kyshawn George",
-   "key": "kyshawngeorge",
-   "market": "REB",
-   "line": 4.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 108,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Paul Reed Jr",
-   "key": "paulreed",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -130,
-   "under": 102,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "PTS",
-   "line": 25.5,
-   "over": -128,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "PTS",
-   "line": 23.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -111,
-   "under": -115,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "PTS",
-   "line": 16.5,
-   "over": 104,
-   "under": -132,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -106,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "REB",
-   "line": 3.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "REB",
-   "line": 3.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "REB",
-   "line": 4.5,
-   "over": 108,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "REB",
-   "line": 5.5,
-   "over": -102,
-   "under": -125,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "REB",
-   "line": 4.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "REB",
-   "line": 12.5,
-   "over": 112,
-   "under": -142,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "REB",
-   "line": 2.5,
-   "over": -128,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "REB",
-   "line": 5.5,
-   "over": 132,
-   "under": -170,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "REB",
-   "line": 7.5,
-   "over": -136,
-   "under": 106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "REB",
-   "line": 3.5,
-   "over": -122,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "REB",
-   "line": 3.5,
-   "over": 142,
-   "under": -184,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:34Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "PTS",
-   "line": 25.5,
-   "over": -123,
-   "under": -104,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -104,
-   "under": -122,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -106,
-   "under": -120,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -102,
-   "under": -125,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -117,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -111,
-   "under": -115,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -109,
-   "under": -117,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -103,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -126,
-   "under": -101,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Paul Reed Jr",
-   "key": "paulreed",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -104,
-   "under": -123,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -128,
-   "under": 100,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "REB",
-   "line": 12.5,
-   "over": -102,
-   "under": -129,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "REB",
-   "line": 8.5,
-   "over": 109,
-   "under": -144,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Paul Reed Jr",
-   "key": "paulreed",
-   "market": "REB",
-   "line": 6.5,
-   "over": -118,
-   "under": -112,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "REB",
-   "line": 5.5,
-   "over": -118,
-   "under": -111,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "REB",
-   "line": 5.5,
-   "over": 118,
-   "under": -156,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "REB",
-   "line": 4.5,
-   "over": -129,
-   "under": -102,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "REB",
-   "line": 4.5,
-   "over": -102,
-   "under": -129,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "REB",
-   "line": 3.5,
-   "over": -129,
-   "under": -102,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "REB",
-   "line": 3.5,
-   "over": -121,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "REB",
-   "line": 3.5,
-   "over": -112,
-   "under": -118,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "REB",
-   "line": 2.5,
-   "over": -166,
-   "under": 126,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "REB",
-   "line": 2.5,
-   "over": -144,
-   "under": 109,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:13Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Paul Reed Jr",
-   "key": "paulreed",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "PTS",
-   "line": 25.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Aaron Gordon",
-   "key": "aarongordon",
-   "market": "REB",
-   "line": 4.5,
-   "over": -150,
-   "under": 110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Christian Braun",
-   "key": "christianbraun",
-   "market": "REB",
-   "line": 4.5,
-   "over": -118,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Cameron Johnson",
-   "key": "cameronjohnson",
-   "market": "REB",
-   "line": 3.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Jamal Murray",
-   "key": "jamalmurray",
-   "market": "REB",
-   "line": 4.5,
-   "over": 105,
-   "under": -140,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Nikola Jokic",
-   "key": "nikolajokic",
-   "market": "REB",
-   "line": 11.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "John Collins",
-   "key": "johncollins",
-   "market": "REB",
-   "line": 5.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Ausar Thompson",
-   "key": "ausarthompson",
-   "market": "REB",
-   "line": 7.5,
-   "over": -145,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Javonte Green",
-   "key": "javontegreen",
-   "market": "REB",
-   "line": 3.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Isaiah Joe",
-   "key": "isaiahjoe",
-   "market": "REB",
-   "line": 2.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Daniss Jenkins",
-   "key": "danissjenkins",
-   "market": "REB",
-   "line": 3.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Kevin Huerter",
-   "key": "kevinhuerter",
-   "market": "REB",
-   "line": 2.5,
-   "over": -165,
-   "under": 125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910062",
-   "player": "Paul Reed Jr",
-   "key": "paulreed",
-   "market": "REB",
-   "line": 6.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:40Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "PTS",
-   "line": 30.5,
-   "over": -112,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -105,
-   "under": -122,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -102,
-   "under": -125,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -123,
-   "under": -103,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -119,
-   "under": -107,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -102,
-   "under": -125,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Egor Demin",
-   "key": "egordemin",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -105,
-   "under": -122,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -130,
-   "under": 102,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -109,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -103,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Noah Clowney",
-   "key": "noahclowney",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -129,
-   "under": 101,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -114,
-   "under": -112,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Bennett Stirtz",
-   "key": "bennettstirtz",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -124,
-   "under": -103,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "REB",
-   "line": 10.5,
-   "over": -139,
-   "under": 106,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "REB",
-   "line": 8.5,
-   "over": -114,
-   "under": -115,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "REB",
-   "line": 6.5,
-   "over": 102,
-   "under": -134,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "REB",
-   "line": 5.5,
-   "over": -136,
-   "under": 103,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "REB",
-   "line": 4.5,
-   "over": -120,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "REB",
-   "line": 4.5,
-   "over": -120,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "REB",
-   "line": 4.5,
-   "over": 121,
-   "under": -159,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Noah Clowney",
-   "key": "noahclowney",
-   "market": "REB",
-   "line": 4.5,
-   "over": 123,
-   "under": -162,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -156,
-   "under": 118,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "REB",
-   "line": 3.5,
-   "over": -118,
-   "under": -112,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "REB",
-   "line": 3.5,
-   "over": 117,
-   "under": -155,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Egor Demin",
-   "key": "egordemin",
-   "market": "REB",
-   "line": 2.5,
-   "over": 108,
-   "under": -142,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "REB",
-   "line": 2.5,
-   "over": 140,
-   "under": -185,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:46Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "PTS",
-   "line": 20.5,
-   "over": 105,
-   "under": -140,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -118,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Bennett Stirtz",
-   "key": "bennettstirtz",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "PTS",
-   "line": 30.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Noah Clowney",
-   "key": "noahclowney",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Egor Demin",
-   "key": "egordemin",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "REB",
-   "line": 6.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "REB",
-   "line": 4.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "REB",
-   "line": 8.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "REB",
-   "line": 2.5,
-   "over": 120,
-   "under": -160,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "REB",
-   "line": 6.5,
-   "over": 110,
-   "under": -150,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "REB",
-   "line": 11.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "REB",
-   "line": 3.5,
-   "over": -165,
-   "under": 125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -160,
-   "under": 120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "REB",
-   "line": 3.5,
-   "over": 105,
-   "under": -145,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Noah Clowney",
-   "key": "noahclowney",
-   "market": "REB",
-   "line": 4.5,
-   "over": 115,
-   "under": -155,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "REB",
-   "line": 4.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "REB",
-   "line": 3.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -108,
-   "under": -118,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "PTS",
-   "line": 30.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -111,
-   "under": -115,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Egor Demin",
-   "key": "egordemin",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Noah Clowney",
-   "key": "noahclowney",
-   "market": "PTS",
-   "line": 8.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -125,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -122,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "PTS",
-   "line": 20.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Bennett Stirtz",
-   "key": "bennettstirtz",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -128,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Kenrich Williams",
-   "key": "kenrichwilliams",
-   "market": "REB",
-   "line": 4.5,
-   "over": -122,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Ajay Mitchell",
-   "key": "ajaymitchell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -148,
-   "under": 116,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Isaiah Hartenstein",
-   "key": "isaiahhartenstein",
-   "market": "REB",
-   "line": 11.5,
-   "over": 102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Egor Demin",
-   "key": "egordemin",
-   "market": "REB",
-   "line": 2.5,
-   "over": 102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Shai Gilgeous-Alexander",
-   "key": "shaigilgeousalexander",
-   "market": "REB",
-   "line": 4.5,
-   "over": 128,
-   "under": -164,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Michael Porter Jr",
-   "key": "michaelporter",
-   "market": "REB",
-   "line": 6.5,
-   "over": 112,
-   "under": -142,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Mikel Brown Jr.",
-   "key": "mikelbrown",
-   "market": "REB",
-   "line": 2.5,
-   "over": 124,
-   "under": -160,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Alex Caruso",
-   "key": "alexcaruso",
-   "market": "REB",
-   "line": 3.5,
-   "over": -102,
-   "under": -125,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Danny Wolf",
-   "key": "dannywolf",
-   "market": "REB",
-   "line": 4.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Day'Ron Sharpe",
-   "key": "dayronsharpe",
-   "market": "REB",
-   "line": 8.5,
-   "over": -111,
-   "under": -115,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Jared McCain",
-   "key": "jaredmccain",
-   "market": "REB",
-   "line": 3.5,
-   "over": 114,
-   "under": -146,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910063",
-   "player": "Julius Randle",
-   "key": "juliusrandle",
-   "market": "REB",
-   "line": 5.5,
-   "over": -150,
-   "under": 118,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:06Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Luka Doncic",
-   "key": "lukadoncic",
-   "market": "PTS",
-   "line": 31.5,
-   "over": -114,
-   "under": -112,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Kevin Durant",
-   "key": "kevindurant",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -114,
-   "under": -112,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Austin Reaves",
-   "key": "austinreaves",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -107,
-   "under": -119,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Alperen Sengun",
-   "key": "alperensengun",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -111,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Amen Thompson",
-   "key": "amenthompson",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -117,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jabari Smith Jr",
-   "key": "jabarismith",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -127,
-   "under": -101,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Fred VanVleet",
-   "key": "fredvanvleet",
-   "market": "PTS",
-   "line": 13.5,
-   "over": 100,
-   "under": -127,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Walker Kessler",
-   "key": "walkerkessler",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -116,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Tari Eason",
-   "key": "tarieason",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -127,
-   "under": 100,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Quentin Grimes",
-   "key": "quentingrimes",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -116,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Marcus Smart",
-   "key": "marcussmart",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -128,
-   "under": 100,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jake LaRavia",
-   "key": "jakelaravia",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -106,
-   "under": -120,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Matisse Thybulle",
-   "key": "matissethybulle",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -106,
-   "under": -120,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Marcus Smart",
-   "key": "marcussmart",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Reed Sheppard",
-   "key": "reedsheppard",
-   "market": "PTS",
-   "line": 7.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jake LaRavia",
-   "key": "jakelaravia",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -125,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Fred VanVleet",
-   "key": "fredvanvleet",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -120,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Walker Kessler",
-   "key": "walkerkessler",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Matisse Thybulle",
-   "key": "matissethybulle",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Quentin Grimes",
-   "key": "quentingrimes",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jabari Smith Jr",
-   "key": "jabarismith",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -125,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Austin Reaves",
-   "key": "austinreaves",
-   "market": "PTS",
-   "line": 20.5,
-   "over": 100,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Tari Eason",
-   "key": "tarieason",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -106,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Kevin Durant",
-   "key": "kevindurant",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Alperen Sengun",
-   "key": "alperensengun",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Amen Thompson",
-   "key": "amenthompson",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -115,
-   "under": -111,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Luka Doncic",
-   "key": "lukadoncic",
-   "market": "PTS",
-   "line": 31.5,
-   "over": -104,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Ziaire Williams",
-   "key": "ziairewilliams",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -113,
-   "under": -113,
-   "book": "fanduel",
-   "updated": "2026-11-30T21:00:29Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Walker Kessler",
-   "key": "walkerkessler",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jabari Smith Jr",
-   "key": "jabarismith",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Austin Reaves",
-   "key": "austinreaves",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Alperen Sengun",
-   "key": "alperensengun",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Fred VanVleet",
-   "key": "fredvanvleet",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Amen Thompson",
-   "key": "amenthompson",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Luka Doncic",
-   "key": "lukadoncic",
-   "market": "PTS",
-   "line": 31.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Marcus Smart",
-   "key": "marcussmart",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Matisse Thybulle",
-   "key": "matissethybulle",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Jake LaRavia",
-   "key": "jakelaravia",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Kevin Durant",
-   "key": "kevindurant",
-   "market": "PTS",
-   "line": 21.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Quentin Grimes",
-   "key": "quentingrimes",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910064",
-   "player": "Tari Eason",
-   "key": "tarieason",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Naji Marshall",
-   "key": "najimarshall",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -120,
-   "under": -110,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Daniel Gafford",
-   "key": "danielgafford",
-   "market": "PTS",
-   "line": 8.5,
-   "over": 102,
-   "under": -136,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Kyrie Irving",
-   "key": "kyrieirving",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -122,
-   "under": -108,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Zaccharie Risacher",
-   "key": "zaccharierisacher",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 104,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Cooper Flagg",
-   "key": "cooperflagg",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Sam Hauser",
-   "key": "samhauser",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 104,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "P.J. Washington",
-   "key": "pjwashington",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -128,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 27.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Morez Johnson Jr.",
-   "key": "morezjohnson",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -104,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 27.5,
-   "over": -123,
-   "under": -104,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Cooper Flagg",
-   "key": "cooperflagg",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -108,
-   "under": -119,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Kyrie Irving",
-   "key": "kyrieirving",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -125,
-   "under": -102,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "P.J. Washington",
-   "key": "pjwashington",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -124,
-   "under": -103,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -121,
-   "under": -106,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Naji Marshall",
-   "key": "najimarshall",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -117,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Zaccharie Risacher",
-   "key": "zaccharierisacher",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -130,
-   "under": 102,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Sam Hauser",
-   "key": "samhauser",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -124,
-   "under": -103,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Daniel Gafford",
-   "key": "danielgafford",
-   "market": "PTS",
-   "line": 8.5,
-   "over": 103,
-   "under": -131,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Morez Johnson Jr.",
-   "key": "morezjohnson",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -111,
-   "under": -115,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "PTS",
-   "line": 5.5,
-   "over": -107,
-   "under": -119,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:01Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Kyrie Irving",
-   "key": "kyrieirving",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Naji Marshall",
-   "key": "najimarshall",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -105,
-   "under": -130,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Daniel Gafford",
-   "key": "danielgafford",
-   "market": "PTS",
-   "line": 8.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "P.J. Washington",
-   "key": "pjwashington",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Zaccharie Risacher",
-   "key": "zaccharierisacher",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 28.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Morez Johnson Jr.",
-   "key": "morezjohnson",
-   "market": "PTS",
-   "line": 6.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Sam Hauser",
-   "key": "samhauser",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910065",
-   "player": "Cooper Flagg",
-   "key": "cooperflagg",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T21:00:35Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -109,
-   "under": -117,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Tyler Herro",
-   "key": "tylerherro",
-   "market": "PTS",
-   "line": 21.5,
-   "over": -106,
-   "under": -120,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -120,
-   "under": -106,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -118,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "PTS",
-   "line": 14.5,
-   "over": -102,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kyle Kuzma",
-   "key": "kylekuzma",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -107,
-   "under": -119,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kel'el Ware",
-   "key": "kelelware",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -122,
-   "under": -105,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Jaime Jaquez Jr",
-   "key": "jaimejaquez",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -118,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Ryan Rollins",
-   "key": "ryanrollins",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -113,
-   "under": -113,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Brayden Burries",
-   "key": "braydenburries",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -129,
-   "under": 101,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Luke Kornet",
-   "key": "lukekornet",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -117,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Nate Ament",
-   "key": "nateament",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -118,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-11-30T20:59:41Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -110,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -125,
-   "under": -106,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Jaime Jaquez Jr",
-   "key": "jaimejaquez",
-   "market": "PTS",
-   "line": 13.5,
-   "over": 100,
-   "under": -132,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Nate Ament",
-   "key": "nateament",
-   "market": "PTS",
-   "line": 7.5,
-   "over": -102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Ryan Rollins",
-   "key": "ryanrollins",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -130,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Brayden Burries",
-   "key": "braydenburries",
-   "market": "PTS",
-   "line": 12.5,
-   "over": 102,
-   "under": -136,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kyle Kuzma",
-   "key": "kylekuzma",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kel'el Ware",
-   "key": "kelelware",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -108,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Tyler Herro",
-   "key": "tylerherro",
-   "market": "PTS",
-   "line": 20.5,
-   "over": -110,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -110,
-   "under": -120,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 22.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Luke Kornet",
-   "key": "lukekornet",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -120,
-   "under": -110,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:32Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Tyler Herro",
-   "key": "tylerherro",
-   "market": "PTS",
-   "line": 21.5,
-   "over": -111,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Ryan Rollins",
-   "key": "ryanrollins",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kyle Kuzma",
-   "key": "kylekuzma",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Kel'el Ware",
-   "key": "kelelware",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Jaime Jaquez Jr",
-   "key": "jaimejaquez",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Brayden Burries",
-   "key": "braydenburries",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -130,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910066",
-   "player": "Luke Kornet",
-   "key": "lukekornet",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:59:58Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Zion Williamson",
-   "key": "zionwilliamson",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -118,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:36Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Jeremiah Fears",
-   "key": "jeremiahfears",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -126,
-   "under": -101,
-   "book": "draftkings",
-   "updated": "2026-11-30T21:00:36Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "De'Andre Hunter",
-   "key": "deandrehunter",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Darius Acuff Jr.",
-   "key": "dariusacuff",
-   "market": "PTS",
-   "line": 24.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Zach LaVine",
-   "key": "zachlavine",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Zion Williamson",
-   "key": "zionwilliamson",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Keegan Murray",
-   "key": "keeganmurray",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Domantas Sabonis",
-   "key": "domantassabonis",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Jeremiah Fears",
-   "key": "jeremiahfears",
-   "market": "PTS",
-   "line": 19.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-11-30T20:58:30Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Zion Williamson",
-   "key": "zionwilliamson",
-   "market": "PTS",
-   "line": 23.5,
-   "over": -122,
-   "under": -108,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "De'Andre Hunter",
-   "key": "deandrehunter",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -106,
-   "under": -125,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Darius Acuff Jr.",
-   "key": "dariusacuff",
-   "market": "PTS",
-   "line": 24.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Keegan Murray",
-   "key": "keeganmurray",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -106,
-   "under": -125,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Domantas Sabonis",
-   "key": "domantassabonis",
-   "market": "PTS",
-   "line": 15.5,
-   "over": -110,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Jeremiah Fears",
-   "key": "jeremiahfears",
-   "market": "PTS",
-   "line": 18.5,
-   "over": -132,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  },
-  {
-   "game": "401910067",
-   "player": "Zach LaVine",
-   "key": "zachlavine",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -130,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-11-30T20:59:54Z",
-   "fetched": "2026-11-30T21:00:34Z"
-  }
- ],
+ "h2h": {},
+ "props": [],
  "gameLines": [],
  "sections": {
   "standings": {
@@ -244586,914 +240285,24 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-01T04:55:48Z",
+   "fetchedAt": "2026-12-01T05:00:49Z",
    "ok": true,
    "count": 112
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-01T04:55:48Z",
+   "fetchedAt": "2026-12-01T05:00:48Z",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2026-12-01T04:55:48Z",
+   "fetchedAt": "2026-12-01T05:00:49Z",
    "ok": true,
+   "nba": "failed: HTTP Error 404: Not Found",
    "espn": "0 team starting fives from box scores"
-  },
-  "players": {
-   "source": "ESPN game logs",
-   "fetchedAt": "2026-11-30T14:03:13Z",
-   "ok": true,
-   "count": 238,
-   "failures": 0
-  },
-  "h2h": {
-   "source": "ESPN team schedules",
-   "fetchedAt": "2026-11-30T14:03:19Z",
-   "ok": true
-  },
-  "odds": {
-   "source": "The Odds API (US books = reference only; UK game lines)",
-   "fetchedAt": "2026-11-30T23:10:35Z",
-   "ok": true,
-   "creditsUsed": 0,
-   "creditsRemaining": 3,
-   "eventsPriced": 7,
-   "notes": [
-    "Late re-price skipped to protect the rest of the month's credits.",
-    "Priced 0 of 1 games to stay inside the free monthly credits."
-   ],
-   "budgetToday": 0,
-   "gamesLeftThisMonth": 7,
-   "gameMarkets": {
-    "401910061": [
-     "PTS",
-     "REB"
-    ],
-    "401910062": [
-     "PTS",
-     "REB"
-    ],
-    "401910063": [
-     "PTS",
-     "REB"
-    ],
-    "401910064": [
-     "PTS"
-    ],
-    "401910065": [
-     "PTS"
-    ],
-    "401910066": [
-     "PTS"
-    ],
-    "401910067": [
-     "PTS"
-    ]
-   },
-   "runs": [
-    {
-     "at": "2026-11-30T21:00:38Z",
-     "window": "late",
-     "games": [
-      "401910061",
-      "401910062",
-      "401910063",
-      "401910064",
-      "401910065",
-      "401910066",
-      "401910067"
-     ],
-     "credits": 10
-    },
-    {
-     "at": "2026-11-30T21:25:35Z",
-     "window": "reprice",
-     "games": [],
-     "credits": 0,
-     "game": "401910067",
-     "for": [
-      "Zach LaVine"
-     ]
-    },
-    {
-     "at": "2026-11-30T22:55:36Z",
-     "window": "reprice",
-     "games": [],
-     "credits": 0,
-     "game": "401910062",
-     "for": [
-      "Jamal Murray"
-     ]
-    },
-    {
-     "at": "2026-11-30T23:10:35Z",
-     "window": "reprice",
-     "games": [],
-     "credits": 0,
-     "game": "401910062",
-     "for": [
-      "Aaron Gordon",
-      "Christian Braun"
-     ]
-    }
-   ],
-   "markets": [
-    "PTS",
-    "REB"
-   ]
   }
  },
- "lineups": {
-  "401910061": {
-   "away": {
-    "starters": [
-     {
-      "name": "Anthony Davis"
-     },
-     {
-      "name": "AJ Dybantsa"
-     },
-     {
-      "name": "Kyshawn George"
-     },
-     {
-      "name": "Alex Sarr"
-     },
-     {
-      "name": "Trae Young"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:15:35Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Moussa Diabate"
-     },
-     {
-      "name": "Brandon Miller"
-     },
-     {
-      "name": "Naz Reid"
-     },
-     {
-      "name": "Grayson Allen"
-     },
-     {
-      "name": "Coby White"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:15:35Z"
-   }
-  },
-  "401910062": {
-   "away": {
-    "starters": [
-     {
-      "name": "Cameron Johnson"
-     },
-     {
-      "name": "Trevon Brazile"
-     },
-     {
-      "name": "Nikola Jokic"
-     },
-     {
-      "name": "Julian Strawther"
-     },
-     {
-      "name": "Ryan Nembhard"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:15:36Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Duncan Robinson"
-     },
-     {
-      "name": "John Collins"
-     },
-     {
-      "name": "Isaiah Joe"
-     },
-     {
-      "name": "Ausar Thompson"
-     },
-     {
-      "name": "Daniss Jenkins"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:15:36Z"
-   }
-  },
-  "401910063": {
-   "away": {
-    "starters": [
-     {
-      "name": "Isaiah Hartenstein"
-     },
-     {
-      "name": "Shai Gilgeous-Alexander"
-     },
-     {
-      "name": "Micah Peavy"
-     },
-     {
-      "name": "Ajay Mitchell"
-     },
-     {
-      "name": "Bennett Stirtz"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:45:36Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Julius Randle"
-     },
-     {
-      "name": "Michael Porter Jr."
-     },
-     {
-      "name": "Danny Wolf"
-     },
-     {
-      "name": "Day'Ron Sharpe"
-     },
-     {
-      "name": "Mikel Brown Jr."
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:45:36Z"
-   }
-  },
-  "401910064": {
-   "away": {
-    "starters": [
-     {
-      "name": "Jake LaRavia"
-     },
-     {
-      "name": "Walker Kessler"
-     },
-     {
-      "name": "Matisse Thybulle"
-     },
-     {
-      "name": "Luka Doncic"
-     },
-     {
-      "name": "Austin Reaves"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:45:36Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Kevin Durant"
-     },
-     {
-      "name": "Jabari Smith Jr."
-     },
-     {
-      "name": "Alperen Sengun"
-     },
-     {
-      "name": "Fred VanVleet"
-     },
-     {
-      "name": "Amen Thompson"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T00:45:36Z"
-   }
-  },
-  "401910065": {
-   "away": {
-    "starters": [
-     {
-      "name": "Jayson Tatum"
-     },
-     {
-      "name": "Neemias Queta"
-     },
-     {
-      "name": "Derrick White"
-     },
-     {
-      "name": "Baylor Scheierman"
-     },
-     {
-      "name": "Jordan Walsh"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T01:15:35Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Daniel Gafford"
-     },
-     {
-      "name": "Cooper Flagg"
-     },
-     {
-      "name": "Zaccharie Risacher"
-     },
-     {
-      "name": "Kyrie Irving"
-     },
-     {
-      "name": "Max Christie"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T01:15:35Z"
-   }
-  },
-  "401910066": {
-   "away": {
-    "starters": [
-     {
-      "name": "Julian Champagnie"
-     },
-     {
-      "name": "Luke Kornet"
-     },
-     {
-      "name": "De'Aaron Fox"
-     },
-     {
-      "name": "Devin Vassell"
-     },
-     {
-      "name": "Stephon Castle"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T01:15:36Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Kyle Kuzma"
-     },
-     {
-      "name": "Nate Ament"
-     },
-     {
-      "name": "Kel'el Ware"
-     },
-     {
-      "name": "Tyler Herro"
-     },
-     {
-      "name": "Ryan Rollins"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T01:15:36Z"
-   }
-  },
-  "401910067": {
-   "away": {
-    "starters": [
-     {
-      "name": "Zion Williamson"
-     },
-     {
-      "name": "Trendon Watford"
-     },
-     {
-      "name": "DeAndre Jordan"
-     },
-     {
-      "name": "Bryce McGowens"
-     },
-     {
-      "name": "Jeremiah Fears"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T03:10:48Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Domantas Sabonis"
-     },
-     {
-      "name": "De'Andre Hunter"
-     },
-     {
-      "name": "Precious Achiuwa"
-     },
-     {
-      "name": "Keegan Murray"
-     },
-     {
-      "name": "Darius Acuff Jr."
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-01T03:10:48Z"
-   }
-  }
- },
- "lineMoves": {
-  "Mikel Brown Jr.|PTS": {
-   "open": 13.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Mikel Brown Jr.|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Noah Clowney|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Noah Clowney|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Egor Demin|PTS": {
-   "open": 10.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Egor Demin|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Michael Porter Jr.|PTS": {
-   "open": 18.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Michael Porter Jr.|REB": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Julius Randle|PTS": {
-   "open": 20.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Julius Randle|REB": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Day'Ron Sharpe|PTS": {
-   "open": 9.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Day'Ron Sharpe|REB": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Danny Wolf|PTS": {
-   "open": 7.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Danny Wolf|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Sam Hauser|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Payton Pritchard|PTS": {
-   "open": 14.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Neemias Queta|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Baylor Scheierman|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jayson Tatum|PTS": {
-   "open": 27.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Derrick White|PTS": {
-   "open": 14.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Grayson Allen|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Grayson Allen|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Christian Anderson|PTS": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Moussa Diabate|PTS": {
-   "open": 9.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Moussa Diabate|REB": {
-   "open": 10.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Sion James|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Sion James|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Brandon Miller|PTS": {
-   "open": 20.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Brandon Miller|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Naz Reid|PTS": {
-   "open": 18.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Naz Reid|REB": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Coby White|PTS": {
-   "open": 18.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Coby White|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Grant Williams|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Cooper Flagg|PTS": {
-   "open": 22.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Daniel Gafford|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kyrie Irving|PTS": {
-   "open": 19.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Morez Johnson Jr.|PTS": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Naji Marshall|PTS": {
-   "open": 10.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Zaccharie Risacher|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "P.J. Washington|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Cameron Johnson|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Cameron Johnson|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Nikola Jokic|PTS": {
-   "open": 25.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Nikola Jokic|REB": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "John Collins|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "John Collins|REB": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Javonte Green|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Javonte Green|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kevin Huerter|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kevin Huerter|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Daniss Jenkins|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Daniss Jenkins|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Isaiah Joe|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Isaiah Joe|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Paul Reed|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Paul Reed|REB": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ausar Thompson|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ausar Thompson|REB": {
-   "open": 7.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kevin Durant|PTS": {
-   "open": 20.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Tari Eason|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Alperen Sengun|PTS": {
-   "open": 19.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Reed Sheppard|PTS": {
-   "open": 7.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Marcus Smart|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jabari Smith Jr.|PTS": {
-   "open": 13.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Amen Thompson|PTS": {
-   "open": 15.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Fred VanVleet|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Luka Doncic|PTS": {
-   "open": 31.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Quentin Grimes|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Walker Kessler|PTS": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jake LaRavia|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Austin Reaves|PTS": {
-   "open": 20.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Matisse Thybulle|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ziaire Williams|PTS": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Nate Ament|PTS": {
-   "open": 7.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Brayden Burries|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Tyler Herro|PTS": {
-   "open": 21.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kyle Kuzma|PTS": {
-   "open": 13.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ryan Rollins|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kel'el Ware|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jeremiah Fears|PTS": {
-   "open": 18.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Zion Williamson|PTS": {
-   "open": 23.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Alex Caruso|PTS": {
-   "open": 7.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Alex Caruso|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Shai Gilgeous-Alexander|PTS": {
-   "open": 30.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Shai Gilgeous-Alexander|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Isaiah Hartenstein|PTS": {
-   "open": 9.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Isaiah Hartenstein|REB": {
-   "open": 11.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jared McCain|PTS": {
-   "open": 14.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Jared McCain|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ajay Mitchell|PTS": {
-   "open": 18.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Ajay Mitchell|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Bennett Stirtz|PTS": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kenrich Williams|PTS": {
-   "open": 9.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kenrich Williams|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Darius Acuff Jr.|PTS": {
-   "open": 24.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "De'Andre Hunter|PTS": {
-   "open": 15.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Keegan Murray|PTS": {
-   "open": 12.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Domantas Sabonis|PTS": {
-   "open": 15.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Stephon Castle|PTS": {
-   "open": 23.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Julian Champagnie|PTS": {
-   "open": 13.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "De'Aaron Fox|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Luke Kornet|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Devin Vassell|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Bilal Coulibaly|PTS": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Bilal Coulibaly|REB": {
-   "open": 3.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Anthony Davis|PTS": {
-   "open": 22.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Anthony Davis|REB": {
-   "open": 9.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "AJ Dybantsa|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "AJ Dybantsa|REB": {
-   "open": 6.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kyshawn George|PTS": {
-   "open": 15.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Kyshawn George|REB": {
-   "open": 4.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Alex Sarr|PTS": {
-   "open": 8.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Alex Sarr|REB": {
-   "open": 5.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Trae Young|PTS": {
-   "open": 16.5,
-   "at": "2026-11-30T21:00:38Z"
-  },
-  "Trae Young|REB": {
-   "open": 2.5,
-   "at": "2026-11-30T21:00:38Z"
-  }
- }
+ "lineups": {},
+ "lineMoves": {}
 }
