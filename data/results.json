@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-01T00:25:36Z",
+ "generatedAt": "2026-12-01T00:30:36Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 6106,
+  "saved": 6105,
   "graded": 5971,
   "void": 18,
-  "pending": 117
+  "pending": 116
  },
  "strong": {
   "n": 31,
@@ -1287,11 +1287,11 @@
   },
   {
    "slate": "2026-11-30",
-   "saved": 117,
+   "saved": 116,
    "games": 7,
    "graded": 0,
    "void": 0,
-   "pending": 117,
+   "pending": 116,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1477,8 +1477,10 @@
    "mktP": 0.48085,
    "edge": 0.01005,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1624,7 +1626,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1650,7 +1652,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1676,7 +1678,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1702,7 +1704,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1728,7 +1730,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -1756,7 +1758,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
