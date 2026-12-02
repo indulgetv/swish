@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2026-12-02T14:00:33Z",
   "season": 2027,
-  "writtenAt": "2026-12-02T15:48:03Z"
+  "writtenAt": "2026-12-02T15:53:02Z"
  },
  "games": [
   {
@@ -178,7 +178,11 @@
    "completed": false,
    "awayScore": "0",
    "homeScore": "0",
-   "espnLine": null
+   "espnLine": {
+    "details": "MIN -4.5",
+    "overUnder": 213.5,
+    "provider": "DraftKings"
+   }
   }
  ],
  "teams": {
@@ -390666,7 +390670,7 @@
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-02T15:48:02Z",
+   "fetchedAt": "2026-12-02T15:53:02Z",
    "ok": true,
    "count": 11
   },
