@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-03T00:08:13Z",
+ "generatedAt": "2026-12-03T00:18:14Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 6610,
+  "saved": 6606,
   "graded": 6302,
   "void": 22,
-  "pending": 286
+  "pending": 282
  },
  "strong": {
   "n": 31,
@@ -1347,11 +1347,11 @@
   },
   {
    "slate": "2026-12-02",
-   "saved": 286,
+   "saved": 282,
    "games": 11,
    "graded": 0,
    "void": 0,
-   "pending": 286,
+   "pending": 282,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1807,8 +1807,11 @@
    "mktP": 0.47914,
    "edge": 0.01105,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1833,8 +1836,11 @@
    "mktP": 0.47734,
    "edge": 0.01839,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2064,13 +2070,14 @@
    "line": 11.5,
    "side": "under",
    "price": -110,
-   "projection": 9.136,
-   "modelP": 0.50605,
+   "projection": 9.485,
+   "modelP": 0.50396,
    "mktP": 0.4918,
-   "edge": 0.01426,
+   "edge": 0.01217,
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "min_unclear"
    ],
    "actual": null,
