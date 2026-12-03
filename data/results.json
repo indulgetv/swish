@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-03T00:28:14Z",
+ "generatedAt": "2026-12-03T00:38:13Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 6606,
+  "saved": 6604,
   "graded": 6302,
   "void": 22,
-  "pending": 282
+  "pending": 280
  },
  "strong": {
   "n": 31,
@@ -1347,11 +1347,11 @@
   },
   {
    "slate": "2026-12-02",
-   "saved": 282,
+   "saved": 280,
    "games": 11,
    "graded": 0,
    "void": 0,
-   "pending": 282,
+   "pending": 280,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1671,10 +1671,8 @@
    "mktP": 0.44586,
    "edge": 0.01248,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1699,10 +1697,8 @@
    "mktP": 0.43718,
    "edge": 0.01107,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1912,10 +1908,10 @@
    "line": 7.5,
    "side": "over",
    "price": -130,
-   "projection": 9.811,
-   "modelP": 0.54023,
+   "projection": 10.485,
+   "modelP": 0.54382,
    "mktP": 0.52816,
-   "edge": 0.01207,
+   "edge": 0.01566,
    "value": false,
    "verdict": "slight",
    "flags": [],
@@ -2047,10 +2043,8 @@
    "mktP": 0.52854,
    "edge": 0.01303,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2077,8 +2071,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
-    "injury_after_line",
-    "min_unclear"
+    "injury_after_line"
    ],
    "actual": null,
    "result": null,
@@ -2110,7 +2103,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2136,7 +2129,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2164,7 +2157,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2192,7 +2185,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2218,7 +2211,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2244,7 +2237,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
