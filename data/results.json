@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T23:58:13Z",
+ "generatedAt": "2026-12-03T00:08:13Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2064,41 +2064,15 @@
    "line": 11.5,
    "side": "under",
    "price": -110,
-   "projection": 9.423,
-   "modelP": 0.50433,
+   "projection": 9.136,
+   "modelP": 0.50605,
    "mktP": 0.4918,
-   "edge": 0.01254,
+   "edge": 0.01426,
    "value": false,
    "verdict": "check",
    "flags": [
     "min_unclear"
    ],
-   "actual": null,
-   "result": null,
-   "profit": null,
-   "backfilled": false,
-   "locked": null,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-02",
-   "game": "401910078",
-   "away": "CHA",
-   "home": "BOS",
-   "tipoff": "2026-12-03T00:30Z",
-   "player": "Hugo Gonzalez",
-   "team": "BOS",
-   "market": "REB",
-   "line": 3.5,
-   "side": "over",
-   "price": 103,
-   "projection": 4.312,
-   "modelP": 0.47321,
-   "mktP": 0.46087,
-   "edge": 0.01234,
-   "value": false,
-   "verdict": "slight",
-   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2289,7 +2263,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2315,7 +2289,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2341,7 +2315,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2367,7 +2341,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2393,7 +2367,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2419,7 +2393,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2445,7 +2419,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2473,7 +2447,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2501,7 +2475,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2529,7 +2503,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2557,7 +2531,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2585,7 +2559,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2613,7 +2587,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2641,7 +2615,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3568,6 +3542,32 @@
     "big_gap"
    ],
    "actual": 6,
+   "result": "loss",
+   "profit": -10.0,
+   "backfilled": false,
+   "locked": true,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
+  {
+   "slate": "2026-11-30",
+   "game": "401910064",
+   "away": "LAL",
+   "home": "HOU",
+   "tipoff": "2026-12-01T00:30Z",
+   "player": "Walker Kessler",
+   "team": "LAL",
+   "market": "PTS",
+   "line": 11.5,
+   "side": "over",
+   "price": -107,
+   "projection": 13.877,
+   "modelP": 0.49855,
+   "mktP": 0.48562,
+   "edge": 0.01293,
+   "value": false,
+   "verdict": "slight",
+   "flags": [],
+   "actual": 10,
    "result": "loss",
    "profit": -10.0,
    "backfilled": false,
