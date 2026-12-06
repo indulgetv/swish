@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:30:31Z",
+ "generatedAt": "2026-12-06T23:35:30Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -1755,10 +1755,8 @@
    "mktP": 0.52266,
    "edge": 0.01059,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1785,7 +1783,6 @@
    "value": false,
    "verdict": "check",
    "flags": [
-    "min_unclear",
     "big_gap"
    ],
    "actual": null,
@@ -1812,10 +1809,8 @@
    "mktP": 0.47853,
    "edge": 0.01045,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1840,10 +1835,8 @@
    "mktP": 0.51232,
    "edge": 0.01405,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1868,10 +1861,8 @@
    "mktP": 0.50103,
    "edge": 0.01217,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1896,10 +1887,8 @@
    "mktP": 0.51876,
    "edge": 0.01165,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1924,10 +1913,8 @@
    "mktP": 0.47853,
    "edge": 0.01113,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1952,10 +1939,8 @@
    "mktP": 0.41986,
    "edge": 0.01029,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -1975,13 +1960,15 @@
    "line": 7.5,
    "side": "over",
    "price": -125,
-   "projection": 10.129,
-   "modelP": 0.53578,
+   "projection": 10.766,
+   "modelP": 0.5387,
    "mktP": 0.52386,
-   "edge": 0.01192,
+   "edge": 0.01484,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "big_gap"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2034,10 +2021,8 @@
    "mktP": 0.52938,
    "edge": 0.01153,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
