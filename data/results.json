@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-06T14:25:32Z",
+ "generatedAt": "2026-12-06T14:30:42Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 6794,
+  "saved": 6819,
   "graded": 6772,
   "void": 22,
-  "pending": 0
+  "pending": 25
  },
  "strong": {
   "n": 31,
@@ -1467,11 +1467,11 @@
   },
   {
    "slate": "2026-12-06",
-   "saved": 0,
-   "games": 0,
+   "saved": 25,
+   "games": 1,
    "graded": 0,
    "void": 0,
-   "pending": 0,
+   "pending": 25,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1556,6 +1556,34 @@
   }
  },
  "recent": [
+  {
+   "slate": "2026-12-06",
+   "game": "401937096",
+   "away": "PHX",
+   "home": "HOU",
+   "tipoff": "2026-12-06T20:30Z",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "market": "REB",
+   "line": 4.5,
+   "side": "over",
+   "price": 101,
+   "projection": 5.561,
+   "modelP": 0.47543,
+   "mktP": 0.46489,
+   "edge": 0.01054,
+   "value": false,
+   "verdict": "check",
+   "flags": [
+    "status"
+   ],
+   "actual": null,
+   "result": null,
+   "profit": null,
+   "backfilled": false,
+   "locked": null,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
   {
    "slate": "2026-12-05",
    "game": "401909453",
@@ -3656,32 +3684,6 @@
    "actual": 16,
    "result": "win",
    "profit": 8.93,
-   "backfilled": false,
-   "locked": true,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-01",
-   "game": "401910068",
-   "away": "IND",
-   "home": "CLE",
-   "tipoff": "2026-12-02T00:00Z",
-   "player": "Jaylon Tyson",
-   "team": "CLE",
-   "market": "PTS",
-   "line": 11.5,
-   "side": "under",
-   "price": -108,
-   "projection": 8.356,
-   "modelP": 0.5093,
-   "mktP": 0.4896,
-   "edge": 0.0197,
-   "value": false,
-   "verdict": "slight",
-   "flags": [],
-   "actual": 10,
-   "result": "win",
-   "profit": 9.26,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
