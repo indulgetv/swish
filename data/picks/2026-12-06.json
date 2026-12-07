@@ -2244,7 +2244,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": -125,
@@ -2295,7 +2295,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -104,
@@ -2346,7 +2346,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 8.5,
    "openOver": -116,
@@ -2397,7 +2397,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": -110,
@@ -2448,7 +2448,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -126,
@@ -2499,7 +2499,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 13.5,
    "openOver": -107,
@@ -2550,7 +2550,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 3.5,
    "openOver": -111,
@@ -2601,7 +2601,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 23.5,
    "openOver": -124,
@@ -2652,7 +2652,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": -117,
@@ -2703,7 +2703,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 24.5,
    "openOver": -105,
@@ -2754,7 +2754,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 103,
@@ -2805,7 +2805,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 7.5,
    "openOver": -116,
@@ -4375,7 +4375,13 @@
    "openUnder": -104,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 7,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 22.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Brayden Burries|REB": {
    "game": "401937097",
@@ -4427,7 +4433,13 @@
    "openUnder": -107,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 22.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Ousmane Dieng|PTS": {
    "game": "401937097",
@@ -4479,7 +4491,13 @@
    "openUnder": 103,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 9,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 26.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 7.46
   },
   "401937097|Ousmane Dieng|REB": {
    "game": "401937097",
@@ -4531,7 +4549,13 @@
    "openUnder": -145,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 26.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Tyler Herro|PTS": {
    "game": "401937097",
@@ -4583,7 +4607,13 @@
    "openUnder": -125,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 20,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 8.0
   },
   "401937097|Tyler Herro|REB": {
    "game": "401937097",
@@ -4635,7 +4665,13 @@
    "openUnder": -159,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Jaime Jaquez Jr.|PTS": {
    "game": "401937097",
@@ -4687,7 +4723,13 @@
    "openUnder": -119,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 19,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 25.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 9.26
   },
   "401937097|Jaime Jaquez Jr.|REB": {
    "game": "401937097",
@@ -4739,7 +4781,13 @@
    "openUnder": -157,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 8,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 25.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 11.9
   },
   "401937097|Kyle Kuzma|PTS": {
    "game": "401937097",
@@ -4791,7 +4839,13 @@
    "openUnder": -117,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 16.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Kyle Kuzma|REB": {
    "game": "401937097",
@@ -4843,7 +4897,13 @@
    "openUnder": 115,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 0,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 16.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 11.5
   },
   "401937097|Ryan Rollins|PTS": {
    "game": "401937097",
@@ -4895,7 +4955,13 @@
    "openUnder": -129,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 12,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 29.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 7.75
   },
   "401937097|Ryan Rollins|REB": {
    "game": "401937097",
@@ -4947,7 +5013,13 @@
    "openUnder": -151,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 5,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 29.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 11.4
   },
   "401937097|Kel'el Ware|PTS": {
    "game": "401937097",
@@ -4999,7 +5071,13 @@
    "openUnder": -115,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 8,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Kel'el Ware|REB": {
    "game": "401937097",
@@ -5051,7 +5129,13 @@
    "openUnder": -136,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 9,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 7.35
   },
   "401937100|Joan Beringer|PTS": {
    "game": "401937100",
@@ -7896,7 +7980,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 24.5,
    "openOver": -113,
@@ -7947,7 +8031,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 3.5,
    "openOver": 102,
@@ -7998,7 +8082,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 15.5,
    "openOver": -104,
@@ -8049,7 +8133,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -101,
@@ -8100,7 +8184,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": -113,
@@ -8151,7 +8235,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -108,
@@ -8202,7 +8286,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 14.5,
    "openOver": 101,
@@ -8253,7 +8337,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-07T00:25:31Z",
+   "savedAt": "2026-12-07T00:30:30Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": -112,
@@ -8311,7 +8395,13 @@
    "openUnder": -122,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 23,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 9.62
   },
   "401937097|Ace Bailey|REB": {
    "game": "401937097",
@@ -8363,7 +8453,13 @@
    "openUnder": -116,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 5,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Keyonte George|PTS": {
    "game": "401937097",
@@ -8415,7 +8511,13 @@
    "openUnder": -123,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 22,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 36.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 9.52
   },
   "401937097|Keyonte George|REB": {
    "game": "401937097",
@@ -8467,7 +8569,13 @@
    "openUnder": -106,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 5,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 36.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Jaxson Hayes|PTS": {
    "game": "401937097",
@@ -8519,7 +8627,13 @@
    "openUnder": -107,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 18,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 26.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 8.4
   },
   "401937097|Jaxson Hayes|REB": {
    "game": "401937097",
@@ -8571,7 +8685,13 @@
    "openUnder": -140,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 9,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 26.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 10.4
   },
   "401937097|Jusuf Nurkic|PTS": {
    "game": "401937097",
@@ -8623,7 +8743,13 @@
    "openUnder": -116,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 19.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Jusuf Nurkic|REB": {
    "game": "401937097",
@@ -8675,7 +8801,13 @@
    "openUnder": -137,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 8,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 19.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Josh Okogie|PTS": {
    "game": "401937097",
@@ -8727,7 +8859,13 @@
    "openUnder": -102,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 2,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 13.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 9.8
   },
   "401937097|Josh Okogie|REB": {
    "game": "401937097",
@@ -8779,7 +8917,13 @@
    "openUnder": 120,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 0,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 13.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 12.0
   },
   "401937097|Darryn Peterson|PTS": {
    "game": "401937097",
@@ -8831,7 +8975,13 @@
    "openUnder": -108,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 21,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Darryn Peterson|REB": {
    "game": "401937097",
@@ -8883,7 +9033,13 @@
    "openUnder": -138,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 1,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Brice Sensabaugh|PTS": {
    "game": "401937097",
@@ -8935,7 +9091,13 @@
    "openUnder": -117,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 19,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 34.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 9.17
   },
   "401937097|Brice Sensabaugh|REB": {
    "game": "401937097",
@@ -8987,7 +9149,13 @@
    "openUnder": -174,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 34.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937097|Cam Thomas|PTS": {
    "game": "401937097",
@@ -9039,7 +9207,13 @@
    "openUnder": -129,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 14.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": 7.75
   },
   "401937097|Cam Thomas|REB": {
    "game": "401937097",
@@ -9091,7 +9265,13 @@
    "openUnder": 102,
    "firstSaved": "2026-12-06T21:00:41Z",
    "openFetched": "2026-12-06T21:00:39Z",
-   "locked": true
+   "locked": true,
+   "actual": 2,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 14.0,
+   "settledAt": "2026-12-07T00:30:30Z",
+   "profit": -10.0
   },
   "401937099|Bilal Coulibaly|PTS": {
    "game": "401937099",
@@ -10948,5 +11128,5 @@
    "locked": true
   }
  },
- "updated": "2026-12-07T00:25:31Z"
+ "updated": "2026-12-07T00:30:30Z"
 }
