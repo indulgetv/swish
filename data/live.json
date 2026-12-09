@@ -1,11 +1,11 @@
 {
  "meta": {
   "slateDate": "2026-12-09",
-  "mode": "odds",
+  "mode": "light",
   "errors": [],
   "lastFullAt": "2026-12-09T14:00:32Z",
   "season": 2027,
-  "writtenAt": "2026-12-09T22:25:37Z"
+  "writtenAt": "2026-12-09T22:30:37Z"
  },
  "games": [],
  "teams": {
@@ -538,7 +538,7 @@
    "updated": "2026-12-07T16:08Z",
    "returnDate": "2026-12-17",
    "news": "injury",
-   "checks": 476,
+   "checks": 477,
    "since": "2026-12-07T16:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -554,7 +554,7 @@
    "updated": "2026-11-17T21:16Z",
    "returnDate": "2027-03-17",
    "news": "injury",
-   "checks": 6544,
+   "checks": 6545,
    "since": "2026-11-08T22:20:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -570,7 +570,7 @@
    "updated": "2026-11-17T21:08Z",
    "returnDate": "2026-12-19",
    "news": "status",
-   "checks": 4658,
+   "checks": 4659,
    "since": "2026-11-17T21:20:38Z",
    "confirmed": true
   },
@@ -585,7 +585,7 @@
    "updated": "2026-11-13T00:06Z",
    "returnDate": "2026-12-19",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-19T19:38Z",
    "confirmed": true
   },
@@ -600,7 +600,7 @@
    "updated": "2026-09-21T19:50Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-09-21T19:50Z",
    "confirmed": true
   },
@@ -611,11 +611,11 @@
    "status": "Out",
    "rawStatus": "Out",
    "detail": "Left Knee Soreness",
-   "comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
-   "updated": "2026-12-06T20:36Z",
-   "returnDate": "2026-12-10",
+   "comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+   "updated": "2026-12-09T21:34Z",
+   "returnDate": "2026-12-18",
    "news": null,
-   "checks": 2072,
+   "checks": 2073,
    "since": "2026-11-29T22:20:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -631,7 +631,7 @@
    "updated": "2026-11-23T15:22Z",
    "returnDate": "2027-01-27",
    "news": "injury",
-   "checks": 3572,
+   "checks": 3573,
    "since": "2026-11-22T20:50:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -647,7 +647,7 @@
    "updated": "2026-12-08T20:35Z",
    "returnDate": "2026-12-16",
    "news": null,
-   "checks": 7193,
+   "checks": 7194,
    "since": "2026-11-05T22:15:29Z",
    "was": "Questionable",
    "confirmed": true
@@ -663,7 +663,7 @@
    "updated": "2026-12-09T19:35Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 310,
+   "checks": 311,
    "since": "2026-12-08T07:06:55Z",
    "was": "Out",
    "confirmed": true
@@ -679,10 +679,25 @@
    "updated": "2026-11-12T21:35Z",
    "returnDate": "2026-12-13",
    "news": "status",
-   "checks": 5708,
+   "checks": 5709,
    "since": "2026-11-12T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
+  },
+  {
+   "team": "CLE",
+   "player": "Craig Porter Jr.",
+   "pos": "G",
+   "status": "Out",
+   "rawStatus": "Out",
+   "detail": "Illness",
+   "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+   "updated": "2026-12-09T22:09Z",
+   "returnDate": "2026-12-12",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "confirmed": false
   },
   {
    "team": "CLE",
@@ -691,13 +706,29 @@
    "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Illness",
-   "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "updated": "2026-12-07T03:09Z",
+   "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
+   "updated": "2026-12-09T22:05Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 545,
+   "checks": 546,
    "since": "2026-12-07T05:00:45Z",
    "was": "Out",
+   "confirmed": true
+  },
+  {
+   "team": "CLE",
+   "player": "Evan Mobley",
+   "pos": "C",
+   "status": "Out",
+   "rawStatus": "Out",
+   "detail": "Left Toe Sprain",
+   "comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "updated": "2026-12-09T21:49Z",
+   "returnDate": "2026-12-10",
+   "news": null,
+   "checks": 5065,
+   "since": "2026-11-15T22:00:44Z",
+   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -711,7 +742,7 @@
    "updated": "2026-12-01T19:07Z",
    "returnDate": "2027-01-13",
    "news": null,
-   "checks": 1689,
+   "checks": 1690,
    "since": "2026-12-01T19:17:09Z",
    "confirmed": true
   },
@@ -726,25 +757,39 @@
    "updated": "2026-11-30T18:16Z",
    "returnDate": "2026-12-15",
    "news": "injury",
-   "checks": 5474,
+   "checks": 5475,
    "since": "2026-11-13T23:40:31Z",
    "confirmed": true
   },
   {
-   "team": "CLE",
-   "player": "Evan Mobley",
-   "pos": "C",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Left Toe Sprain",
-   "comment": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-   "updated": "2026-11-30T18:11Z",
+   "team": "DAL",
+   "player": "Walter Clayton Jr.",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Left Knee Sprain",
+   "comment": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+   "updated": "2026-12-09T22:21Z",
    "returnDate": "2026-12-10",
-   "news": "status",
-   "checks": 5064,
-   "since": "2026-11-15T22:00:44Z",
-   "was": "Questionable",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "confirmed": false
+  },
+  {
+   "team": "DAL",
+   "player": "P.J. Washington",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Illness",
+   "comment": "Washington (illness) is questionable for Thursday's game against Portland.",
+   "updated": "2026-12-09T22:19Z",
+   "returnDate": "2026-12-10",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "confirmed": false
   },
   {
    "team": "DAL",
@@ -757,40 +802,8 @@
    "updated": "2026-12-07T15:11Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-22T20:10Z",
-   "confirmed": true
-  },
-  {
-   "team": "DAL",
-   "player": "Marcus Sasser",
-   "pos": "G",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Left Leg",
-   "comment": "Sasser (leg) won't play Friday against the Spurs.",
-   "updated": "2026-12-06T19:01Z",
-   "returnDate": "2026-12-10",
-   "news": null,
-   "checks": 651,
-   "since": "2026-12-06T19:15:32Z",
-   "was": "Out",
-   "confirmed": true
-  },
-  {
-   "team": "DAL",
-   "player": "Caleb Martin",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Left Ankle Sprain",
-   "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-   "updated": "2026-12-05T01:43Z",
-   "returnDate": "2026-12-10",
-   "news": null,
-   "checks": 999,
-   "since": "2026-12-05T01:51:22Z",
-   "was": "Doubtful",
    "confirmed": true
   },
   {
@@ -804,7 +817,7 @@
    "updated": "2026-12-01T23:22Z",
    "returnDate": "2026-12-19",
    "news": "status",
-   "checks": 8453,
+   "checks": 8454,
    "since": "2026-10-30T22:20:29Z",
    "confirmed": true
   },
@@ -819,7 +832,7 @@
    "updated": "2026-11-26T23:59Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-29T22:06Z",
    "confirmed": true
   },
@@ -834,7 +847,7 @@
    "updated": "2026-12-08T19:45Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 439,
+   "checks": 440,
    "since": "2026-12-07T19:50:44Z",
    "confirmed": true
   },
@@ -849,7 +862,7 @@
    "updated": "2026-12-02T22:45Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 1653,
+   "checks": 1654,
    "since": "2026-12-01T22:22:24Z",
    "was": "Questionable",
    "confirmed": true
@@ -858,32 +871,33 @@
    "team": "DET",
    "player": "Javonte Green",
    "pos": "G",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Left Groin",
-   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "updated": "2026-12-06T14:59Z",
-   "returnDate": "2026-12-10",
+   "status": "Out",
+   "rawStatus": "Out",
+   "detail": "Left Groin Strain",
+   "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+   "updated": "2026-12-09T22:19Z",
+   "returnDate": "2026-12-13",
    "news": null,
-   "checks": 699,
-   "since": "2026-12-06T15:15:31Z",
-   "was": "Out",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "was": "Questionable",
+   "confirmed": false
   },
   {
    "team": "DET",
    "player": "Paul Reed",
    "pos": "F",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Right Ankle",
-   "comment": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
-   "updated": "2026-12-06T04:12Z",
-   "returnDate": "2026-12-10",
+   "status": "Out",
+   "rawStatus": "Out",
+   "detail": "Right Ankle Sprain",
+   "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+   "updated": "2026-12-09T22:14Z",
+   "returnDate": "2026-12-13",
    "news": null,
-   "checks": 805,
-   "since": "2026-12-06T02:20:48Z",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "was": "Questionable",
+   "confirmed": false
   },
   {
    "team": "DET",
@@ -892,11 +906,11 @@
    "status": "Out",
    "rawStatus": "Out",
    "detail": "Right Knee",
-   "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-   "updated": "2026-12-04T22:19Z",
-   "returnDate": "2026-12-10",
+   "comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+   "updated": "2026-12-09T22:08Z",
+   "returnDate": "2026-12-13",
    "news": null,
-   "checks": 1505,
+   "checks": 1506,
    "since": "2026-12-02T18:23:04Z",
    "was": "Questionable",
    "confirmed": true
@@ -910,9 +924,9 @@
    "detail": "Left Ankle Sprain",
    "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "updated": "2026-12-02T20:03Z",
-   "returnDate": "2026-12-10",
+   "returnDate": "2026-12-13",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-25T14:56Z",
    "confirmed": true
   },
@@ -927,7 +941,7 @@
    "updated": "2026-11-24T18:33Z",
    "returnDate": "2026-12-26",
    "news": "injury",
-   "checks": 4228,
+   "checks": 4229,
    "since": "2026-11-19T22:00:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -939,11 +953,11 @@
    "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Knee",
-   "comment": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "updated": "2026-12-08T15:41Z",
+   "comment": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
+   "updated": "2026-12-09T21:32Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 269,
+   "checks": 270,
    "since": "2026-12-08T16:00:33Z",
    "was": "Out",
    "confirmed": true
@@ -959,7 +973,7 @@
    "updated": "2026-11-06T21:26Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-28T14:25Z",
    "confirmed": true
   },
@@ -974,7 +988,7 @@
    "updated": "2026-10-16T16:14Z",
    "returnDate": "2026-12-30",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-16T16:14Z",
    "confirmed": true
   },
@@ -989,7 +1003,7 @@
    "updated": "2026-10-16T16:11Z",
    "returnDate": "2027-01-02",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-16T16:11Z",
    "confirmed": true
   },
@@ -1002,9 +1016,9 @@
    "detail": "Knee",
    "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
    "updated": "2026-12-06T22:20Z",
-   "returnDate": "2026-12-10",
+   "returnDate": "2026-12-13",
    "news": null,
-   "checks": 621,
+   "checks": 622,
    "since": "2026-12-06T22:25:36Z",
    "confirmed": true
   },
@@ -1019,7 +1033,7 @@
    "updated": "2026-12-04T18:42Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 1084,
+   "checks": 1085,
    "since": "2026-12-04T18:41:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -1035,7 +1049,7 @@
    "updated": "2026-10-28T21:41Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-28T21:41Z",
    "confirmed": true
   },
@@ -1050,7 +1064,7 @@
    "updated": "2026-12-04T20:51Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1481,
+   "checks": 1482,
    "since": "2026-12-02T21:33:14Z",
    "was": "Questionable",
    "confirmed": true
@@ -1066,7 +1080,7 @@
    "updated": "2026-10-15T01:03Z",
    "returnDate": "2026-12-31",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-15T01:03Z",
    "confirmed": true
   },
@@ -1081,7 +1095,7 @@
    "updated": "2026-08-26T20:04Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-08-26T20:04Z",
    "confirmed": true
   },
@@ -1096,7 +1110,7 @@
    "updated": "2026-12-08T20:48Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 215,
+   "checks": 216,
    "since": "2026-12-08T20:55:40Z",
    "confirmed": true
   },
@@ -1111,7 +1125,7 @@
    "updated": "2026-12-08T20:43Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 215,
+   "checks": 216,
    "since": "2026-12-08T20:55:40Z",
    "confirmed": true
   },
@@ -1126,7 +1140,7 @@
    "updated": "2026-12-09T05:33Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 110,
+   "checks": 111,
    "since": "2026-12-09T05:50:43Z",
    "was": "Out",
    "confirmed": true
@@ -1142,7 +1156,7 @@
    "updated": "2026-12-09T01:36Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 158,
+   "checks": 159,
    "since": "2026-12-09T01:50:44Z",
    "was": "Questionable",
    "confirmed": true
@@ -1158,7 +1172,7 @@
    "updated": "2026-11-23T23:07Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 3555,
+   "checks": 3556,
    "since": "2026-11-22T22:30:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1174,7 +1188,7 @@
    "updated": "2026-11-17T23:18Z",
    "returnDate": "2027-01-18",
    "news": "injury",
-   "checks": 5061,
+   "checks": 5062,
    "since": "2026-11-15T22:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1190,7 +1204,7 @@
    "updated": "2026-11-07T17:24Z",
    "returnDate": "2027-01-18",
    "news": null,
-   "checks": 6813,
+   "checks": 6814,
    "since": "2026-11-07T18:20:28Z",
    "confirmed": true
   },
@@ -1205,7 +1219,7 @@
    "updated": "2026-12-09T18:28Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 364,
+   "checks": 365,
    "since": "2026-12-08T02:35:48Z",
    "was": "Out",
    "confirmed": true
@@ -1221,7 +1235,7 @@
    "updated": "2026-12-09T18:26Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 335,
+   "checks": 336,
    "since": "2026-12-08T05:00:48Z",
    "was": "Out",
    "confirmed": true
@@ -1237,7 +1251,7 @@
    "updated": "2026-11-30T19:18Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 2066,
+   "checks": 2067,
    "since": "2026-11-29T22:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1253,7 +1267,7 @@
    "updated": "2026-12-07T20:00Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-05T20:53Z",
    "confirmed": true
   },
@@ -1268,7 +1282,7 @@
    "updated": "2026-12-07T19:55Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 5055,
+   "checks": 5056,
    "since": "2026-11-15T22:45:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1284,7 +1298,7 @@
    "updated": "2026-12-07T03:11Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 545,
+   "checks": 546,
    "since": "2026-12-07T05:00:45Z",
    "was": "Out",
    "confirmed": true
@@ -1300,7 +1314,7 @@
    "updated": "2026-12-05T22:10Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1854,
+   "checks": 1855,
    "since": "2026-11-30T23:00:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1316,24 +1330,8 @@
    "updated": "2026-10-29T18:33Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-29T18:33Z",
-   "confirmed": true
-  },
-  {
-   "team": "NOP",
-   "player": "Karlo Matkovic",
-   "pos": "F",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Left Achilles Soreness",
-   "comment": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "updated": "2026-12-08T15:13Z",
-   "returnDate": "2026-12-10",
-   "news": null,
-   "checks": 269,
-   "since": "2026-12-08T16:00:33Z",
-   "was": "Out",
    "confirmed": true
   },
   {
@@ -1343,11 +1341,27 @@
    "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Left Foot",
-   "comment": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "updated": "2026-12-08T15:13Z",
+   "comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+   "updated": "2026-12-09T22:00Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 269,
+   "checks": 270,
+   "since": "2026-12-08T16:00:33Z",
+   "was": "Out",
+   "confirmed": true
+  },
+  {
+   "team": "NOP",
+   "player": "Karlo Matkovic",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Left Achilles Soreness",
+   "comment": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+   "updated": "2026-12-09T21:57Z",
+   "returnDate": "2026-12-10",
+   "news": null,
+   "checks": 270,
    "since": "2026-12-08T16:00:33Z",
    "was": "Out",
    "confirmed": true
@@ -1363,7 +1377,7 @@
    "updated": "2026-11-25T16:11Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 2984,
+   "checks": 2985,
    "since": "2026-11-25T16:20:33Z",
    "confirmed": true
   },
@@ -1374,11 +1388,11 @@
    "status": "Out",
    "rawStatus": "Out",
    "detail": "Right Foot Plantar Fasciitis",
-   "comment": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
-   "updated": "2026-12-09T17:58Z",
-   "returnDate": "2026-12-10",
+   "comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+   "updated": "2026-12-09T22:10Z",
+   "returnDate": "2026-12-12",
    "news": null,
-   "checks": 852,
+   "checks": 853,
    "since": "2026-12-05T22:15:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1390,11 +1404,11 @@
    "status": "Questionable",
    "rawStatus": "Day-To-Day",
    "detail": "Right Hamstring Soreness",
-   "comment": "Anunoby (hamstring) was a full participant in Wednesday's practice, Steve Popper of Newsday reports.",
-   "updated": "2026-12-09T17:55Z",
+   "comment": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
+   "updated": "2026-12-09T21:52Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 545,
+   "checks": 546,
    "since": "2026-12-07T05:00:45Z",
    "was": "Out",
    "confirmed": true
@@ -1410,7 +1424,7 @@
    "updated": "2026-12-07T16:31Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 471,
+   "checks": 472,
    "since": "2026-12-07T16:40:36Z",
    "confirmed": true
   },
@@ -1425,7 +1439,7 @@
    "updated": "2026-12-01T23:35Z",
    "returnDate": "2026-12-10",
    "news": "status",
-   "checks": 3116,
+   "checks": 3117,
    "since": "2026-11-24T23:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1441,7 +1455,7 @@
    "updated": "2026-11-23T18:43Z",
    "returnDate": "2027-03-02",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-28T23:41Z",
    "confirmed": true
   },
@@ -1456,7 +1470,7 @@
    "updated": "2026-11-18T00:01Z",
    "returnDate": "2027-01-31",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-27T21:43Z",
    "confirmed": true
   },
@@ -1471,7 +1485,7 @@
    "updated": "2026-10-31T01:16Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-26T22:05Z",
    "confirmed": true
   },
@@ -1486,7 +1500,7 @@
    "updated": "2026-10-31T01:02Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 8450,
+   "checks": 8451,
    "since": "2026-10-30T22:35:30Z",
    "confirmed": true
   },
@@ -1501,7 +1515,7 @@
    "updated": "2026-12-05T17:16Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-09-28T21:33Z",
    "confirmed": true
   },
@@ -1516,7 +1530,7 @@
    "updated": "2026-12-05T17:15Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-17T22:19Z",
    "confirmed": true
   },
@@ -1531,7 +1545,7 @@
    "updated": "2026-12-05T17:14Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-29T18:29Z",
    "confirmed": true
   },
@@ -1546,9 +1560,24 @@
    "updated": "2026-12-04T17:10Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-24T16:47Z",
    "confirmed": true
+  },
+  {
+   "team": "PHI",
+   "player": "Adem Bona",
+   "pos": "C",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Back",
+   "comment": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
+   "updated": "2026-12-09T22:14Z",
+   "returnDate": "2026-12-10",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-09T22:30:37Z",
+   "confirmed": false
   },
   {
    "team": "PHI",
@@ -1557,11 +1586,11 @@
    "status": "Out",
    "rawStatus": "Out",
    "detail": "Left Hamstring",
-   "comment": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
-   "updated": "2026-12-09T17:27Z",
-   "returnDate": "2026-12-10",
+   "comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
+   "updated": "2026-12-09T22:11Z",
+   "returnDate": "2026-12-12",
    "news": null,
-   "checks": 1862,
+   "checks": 1863,
    "since": "2026-11-30T22:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1577,7 +1606,7 @@
    "updated": "2026-12-09T17:26Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1859,
+   "checks": 1860,
    "since": "2026-11-30T22:30:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1593,7 +1622,7 @@
    "updated": "2026-10-06T19:17Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-06T19:17Z",
    "confirmed": true
   },
@@ -1608,7 +1637,7 @@
    "updated": "2026-09-11T16:03Z",
    "returnDate": "2027-02-03",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-09-11T16:03Z",
    "confirmed": true
   },
@@ -1623,7 +1652,7 @@
    "updated": "2026-12-06T15:16Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 697,
+   "checks": 698,
    "since": "2026-12-06T15:25:32Z",
    "was": "Out",
    "confirmed": true
@@ -1639,7 +1668,7 @@
    "updated": "2026-12-05T01:11Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1456,
+   "checks": 1457,
    "since": "2026-12-03T01:18:23Z",
    "was": "Questionable",
    "confirmed": true
@@ -1655,7 +1684,7 @@
    "updated": "2026-12-05T01:06Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1839,
+   "checks": 1840,
    "since": "2026-12-01T00:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1671,7 +1700,7 @@
    "updated": "2026-11-11T19:56Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 7350,
+   "checks": 7351,
    "since": "2026-11-05T04:20:41Z",
    "confirmed": true
   },
@@ -1686,7 +1715,7 @@
    "updated": "2026-08-24T20:23Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-08-24T20:23Z",
    "confirmed": true
   },
@@ -1701,7 +1730,7 @@
    "updated": "2026-12-02T22:46Z",
    "returnDate": "2026-12-16",
    "news": "injury",
-   "checks": 1872,
+   "checks": 1873,
    "since": "2026-11-30T21:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1717,7 +1746,7 @@
    "updated": "2026-10-21T04:22Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-21T04:22Z",
    "confirmed": true
   },
@@ -1732,7 +1761,7 @@
    "updated": "2026-12-09T05:33Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 113,
+   "checks": 114,
    "since": "2026-12-09T05:35:43Z",
    "was": "Out",
    "confirmed": true
@@ -1748,7 +1777,7 @@
    "updated": "2026-12-09T05:03Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 119,
+   "checks": 120,
    "since": "2026-12-09T05:05:43Z",
    "confirmed": true
   },
@@ -1763,7 +1792,7 @@
    "updated": "2026-12-09T03:43Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 140,
+   "checks": 141,
    "since": "2026-12-09T03:20:43Z",
    "confirmed": true
   },
@@ -1778,7 +1807,7 @@
    "updated": "2026-12-07T22:59Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-28T18:24Z",
    "confirmed": true
   },
@@ -1793,7 +1822,7 @@
    "updated": "2026-12-03T23:20Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-05T21:43Z",
    "confirmed": true
   },
@@ -1806,9 +1835,9 @@
    "detail": "Left Knee Inflammation",
    "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
    "updated": "2026-12-09T19:14Z",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-22",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-29T15:39Z",
    "confirmed": true
   },
@@ -1823,7 +1852,7 @@
    "updated": "2026-12-09T17:53Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 401,
+   "checks": 402,
    "since": "2026-12-07T23:15:37Z",
    "was": "Doubtful",
    "confirmed": true
@@ -1839,7 +1868,7 @@
    "updated": "2026-12-07T15:38Z",
    "returnDate": "2026-12-22",
    "news": "status",
-   "checks": 633,
+   "checks": 634,
    "since": "2026-12-06T21:20:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1855,7 +1884,7 @@
    "updated": "2026-12-08T19:12Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 5948,
+   "checks": 5949,
    "since": "2026-11-11T18:35:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -1871,7 +1900,7 @@
    "updated": "2026-12-08T19:08Z",
    "returnDate": "2026-12-23",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-27T19:25Z",
    "confirmed": true
   },
@@ -1886,7 +1915,7 @@
    "updated": "2026-12-06T00:07Z",
    "returnDate": "2026-12-10",
    "news": null,
-   "checks": 1458,
+   "checks": 1459,
    "since": "2026-12-03T01:08:24Z",
    "was": "Questionable",
    "confirmed": true
@@ -1902,25 +1931,9 @@
    "updated": "2026-12-05T21:34Z",
    "returnDate": "2026-12-16",
    "news": "injury",
-   "checks": 860,
+   "checks": 861,
    "since": "2026-12-05T21:35:31Z",
    "was": "Questionable",
-   "confirmed": true
-  },
-  {
-   "team": "WAS",
-   "player": "Deandre Ayton",
-   "pos": "C",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Illness",
-   "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-   "updated": "2026-12-07T03:10Z",
-   "returnDate": "2026-12-10",
-   "news": null,
-   "checks": 545,
-   "since": "2026-12-07T05:00:45Z",
-   "was": "Out",
    "confirmed": true
   },
   {
@@ -1934,7 +1947,7 @@
    "updated": "2026-12-02T20:48Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-01T19:11Z",
    "confirmed": true
   },
@@ -1949,7 +1962,7 @@
    "updated": "2026-11-29T22:24Z",
    "returnDate": "2026-12-12",
    "news": null,
-   "checks": 962,
+   "checks": 963,
    "since": "2026-12-05T05:06:32Z",
    "was": "Probable",
    "confirmed": true
@@ -1965,7 +1978,7 @@
    "updated": "2026-10-28T18:38Z",
    "returnDate": "2027-02-25",
    "news": "status",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-10-28T18:38Z",
    "confirmed": true
   },
@@ -1980,7 +1993,7 @@
    "updated": "2026-07-30T20:11Z",
    "returnDate": "2027-04-02",
    "news": "injury",
-   "checks": 8484,
+   "checks": 8485,
    "since": "2026-07-30T20:11Z",
    "confirmed": true
   }
@@ -76834,13 +76847,13 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-09T20:55:37Z",
+   "fetchedAt": "2026-12-09T22:30:37Z",
    "ok": true,
-   "count": 94
+   "count": 95
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-09T22:25:37Z",
+   "fetchedAt": "2026-12-09T22:30:37Z",
    "ok": true,
    "count": 0
   }
