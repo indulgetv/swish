@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T20:55:29Z",
+ "generatedAt": "2026-12-11T21:00:40Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 7532,
+  "saved": 7558,
   "graded": 7506,
   "void": 26,
-  "pending": 0
+  "pending": 26
  },
  "strong": {
   "n": 31,
@@ -1587,11 +1587,11 @@
   },
   {
    "slate": "2026-12-11",
-   "saved": 0,
-   "games": 0,
+   "saved": 26,
+   "games": 1,
    "graded": 0,
    "void": 0,
-   "pending": 0,
+   "pending": 26,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1676,6 +1676,32 @@
   }
  },
  "recent": [
+  {
+   "slate": "2026-12-11",
+   "game": "401909456",
+   "away": "SAS",
+   "home": "BOS",
+   "tipoff": "2026-12-12T01:00Z",
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "market": "PTS",
+   "line": 8.5,
+   "side": "over",
+   "price": -127,
+   "projection": 11.195,
+   "modelP": 0.53939,
+   "mktP": 0.52561,
+   "edge": 0.01378,
+   "value": false,
+   "verdict": "slight",
+   "flags": [],
+   "actual": null,
+   "result": null,
+   "profit": null,
+   "backfilled": false,
+   "locked": null,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
   {
    "slate": "2026-12-10",
    "game": "401937117",
@@ -3766,32 +3792,6 @@
    "actual": 9,
    "result": "win",
    "profit": 8.7,
-   "backfilled": false,
-   "locked": true,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-06",
-   "game": "401937100",
-   "away": "LAC",
-   "home": "MIN",
-   "tipoff": "2026-12-07T00:00Z",
-   "player": "Brook Lopez",
-   "team": "LAC",
-   "market": "PTS",
-   "line": 11.5,
-   "side": "over",
-   "price": -109,
-   "projection": 14.776,
-   "modelP": 0.50435,
-   "mktP": 0.49071,
-   "edge": 0.01364,
-   "value": false,
-   "verdict": "slight",
-   "flags": [],
-   "actual": 1,
-   "result": "loss",
-   "profit": -10.0,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
