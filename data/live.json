@@ -1,24 +1,140 @@
 {
  "meta": {
-  "slateDate": "2026-12-11",
+  "slateDate": "2026-12-12",
   "mode": "light",
   "errors": [],
   "lastFullAt": "2026-12-11T14:00:17Z",
   "season": 2027,
-  "writtenAt": "2026-12-12T04:55:46Z"
+  "writtenAt": "2026-12-12T05:00:47Z"
  },
  "games": [
   {
-   "id": "401909456",
-   "away": "SAS",
-   "home": "BOS",
-   "tipoff": "2026-12-12T01:00Z",
-   "state": "post",
-   "status": "Final",
-   "completed": true,
-   "awayScore": "84",
-   "homeScore": "94",
-   "espnLine": null
+   "id": "401910090",
+   "away": "MIL",
+   "home": "MEM",
+   "tipoff": "2026-12-12T22:00Z",
+   "state": "pre",
+   "status": "12/12 - 5:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "MEM -9.5",
+    "overUnder": 225.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910091",
+   "away": "CHA",
+   "home": "WAS",
+   "tipoff": "2026-12-13T00:00Z",
+   "state": "pre",
+   "status": "12/12 - 7:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "CHA -1.5",
+    "overUnder": 217.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910092",
+   "away": "ORL",
+   "home": "PHI",
+   "tipoff": "2026-12-13T00:30Z",
+   "state": "pre",
+   "status": "12/12 - 7:30 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "PHI -3.5",
+    "overUnder": 215.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910093",
+   "away": "GSW",
+   "home": "CLE",
+   "tipoff": "2026-12-13T01:00Z",
+   "state": "pre",
+   "status": "12/12 - 8:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "CLE -3.5",
+    "overUnder": 233.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910094",
+   "away": "NYK",
+   "home": "MIA",
+   "tipoff": "2026-12-13T01:30Z",
+   "state": "pre",
+   "status": "12/12 - 8:30 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "MIA -2.5",
+    "overUnder": 224.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910095",
+   "away": "MIN",
+   "home": "PHX",
+   "tipoff": "2026-12-13T02:00Z",
+   "state": "pre",
+   "status": "12/12 - 9:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "MIN -2.5",
+    "overUnder": 216.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910096",
+   "away": "DEN",
+   "home": "UTA",
+   "tipoff": "2026-12-13T02:30Z",
+   "state": "pre",
+   "status": "12/12 - 9:30 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "DEN -5.5",
+    "overUnder": 235.5,
+    "provider": "DraftKings"
+   }
+  },
+  {
+   "id": "401910097",
+   "away": "ATL",
+   "home": "POR",
+   "tipoff": "2026-12-13T03:00Z",
+   "state": "pre",
+   "status": "12/12 - 10:00 PM EST",
+   "completed": false,
+   "awayScore": "0",
+   "homeScore": "0",
+   "espnLine": {
+    "details": "POR -1.5",
+    "overUnder": 227.5,
+    "provider": "DraftKings"
+   }
   }
  ],
  "teams": {
@@ -154,7 +270,7 @@
    "name": "Timberwolves",
    "displayName": "Minnesota Timberwolves",
    "color": "#266092",
-   "record": "18-6",
+   "record": "18-7",
    "alt": "#79bc43"
   },
   "GSW": {
@@ -163,7 +279,7 @@
    "name": "Warriors",
    "displayName": "Golden State Warriors",
    "color": "#fdb927",
-   "record": "12-10",
+   "record": "13-10",
    "alt": "#1d428a"
   },
   "NOP": {
@@ -181,7 +297,7 @@
    "name": "Nuggets",
    "displayName": "Denver Nuggets",
    "color": "#0e2240",
-   "record": "12-9",
+   "record": "12-10",
    "alt": "#fec524"
   },
   "UTA": {
@@ -190,7 +306,7 @@
    "name": "Jazz",
    "displayName": "Utah Jazz",
    "color": "#4e008e",
-   "record": "6-18",
+   "record": "7-18",
    "alt": "#79a3dc"
   },
   "SAS": {
@@ -289,7 +405,7 @@
    "name": "Grizzlies",
    "displayName": "Memphis Grizzlies",
    "color": "#5d76a9",
-   "record": "16-8",
+   "record": "16-9",
    "alt": "#12173f"
   }
  },
@@ -551,7 +667,7 @@
    "updated": "2026-12-11T20:12Z",
    "returnDate": "2027-01-07",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-19T19:38Z",
    "confirmed": true
   },
@@ -566,7 +682,7 @@
    "updated": "2026-12-07T16:08Z",
    "returnDate": "2026-12-17",
    "news": "injury",
-   "checks": 973,
+   "checks": 974,
    "since": "2026-12-07T16:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -582,7 +698,7 @@
    "updated": "2026-11-17T21:16Z",
    "returnDate": "2027-03-17",
    "news": "injury",
-   "checks": 7041,
+   "checks": 7042,
    "since": "2026-11-08T22:20:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -598,7 +714,7 @@
    "updated": "2026-11-17T21:08Z",
    "returnDate": "2026-12-19",
    "news": "status",
-   "checks": 5155,
+   "checks": 5156,
    "since": "2026-11-17T21:20:38Z",
    "confirmed": true
   },
@@ -613,7 +729,7 @@
    "updated": "2026-09-21T19:50Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-09-21T19:50Z",
    "confirmed": true
   },
@@ -628,7 +744,7 @@
    "updated": "2026-12-11T02:40Z",
    "returnDate": "2026-12-13",
    "news": "injury",
-   "checks": 233,
+   "checks": 234,
    "since": "2026-12-11T02:49:26Z",
    "confirmed": true
   },
@@ -643,7 +759,7 @@
    "updated": "2026-12-09T21:34Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 2569,
+   "checks": 2570,
    "since": "2026-11-29T22:20:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -659,7 +775,7 @@
    "updated": "2026-11-23T15:22Z",
    "returnDate": "2027-01-27",
    "news": "injury",
-   "checks": 4069,
+   "checks": 4070,
    "since": "2026-11-22T20:50:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -675,7 +791,7 @@
    "updated": "2026-12-10T22:44Z",
    "returnDate": "2026-12-18",
    "news": "injury",
-   "checks": 7690,
+   "checks": 7691,
    "since": "2026-11-05T22:15:29Z",
    "was": "Questionable",
    "confirmed": true
@@ -691,7 +807,7 @@
    "updated": "2026-12-10T16:41Z",
    "returnDate": "2026-12-21",
    "news": null,
-   "checks": 6205,
+   "checks": 6206,
    "since": "2026-11-12T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -706,8 +822,8 @@
    "comment": "Porter (illness) is questionable for Saturday's game against the Warriors.",
    "updated": "2026-12-11T19:49Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 206,
+   "news": "status",
+   "checks": 207,
    "since": "2026-12-11T05:04:27Z",
    "was": "Out",
    "confirmed": true
@@ -722,8 +838,8 @@
    "comment": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
    "updated": "2026-12-11T19:47Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 206,
+   "news": "status",
+   "checks": 207,
    "since": "2026-12-11T05:04:27Z",
    "was": "Out",
    "confirmed": true
@@ -739,7 +855,7 @@
    "updated": "2026-12-01T19:07Z",
    "returnDate": "2027-01-13",
    "news": null,
-   "checks": 2186,
+   "checks": 2187,
    "since": "2026-12-01T19:17:09Z",
    "confirmed": true
   },
@@ -754,7 +870,7 @@
    "updated": "2026-11-30T18:16Z",
    "returnDate": "2026-12-15",
    "news": "injury",
-   "checks": 5971,
+   "checks": 5972,
    "since": "2026-11-13T23:40:31Z",
    "confirmed": true
   },
@@ -769,7 +885,7 @@
    "updated": "2026-12-07T15:11Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-22T20:10Z",
    "confirmed": true
   },
@@ -784,7 +900,7 @@
    "updated": "2026-12-01T23:22Z",
    "returnDate": "2026-12-19",
    "news": null,
-   "checks": 8950,
+   "checks": 8951,
    "since": "2026-10-30T22:20:29Z",
    "confirmed": true
   },
@@ -798,8 +914,8 @@
    "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
    "updated": "2026-11-26T23:59Z",
    "returnDate": "2026-12-14",
-   "news": "status",
-   "checks": 8981,
+   "news": null,
+   "checks": 8982,
    "since": "2026-10-29T22:06Z",
    "confirmed": true
   },
@@ -814,7 +930,7 @@
    "updated": "2026-12-02T22:45Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 2150,
+   "checks": 2151,
    "since": "2026-12-01T22:22:24Z",
    "was": "Questionable",
    "confirmed": true
@@ -830,7 +946,7 @@
    "updated": "2026-12-11T20:19Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-25T14:56Z",
    "confirmed": true
   },
@@ -845,7 +961,7 @@
    "updated": "2026-12-11T03:25Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 206,
+   "checks": 207,
    "since": "2026-12-11T05:04:27Z",
    "was": "Out",
    "confirmed": true
@@ -861,7 +977,7 @@
    "updated": "2026-12-11T03:25Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 206,
+   "checks": 207,
    "since": "2026-12-11T05:04:27Z",
    "was": "Out",
    "confirmed": true
@@ -877,7 +993,7 @@
    "updated": "2026-12-10T20:24Z",
    "returnDate": "2026-12-27",
    "news": "status",
-   "checks": 2002,
+   "checks": 2003,
    "since": "2026-12-02T18:23:04Z",
    "was": "Questionable",
    "confirmed": true
@@ -893,7 +1009,7 @@
    "updated": "2026-11-24T18:33Z",
    "returnDate": "2026-12-27",
    "news": "injury",
-   "checks": 4725,
+   "checks": 4726,
    "since": "2026-11-19T22:00:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -908,8 +1024,8 @@
    "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
    "updated": "2026-12-11T18:39Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 193,
+   "news": "status",
+   "checks": 194,
    "since": "2026-12-11T06:09:27Z",
    "was": "Out",
    "confirmed": true
@@ -924,8 +1040,8 @@
    "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
    "updated": "2026-12-11T18:36Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 123,
+   "news": "status",
+   "checks": 124,
    "since": "2026-12-11T18:40:29Z",
    "confirmed": true
   },
@@ -939,8 +1055,8 @@
    "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
    "updated": "2026-12-11T18:33Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 193,
+   "news": "status",
+   "checks": 194,
    "since": "2026-12-11T06:09:27Z",
    "was": "Out",
    "confirmed": true
@@ -956,7 +1072,7 @@
    "updated": "2026-12-11T01:09Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-16T16:14Z",
    "confirmed": true
   },
@@ -971,7 +1087,7 @@
    "updated": "2026-12-11T01:02Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-16T16:11Z",
    "confirmed": true
   },
@@ -986,7 +1102,7 @@
    "updated": "2026-11-06T21:26Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-28T14:25Z",
    "confirmed": true
   },
@@ -1001,7 +1117,7 @@
    "updated": "2026-12-04T18:42Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 1581,
+   "checks": 1582,
    "since": "2026-12-04T18:41:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -1017,7 +1133,7 @@
    "updated": "2026-10-28T21:41Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-28T21:41Z",
    "confirmed": true
   },
@@ -1032,7 +1148,7 @@
    "updated": "2026-12-11T01:50Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 242,
+   "checks": 243,
    "since": "2026-12-11T02:04:26Z",
    "was": "Questionable",
    "confirmed": true
@@ -1048,7 +1164,7 @@
    "updated": "2026-10-15T01:03Z",
    "returnDate": "2026-12-31",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-15T01:03Z",
    "confirmed": true
   },
@@ -1063,7 +1179,7 @@
    "updated": "2026-08-26T20:04Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-08-26T20:04Z",
    "confirmed": true
   },
@@ -1078,7 +1194,7 @@
    "updated": "2026-12-11T05:55Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 195,
+   "checks": 196,
    "since": "2026-12-11T05:59:27Z",
    "was": "Out",
    "confirmed": true
@@ -1094,7 +1210,7 @@
    "updated": "2026-12-10T19:22Z",
    "returnDate": "2027-01-03",
    "news": "status",
-   "checks": 320,
+   "checks": 321,
    "since": "2026-12-10T19:29:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -1110,7 +1226,7 @@
    "updated": "2026-11-23T23:07Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 4052,
+   "checks": 4053,
    "since": "2026-11-22T22:30:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1126,7 +1242,7 @@
    "updated": "2026-11-17T23:18Z",
    "returnDate": "2027-01-18",
    "news": "injury",
-   "checks": 5558,
+   "checks": 5559,
    "since": "2026-11-15T22:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1142,7 +1258,7 @@
    "updated": "2026-11-07T17:24Z",
    "returnDate": "2027-01-18",
    "news": null,
-   "checks": 7310,
+   "checks": 7311,
    "since": "2026-11-07T18:20:28Z",
    "confirmed": true
   },
@@ -1150,15 +1266,18 @@
    "team": "MIA",
    "player": "Pelle Larsson",
    "pos": "G",
-   "status": "Questionable",
+   "status": "Doubtful",
    "rawStatus": "Day-To-Day",
    "detail": "Ankle",
    "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
    "updated": "2026-12-11T21:52Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 85,
-   "since": "2026-12-11T21:55:39Z",
+   "espnStatus": "Questionable",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -1171,8 +1290,8 @@
    "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
    "updated": "2026-12-11T21:38Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 206,
+   "news": "status",
+   "checks": 207,
    "since": "2026-12-11T05:04:27Z",
    "was": "Out",
    "confirmed": true
@@ -1187,8 +1306,8 @@
    "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
    "updated": "2026-12-11T21:36Z",
    "returnDate": "2026-12-14",
-   "news": null,
-   "checks": 87,
+   "news": "status",
+   "checks": 88,
    "since": "2026-12-11T21:45:39Z",
    "confirmed": true
   },
@@ -1203,7 +1322,7 @@
    "updated": "2026-11-30T19:18Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 2563,
+   "checks": 2564,
    "since": "2026-11-29T22:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1218,8 +1337,8 @@
    "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns.",
    "updated": "2026-12-12T00:11Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 193,
+   "news": "status",
+   "checks": 194,
    "since": "2026-12-11T06:09:27Z",
    "was": "Out",
    "confirmed": true
@@ -1228,16 +1347,18 @@
    "team": "MIN",
    "player": "Jaylen Clark",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Out",
    "detail": "Right Hamstring Strain",
    "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "updated": "2026-12-11T23:45Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 5552,
-   "since": "2026-11-15T22:45:41Z",
-   "was": "Questionable",
+   "espnStatus": "Out",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Out",
    "confirmed": true
   },
   {
@@ -1251,7 +1372,7 @@
    "updated": "2026-12-11T23:40Z",
    "returnDate": "2026-12-14",
    "news": "injury",
-   "checks": 2351,
+   "checks": 2352,
    "since": "2026-11-30T23:00:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1267,7 +1388,7 @@
    "updated": "2026-12-07T20:00Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-05T20:53Z",
    "confirmed": true
   },
@@ -1282,7 +1403,7 @@
    "updated": "2026-10-29T18:33Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-29T18:33Z",
    "confirmed": true
   },
@@ -1297,7 +1418,7 @@
    "updated": "2026-12-10T23:35Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 269,
+   "checks": 270,
    "since": "2026-12-10T23:49:19Z",
    "was": "Questionable",
    "confirmed": true
@@ -1313,7 +1434,7 @@
    "updated": "2026-12-10T23:34Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 269,
+   "checks": 270,
    "since": "2026-12-10T23:49:19Z",
    "was": "Questionable",
    "confirmed": true
@@ -1329,7 +1450,7 @@
    "updated": "2026-11-25T16:11Z",
    "returnDate": "2026-12-11",
    "news": null,
-   "checks": 3481,
+   "checks": 3482,
    "since": "2026-11-25T16:20:33Z",
    "confirmed": true
   },
@@ -1343,8 +1464,8 @@
    "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
    "updated": "2026-12-11T21:58Z",
    "returnDate": "2026-12-14",
-   "news": null,
-   "checks": 83,
+   "news": "status",
+   "checks": 84,
    "since": "2026-12-11T22:05:39Z",
    "confirmed": true
   },
@@ -1358,8 +1479,8 @@
    "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
    "updated": "2026-12-11T21:56Z",
    "returnDate": "2026-12-14",
-   "news": null,
-   "checks": 1349,
+   "news": "status",
+   "checks": 1350,
    "since": "2026-12-05T22:15:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1374,8 +1495,8 @@
    "comment": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
    "updated": "2026-12-11T21:49Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 180,
+   "news": "status",
+   "checks": 181,
    "since": "2026-12-11T07:16:23Z",
    "was": "Out",
    "confirmed": true
@@ -1391,7 +1512,7 @@
    "updated": "2026-12-10T00:07Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 3613,
+   "checks": 3614,
    "since": "2026-11-24T23:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1407,7 +1528,7 @@
    "updated": "2026-11-23T18:43Z",
    "returnDate": "2027-03-02",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-28T23:41Z",
    "confirmed": true
   },
@@ -1422,7 +1543,7 @@
    "updated": "2026-11-18T00:01Z",
    "returnDate": "2027-01-31",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-27T21:43Z",
    "confirmed": true
   },
@@ -1437,7 +1558,7 @@
    "updated": "2026-10-31T01:16Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-26T22:05Z",
    "confirmed": true
   },
@@ -1452,7 +1573,7 @@
    "updated": "2026-10-31T01:02Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 8947,
+   "checks": 8948,
    "since": "2026-10-30T22:35:30Z",
    "confirmed": true
   },
@@ -1466,8 +1587,8 @@
    "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
    "updated": "2026-12-11T22:36Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 76,
+   "news": "status",
+   "checks": 77,
    "since": "2026-12-11T22:40:38Z",
    "confirmed": true
   },
@@ -1482,7 +1603,7 @@
    "updated": "2026-12-11T04:48Z",
    "returnDate": "2027-01-01",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-09-28T21:33Z",
    "confirmed": true
   },
@@ -1497,7 +1618,7 @@
    "updated": "2026-12-05T17:15Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-17T22:19Z",
    "confirmed": true
   },
@@ -1512,7 +1633,7 @@
    "updated": "2026-12-05T17:14Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-29T18:29Z",
    "confirmed": true
   },
@@ -1527,7 +1648,7 @@
    "updated": "2026-12-04T17:10Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-24T16:47Z",
    "confirmed": true
   },
@@ -1541,8 +1662,8 @@
    "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
    "updated": "2026-12-11T22:13Z",
    "returnDate": "2026-12-14",
-   "news": null,
-   "checks": 2356,
+   "news": "status",
+   "checks": 2357,
    "since": "2026-11-30T22:30:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1557,8 +1678,8 @@
    "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
    "updated": "2026-12-11T22:06Z",
    "returnDate": "2026-12-14",
-   "news": null,
-   "checks": 2359,
+   "news": "status",
+   "checks": 2360,
    "since": "2026-11-30T22:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1574,7 +1695,7 @@
    "updated": "2026-10-06T19:17Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-06T19:17Z",
    "confirmed": true
   },
@@ -1582,16 +1703,18 @@
    "team": "PHX",
    "player": "Luke Kennard",
    "pos": "G",
-   "status": "Questionable",
+   "status": "Doubtful",
    "rawStatus": "Day-To-Day",
    "detail": "Back",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
    "updated": "2026-12-12T04:00Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 194,
-   "since": "2026-12-11T06:04:28Z",
-   "was": "Out",
+   "espnStatus": "Questionable",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -1605,7 +1728,7 @@
    "updated": "2026-09-11T16:03Z",
    "returnDate": "2027-02-03",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-09-11T16:03Z",
    "confirmed": true
   },
@@ -1619,8 +1742,8 @@
    "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
    "updated": "2026-12-12T01:18Z",
    "returnDate": "2026-12-15",
-   "news": null,
-   "checks": 44,
+   "news": "status",
+   "checks": 45,
    "since": "2026-12-12T01:20:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1629,16 +1752,18 @@
    "team": "POR",
    "player": "Damian Lillard",
    "pos": "G",
-   "status": "Out",
+   "status": "Doubtful",
    "rawStatus": "Out",
    "detail": "Right Calf Soreness",
    "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
    "updated": "2026-12-12T01:16Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 2336,
-   "since": "2026-12-01T00:20:35Z",
-   "was": "Questionable",
+   "espnStatus": "Out",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Out",
    "confirmed": true
   },
   {
@@ -1652,7 +1777,7 @@
    "updated": "2026-11-11T19:56Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 7847,
+   "checks": 7848,
    "since": "2026-11-05T04:20:41Z",
    "confirmed": true
   },
@@ -1667,7 +1792,7 @@
    "updated": "2026-08-24T20:23Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-08-24T20:23Z",
    "confirmed": true
   },
@@ -1682,7 +1807,7 @@
    "updated": "2026-12-02T22:46Z",
    "returnDate": "2026-12-16",
    "news": "injury",
-   "checks": 2369,
+   "checks": 2370,
    "since": "2026-11-30T21:20:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1698,7 +1823,7 @@
    "updated": "2026-10-21T04:22Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-21T04:22Z",
    "confirmed": true
   },
@@ -1713,7 +1838,7 @@
    "updated": "2026-12-12T02:48Z",
    "returnDate": "2026-12-13",
    "news": null,
-   "checks": 25,
+   "checks": 26,
    "since": "2026-12-12T02:55:39Z",
    "confirmed": true
   },
@@ -1728,7 +1853,7 @@
    "updated": "2026-12-10T17:35Z",
    "returnDate": "2026-12-13",
    "news": "status",
-   "checks": 340,
+   "checks": 341,
    "since": "2026-12-10T17:49:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -1743,8 +1868,8 @@
    "comment": "Harris (calf) has been ruled out for Friday's game against Boston.",
    "updated": "2026-12-10T17:28Z",
    "returnDate": "2026-12-13",
-   "news": "status",
-   "checks": 8981,
+   "news": null,
+   "checks": 8982,
    "since": "2026-10-28T18:24Z",
    "confirmed": true
   },
@@ -1759,7 +1884,7 @@
    "updated": "2026-12-10T16:22Z",
    "returnDate": "2027-01-01",
    "news": "status",
-   "checks": 355,
+   "checks": 356,
    "since": "2026-12-10T16:34:09Z",
    "was": "Questionable",
    "confirmed": true
@@ -1774,8 +1899,8 @@
    "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "updated": "2026-12-03T23:20Z",
    "returnDate": "2026-12-13",
-   "news": "status",
-   "checks": 8981,
+   "news": null,
+   "checks": 8982,
    "since": "2026-10-05T21:43Z",
    "confirmed": true
   },
@@ -1790,7 +1915,7 @@
    "updated": "2026-12-11T04:28Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-29T15:39Z",
    "confirmed": true
   },
@@ -1805,7 +1930,7 @@
    "updated": "2026-12-07T15:38Z",
    "returnDate": "2026-12-22",
    "news": "status",
-   "checks": 1130,
+   "checks": 1131,
    "since": "2026-12-06T21:20:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1814,16 +1939,18 @@
    "team": "UTA",
    "player": "Svi Mykhailiuk",
    "pos": "G",
-   "status": "Out",
+   "status": "Questionable",
    "rawStatus": "Out",
    "detail": "Left Calf Strain",
    "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
    "updated": "2026-12-12T00:14Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 1955,
-   "since": "2026-12-03T01:08:24Z",
-   "was": "Questionable",
+   "espnStatus": "Out",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Out",
    "confirmed": true
   },
   {
@@ -1836,8 +1963,8 @@
    "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
    "updated": "2026-12-12T00:10Z",
    "returnDate": "2026-12-12",
-   "news": null,
-   "checks": 55,
+   "news": "status",
+   "checks": 56,
    "since": "2026-12-12T00:25:38Z",
    "confirmed": true
   },
@@ -1852,7 +1979,7 @@
    "updated": "2026-12-08T19:08Z",
    "returnDate": "2026-12-23",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-27T19:25Z",
    "confirmed": true
   },
@@ -1867,7 +1994,7 @@
    "updated": "2026-12-05T21:34Z",
    "returnDate": "2026-12-16",
    "news": "injury",
-   "checks": 1357,
+   "checks": 1358,
    "since": "2026-12-05T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1883,7 +2010,7 @@
    "updated": "2026-12-02T20:48Z",
    "returnDate": "2026-12-14",
    "news": null,
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-01T19:11Z",
    "confirmed": true
   },
@@ -1891,19 +2018,17 @@
    "team": "WAS",
    "player": "Felix Okpara",
    "pos": "F",
-   "status": "Probable",
+   "status": "Out",
    "rawStatus": "Suspension",
    "detail": "Suspension",
    "comment": "Okpara (illness) is available for Friday's game against Toronto.",
    "updated": "2026-11-29T22:24Z",
    "returnDate": "2026-12-12",
-   "espnStatus": "Out",
-   "statusFrom": "report",
-   "news": "status",
-   "checks": 206,
-   "since": "2026-12-11T05:04:27Z",
-   "was": "Out",
-   "confirmed": true
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-12T05:00:46Z",
+   "was": "Probable",
+   "confirmed": false
   },
   {
    "team": "WAS",
@@ -1916,7 +2041,7 @@
    "updated": "2026-10-28T18:38Z",
    "returnDate": "2027-02-25",
    "news": "status",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-10-28T18:38Z",
    "confirmed": true
   },
@@ -1931,7 +2056,7 @@
    "updated": "2026-07-30T20:11Z",
    "returnDate": "2027-04-02",
    "news": "injury",
-   "checks": 8981,
+   "checks": 8982,
    "since": "2026-07-30T20:11Z",
    "confirmed": true
   }
@@ -41830,921 +41955,8 @@
    ]
   }
  ],
- "h2h": {
-  "401909456": [
-   {
-    "d": "2026-11-29",
-    "home": "SAS",
-    "away": "BOS",
-    "hp": 126,
-    "ap": 105
-   },
-   {
-    "d": "2026-03-11",
-    "home": "SAS",
-    "away": "BOS",
-    "hp": 125,
-    "ap": 116
-   },
-   {
-    "d": "2026-01-11",
-    "home": "BOS",
-    "away": "SAS",
-    "hp": 95,
-    "ap": 100
-   }
-  ]
- },
- "props": [
-  {
-   "game": "401909456",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "PTS",
-   "line": 4.5,
-   "over": -102,
-   "under": -130,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -112,
-   "under": -118,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -130,
-   "under": -102,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -128,
-   "under": -104,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "PTS",
-   "line": 30.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -108,
-   "under": -122,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 25.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 11.5,
-   "over": -132,
-   "under": 100,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -104,
-   "under": -128,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "REB",
-   "line": 4.5,
-   "over": -158,
-   "under": 118,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "REB",
-   "line": 3.5,
-   "over": -118,
-   "under": -112,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "REB",
-   "line": 2.5,
-   "over": -172,
-   "under": 128,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "REB",
-   "line": 6.5,
-   "over": -114,
-   "under": -114,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "REB",
-   "line": 11.5,
-   "over": -136,
-   "under": 102,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "REB",
-   "line": 4.5,
-   "over": 104,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -154,
-   "under": 116,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "REB",
-   "line": 5.5,
-   "over": 104,
-   "under": -138,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Mitchell Robinson",
-   "key": "mitchellrobinson",
-   "market": "REB",
-   "line": 6.5,
-   "over": -136,
-   "under": 102,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "REB",
-   "line": 7.5,
-   "over": 102,
-   "under": -136,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 106,
-   "under": -140,
-   "book": "fanduel",
-   "updated": "2026-12-11T20:59:56Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "PTS",
-   "line": 30.5,
-   "over": -109,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 26.5,
-   "over": -105,
-   "under": -121,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -116,
-   "under": -110,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -112,
-   "under": -114,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -104,
-   "under": -122,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -122,
-   "under": -105,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -117,
-   "under": -109,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -106,
-   "under": -121,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -103,
-   "under": -124,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -108,
-   "under": -118,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 8.5,
-   "over": -125,
-   "under": -102,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Mitchell Robinson",
-   "key": "mitchellrobinson",
-   "market": "PTS",
-   "line": 4.5,
-   "over": -118,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "PTS",
-   "line": 4.5,
-   "over": -110,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "REB",
-   "line": 11.5,
-   "over": -129,
-   "under": -102,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "REB",
-   "line": 7.5,
-   "over": -109,
-   "under": -121,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Mitchell Robinson",
-   "key": "mitchellrobinson",
-   "market": "REB",
-   "line": 6.5,
-   "over": -135,
-   "under": 103,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "REB",
-   "line": 6.5,
-   "over": -121,
-   "under": -108,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "REB",
-   "line": 5.5,
-   "over": 105,
-   "under": -139,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "REB",
-   "line": 4.5,
-   "over": -156,
-   "under": 118,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "REB",
-   "line": 4.5,
-   "over": -113,
-   "under": -116,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "REB",
-   "line": 4.5,
-   "over": 101,
-   "under": -134,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -143,
-   "under": 109,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "REB",
-   "line": 3.5,
-   "over": -122,
-   "under": -107,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 109,
-   "under": -144,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "REB",
-   "line": 2.5,
-   "over": -177,
-   "under": 134,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "REB",
-   "line": 2.5,
-   "over": -137,
-   "under": 104,
-   "book": "draftkings",
-   "updated": "2026-12-11T21:00:37Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "PTS",
-   "line": 12.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "PTS",
-   "line": 29.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "PTS",
-   "line": 25.5,
-   "over": -120,
-   "under": -111,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "PTS",
-   "line": 17.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "PTS",
-   "line": 10.5,
-   "over": -155,
-   "under": 115,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "PTS",
-   "line": 9.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "PTS",
-   "line": 13.5,
-   "over": -120,
-   "under": -110,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "PTS",
-   "line": 4.5,
-   "over": -115,
-   "under": -115,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "PTS",
-   "line": 16.5,
-   "over": -110,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Mitchell Robinson",
-   "key": "mitchellrobinson",
-   "market": "PTS",
-   "line": 4.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "PTS",
-   "line": 9.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Derrick White",
-   "key": "derrickwhite",
-   "market": "REB",
-   "line": 3.5,
-   "over": 100,
-   "under": -135,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Dylan Harper",
-   "key": "dylanharper",
-   "market": "REB",
-   "line": 4.5,
-   "over": -111,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Paul George",
-   "key": "paulgeorge",
-   "market": "REB",
-   "line": 5.5,
-   "over": 115,
-   "under": -155,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Devin Vassell",
-   "key": "devinvassell",
-   "market": "REB",
-   "line": 3.5,
-   "over": -155,
-   "under": 115,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "De'Aaron Fox",
-   "key": "deaaronfox",
-   "market": "REB",
-   "line": 3.5,
-   "over": -140,
-   "under": 105,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Stephon Castle",
-   "key": "stephoncastle",
-   "market": "REB",
-   "line": 5.5,
-   "over": -111,
-   "under": -120,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Jayson Tatum",
-   "key": "jaysontatum",
-   "market": "REB",
-   "line": 7.5,
-   "over": -105,
-   "under": -125,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Victor Wembanyama",
-   "key": "victorwembanyama",
-   "market": "REB",
-   "line": 12.5,
-   "over": 110,
-   "under": -150,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Neemias Queta",
-   "key": "neemiasqueta",
-   "market": "REB",
-   "line": 7.5,
-   "over": 130,
-   "under": -175,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Baylor Scheierman",
-   "key": "baylorscheierman",
-   "market": "REB",
-   "line": 2.5,
-   "over": -155,
-   "under": 115,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Payton Pritchard",
-   "key": "paytonpritchard",
-   "market": "REB",
-   "line": 3.5,
-   "over": 125,
-   "under": -165,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Mitchell Robinson",
-   "key": "mitchellrobinson",
-   "market": "REB",
-   "line": 6.5,
-   "over": -125,
-   "under": -105,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  },
-  {
-   "game": "401909456",
-   "player": "Julian Champagnie",
-   "key": "julianchampagnie",
-   "market": "REB",
-   "line": 4.5,
-   "over": -135,
-   "under": 100,
-   "book": "betmgm",
-   "updated": "2026-12-11T20:59:10Z",
-   "fetched": "2026-12-11T21:00:39Z"
-  }
- ],
+ "h2h": {},
+ "props": [],
  "gameLines": [],
  "sections": {
   "standings": {
@@ -42754,218 +41966,24 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-12T04:55:46Z",
+   "fetchedAt": "2026-12-12T05:00:46Z",
    "ok": true,
    "count": 90
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-12T04:55:45Z",
+   "fetchedAt": "2026-12-12T05:00:45Z",
    "ok": true,
-   "count": 1
+   "count": 8
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2026-12-12T04:55:45Z",
+   "fetchedAt": "2026-12-12T05:00:46Z",
    "ok": true,
+   "nba": "failed: HTTP Error 404: Not Found",
    "espn": "0 team starting fives from box scores"
-  },
-  "players": {
-   "source": "ESPN game logs",
-   "fetchedAt": "2026-12-11T14:00:36Z",
-   "ok": true,
-   "count": 33,
-   "failures": 0
-  },
-  "h2h": {
-   "source": "ESPN team schedules",
-   "fetchedAt": "2026-12-11T14:00:37Z",
-   "ok": true
-  },
-  "odds": {
-   "source": "The Odds API (US books = reference only; UK game lines)",
-   "fetchedAt": "2026-12-11T21:00:40Z",
-   "ok": true,
-   "creditsUsed": 2,
-   "creditsRemaining": 372,
-   "eventsPriced": 1,
-   "notes": [],
-   "budgetToday": 2,
-   "gamesLeftThisMonth": 151,
-   "gameMarkets": {
-    "401909456": [
-     "PTS",
-     "REB"
-    ]
-   },
-   "runs": [
-    {
-     "at": "2026-12-11T21:00:40Z",
-     "window": "late",
-     "games": [
-      "401909456"
-     ],
-     "credits": 2
-    }
-   ],
-   "markets": [
-    "PTS",
-    "REB"
-   ]
   }
  },
- "lineups": {
-  "401909456": {
-   "away": {
-    "starters": [
-     {
-      "name": "Victor Wembanyama"
-     },
-     {
-      "name": "De'Aaron Fox"
-     },
-     {
-      "name": "Devin Vassell"
-     },
-     {
-      "name": "Stephon Castle"
-     },
-     {
-      "name": "Dylan Harper"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-12T01:15:38Z"
-   },
-   "home": {
-    "starters": [
-     {
-      "name": "Paul George"
-     },
-     {
-      "name": "Jayson Tatum"
-     },
-     {
-      "name": "Neemias Queta"
-     },
-     {
-      "name": "Derrick White"
-     },
-     {
-      "name": "Jordan Walsh"
-     }
-    ],
-    "status": "started",
-    "source": "ESPN box score",
-    "fetchedAt": "2026-12-12T01:15:38Z"
-   }
-  }
- },
- "lineMoves": {
-  "Paul George|PTS": {
-   "open": 17.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Paul George|REB": {
-   "open": 4.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Payton Pritchard|PTS": {
-   "open": 13.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Payton Pritchard|REB": {
-   "open": 2.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Neemias Queta|PTS": {
-   "open": 8.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Neemias Queta|REB": {
-   "open": 6.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Mitchell Robinson|PTS": {
-   "open": 4.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Mitchell Robinson|REB": {
-   "open": 6.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Baylor Scheierman|PTS": {
-   "open": 4.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Baylor Scheierman|REB": {
-   "open": 2.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Jayson Tatum|PTS": {
-   "open": 25.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Jayson Tatum|REB": {
-   "open": 7.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Derrick White|PTS": {
-   "open": 12.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Derrick White|REB": {
-   "open": 3.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Stephon Castle|PTS": {
-   "open": 16.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Stephon Castle|REB": {
-   "open": 5.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Julian Champagnie|PTS": {
-   "open": 9.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Julian Champagnie|REB": {
-   "open": 4.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "De'Aaron Fox|PTS": {
-   "open": 12.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "De'Aaron Fox|REB": {
-   "open": 3.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Dylan Harper|PTS": {
-   "open": 16.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Dylan Harper|REB": {
-   "open": 4.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Devin Vassell|PTS": {
-   "open": 10.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Devin Vassell|REB": {
-   "open": 3.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Victor Wembanyama|PTS": {
-   "open": 30.5,
-   "at": "2026-12-11T21:00:40Z"
-  },
-  "Victor Wembanyama|REB": {
-   "open": 11.5,
-   "at": "2026-12-11T21:00:40Z"
-  }
- }
+ "lineups": {},
+ "lineMoves": {}
 }
