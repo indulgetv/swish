@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T00:30:09Z",
+ "generatedAt": "2026-12-14T00:35:13Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
   "saved": 7917,
-  "graded": 7780,
+  "graded": 7795,
   "void": 28,
-  "pending": 109
+  "pending": 94
  },
  "strong": {
   "n": 31,
@@ -21,46 +21,46 @@
   "avgPrice": 1.91
  },
  "leans": {
-  "n": 2180,
-  "wins": 1091,
-  "losses": 1089,
+  "n": 2182,
+  "wins": 1092,
+  "losses": 1090,
   "pushes": 0,
   "hitRate": 0.5005,
-  "profit": -1163.37,
-  "roi": -0.0534,
+  "profit": -1162.97,
+  "roi": -0.0533,
   "avgPrice": 1.898
  },
  "all": {
-  "n": 7780,
-  "wins": 3896,
-  "losses": 3884,
+  "n": 7795,
+  "wins": 3902,
+  "losses": 3893,
   "pushes": 0,
-  "hitRate": 0.5008,
-  "profit": -4419.82,
-  "roi": -0.0568,
+  "hitRate": 0.5006,
+  "profit": -4451.27,
+  "roi": -0.0571,
   "avgPrice": 1.897
  },
  "accuracy": {
-  "n": 7780,
-  "brierMarket": 0.24785,
+  "n": 7795,
+  "brierMarket": 0.24786,
   "brierSwish": 0.24812,
-  "brierModel": 0.25397,
-  "skillSwish": -0.0011,
-  "skillModel": -0.0247
+  "brierModel": 0.254,
+  "skillSwish": -0.001,
+  "skillModel": -0.0248
  },
  "calibration": [
   {
    "from": 0.5,
    "to": 0.53,
-   "n": 2625,
+   "n": 2627,
    "predicted": 0.5145,
-   "actual": 0.5147
+   "actual": 0.5143
   },
   {
    "from": 0.53,
    "to": 0.56,
-   "n": 1162,
-   "predicted": 0.5424,
+   "n": 1164,
+   "predicted": 0.5423,
    "actual": 0.5026
   },
   {
@@ -86,9 +86,9 @@
   }
  ],
  "projection": {
-  "n": 7780,
-  "maeSwish": 3.566,
-  "maeLine": 3.473
+  "n": 7795,
+  "maeSwish": 3.568,
+  "maeLine": 3.475
  },
  "clv": {
   "leans": {
@@ -180,13 +180,13 @@
    "avgPrice": 1.885
   },
   "REB": {
-   "n": 710,
-   "wins": 346,
-   "losses": 364,
+   "n": 712,
+   "wins": 347,
+   "losses": 365,
    "pushes": 0,
-   "hitRate": 0.4873,
-   "profit": -513.95,
-   "roi": -0.0724,
+   "hitRate": 0.4874,
+   "profit": -513.55,
+   "roi": -0.0721,
    "avgPrice": 1.919
   },
   "AST": {
@@ -255,13 +255,13 @@
     "avgPrice": null
    },
    "leans": {
-    "n": 940,
-    "wins": 476,
-    "losses": 464,
+    "n": 942,
+    "wins": 477,
+    "losses": 465,
     "pushes": 0,
     "hitRate": 0.5064,
-    "profit": -294.26,
-    "roi": -0.0313,
+    "profit": -293.86,
+    "roi": -0.0312,
     "avgPrice": 1.91
    }
   },
@@ -1649,9 +1649,9 @@
    "slate": "2026-12-13",
    "saved": 157,
    "games": 6,
-   "graded": 48,
+   "graded": 63,
    "void": 0,
-   "pending": 109,
+   "pending": 94,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -1664,37 +1664,37 @@
     "avgPrice": null
    },
    "leans": {
-    "n": 10,
-    "wins": 4,
-    "losses": 6,
+    "n": 12,
+    "wins": 5,
+    "losses": 7,
     "pushes": 0,
-    "hitRate": 0.4,
-    "profit": -20.28,
-    "roi": -0.2028,
-    "avgPrice": 1.915
+    "hitRate": 0.4167,
+    "profit": -19.88,
+    "roi": -0.1657,
+    "avgPrice": 1.917
    },
    "strongCumProfit": -52.59
   }
  ],
  "overs": {
   "listed": {
-   "n": 3133,
-   "wins": 1487,
-   "losses": 1646,
+   "n": 3139,
+   "wins": 1489,
+   "losses": 1650,
    "pushes": 0,
-   "hitRate": 0.4746,
-   "profit": -2955.6,
-   "roi": -0.0943,
+   "hitRate": 0.4744,
+   "profit": -2973.88,
+   "roi": -0.0947,
    "avgPrice": 1.919,
    "predicted": 0.499
   },
   "allOvers": {
-   "n": 7780,
-   "wins": 3751,
-   "losses": 4029,
+   "n": 7795,
+   "wins": 3758,
+   "losses": 4037,
    "pushes": 0,
    "hitRate": 0.4821,
-   "profit": -7081.56,
+   "profit": -7096.56,
    "roi": -0.091,
    "avgPrice": 1.899,
    "predicted": 0.4961
@@ -1723,13 +1723,13 @@
     "predicted": 0.5671
    },
    "low": {
-    "n": 2949,
-    "wins": 1382,
-    "losses": 1567,
+    "n": 2955,
+    "wins": 1384,
+    "losses": 1571,
     "pushes": 0,
-    "hitRate": 0.4686,
-    "profit": -2887.72,
-    "roi": -0.0979,
+    "hitRate": 0.4684,
+    "profit": -2906.0,
+    "roi": -0.0983,
     "avgPrice": 1.933,
     "predicted": 0.4947
    }
@@ -2247,9 +2247,9 @@
    "value": false,
    "verdict": "slight",
    "flags": [],
-   "actual": null,
-   "result": null,
-   "profit": null,
+   "actual": 3,
+   "result": "loss",
+   "profit": -10.0,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
@@ -2351,9 +2351,9 @@
    "value": false,
    "verdict": "slight",
    "flags": [],
-   "actual": null,
-   "result": null,
-   "profit": null,
+   "actual": 5,
+   "result": "win",
+   "profit": 10.4,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
