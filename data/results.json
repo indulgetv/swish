@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T00:35:27Z",
+ "generatedAt": "2026-12-15T00:40:27Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 8186,
+  "saved": 8188,
   "graded": 7889,
   "void": 28,
-  "pending": 269
+  "pending": 271
  },
  "strong": {
   "n": 31,
@@ -1677,11 +1677,11 @@
   },
   {
    "slate": "2026-12-14",
-   "saved": 269,
+   "saved": 271,
    "games": 11,
    "graded": 0,
    "void": 0,
-   "pending": 269,
+   "pending": 271,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -2276,7 +2276,6 @@
    "verdict": "check",
    "flags": [
     "injury_after_line",
-    "min_unclear",
     "big_gap"
    ],
    "actual": null,
@@ -2305,8 +2304,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
-    "injury_after_line",
-    "min_unclear"
+    "injury_after_line"
    ],
    "actual": null,
    "result": null,
@@ -2334,8 +2332,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
-    "injury_after_line",
-    "min_unclear"
+    "injury_after_line"
    ],
    "actual": null,
    "result": null,
@@ -2517,10 +2514,8 @@
    "mktP": 0.51026,
    "edge": 0.01146,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2540,15 +2535,13 @@
    "line": 4.5,
    "side": "under",
    "price": -147,
-   "projection": 3.442,
-   "modelP": 0.56573,
+   "projection": 3.074,
+   "modelP": 0.56987,
    "mktP": 0.55552,
-   "edge": 0.01021,
+   "edge": 0.01435,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2573,10 +2566,8 @@
    "mktP": 0.42484,
    "edge": 0.02652,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2601,10 +2592,8 @@
    "mktP": 0.49393,
    "edge": 0.01517,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
