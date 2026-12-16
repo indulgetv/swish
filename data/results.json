@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:24:42Z",
+ "generatedAt": "2026-12-16T21:29:43Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2499,6 +2499,7 @@
    "verdict": "check",
    "flags": [
     "status",
+    "injury_after_line",
     "new_role",
     "back_injury"
    ],
@@ -2526,8 +2527,11 @@
    "mktP": 0.52322,
    "edge": 0.01006,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "status",
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
