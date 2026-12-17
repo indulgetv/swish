@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:59:53Z",
+ "generatedAt": "2026-12-17T00:04:53Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -92,10 +92,10 @@
  },
  "clv": {
   "leans": {
-   "n": 403,
-   "ourWay": 100,
-   "against": 194,
-   "avg": -0.0229
+   "n": 410,
+   "ourWay": 101,
+   "against": 196,
+   "avg": -0.0225
   },
   "strong": {
    "n": 0,
@@ -104,47 +104,47 @@
    "avg": null
   },
   "noLean": {
-   "n": 783,
-   "ourWay": 243,
-   "against": 308,
-   "avg": -0.0054
+   "n": 828,
+   "ourWay": 254,
+   "against": 325,
+   "avg": -0.0052
   },
   "over": {
-   "n": 172,
-   "ourWay": 55,
-   "against": 54,
-   "avg": -0.0007
+   "n": 175,
+   "ourWay": 56,
+   "against": 55,
+   "avg": -0.0005
   },
   "under": {
-   "n": 231,
+   "n": 235,
    "ourWay": 45,
-   "against": 140,
-   "avg": -0.0394
+   "against": 141,
+   "avg": -0.0388
   },
   "onHold": {
-   "n": 86,
-   "ourWay": 24,
+   "n": 87,
+   "ourWay": 25,
    "against": 38,
-   "avg": -0.0125
+   "avg": -0.012
   },
   "clear": {
-   "n": 317,
+   "n": 323,
    "ourWay": 76,
-   "against": 156,
-   "avg": -0.0257
+   "against": 158,
+   "avg": -0.0253
   },
   "byMarket": {
    "PTS": {
-    "n": 209,
-    "ourWay": 57,
-    "against": 101,
-    "avg": -0.0221
+    "n": 213,
+    "ourWay": 58,
+    "against": 102,
+    "avg": -0.0215
    },
    "REB": {
-    "n": 144,
+    "n": 147,
     "ourWay": 33,
-    "against": 71,
-    "avg": -0.0219
+    "against": 72,
+    "avg": -0.0217
    },
    "AST": {
     "n": 50,
@@ -2301,11 +2301,8 @@
    "mktP": 0.46527,
    "edge": 0.01342,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "status",
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2338,7 +2335,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2366,7 +2363,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2394,7 +2391,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2422,7 +2419,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2448,7 +2445,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2476,7 +2473,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2502,7 +2499,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2530,7 +2527,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2556,7 +2553,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2582,7 +2579,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2608,7 +2605,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2634,7 +2631,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2660,7 +2657,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2686,7 +2683,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2712,7 +2709,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2738,7 +2735,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2764,7 +2761,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2790,7 +2787,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2816,7 +2813,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2842,7 +2839,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2868,7 +2865,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2894,7 +2891,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2920,7 +2917,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2946,7 +2943,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
