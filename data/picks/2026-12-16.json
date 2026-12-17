@@ -7802,7 +7802,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 32.5,
    "openOver": -111,
@@ -7853,7 +7853,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 7.5,
    "openOver": 114,
@@ -7904,7 +7904,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": 102,
@@ -7955,7 +7955,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": 105,
@@ -8006,7 +8006,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 6.5,
    "openOver": -106,
@@ -8057,7 +8057,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 104,
@@ -8108,7 +8108,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 25.5,
    "openOver": -109,
@@ -8159,7 +8159,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 113,
@@ -8214,7 +8214,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": -129,
@@ -8265,7 +8265,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 2.5,
    "openOver": 103,
@@ -10443,12 +10443,18 @@
    "edge": 0.00166,
    "ev": -0.05618,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 19.5,
    "openOver": -110,
@@ -10494,12 +10500,18 @@
    "edge": 0.00115,
    "ev": -0.0644,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -132,
@@ -10545,12 +10557,18 @@
    "edge": 0.00805,
    "ev": -0.04706,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -108,
@@ -10596,12 +10614,18 @@
    "edge": 0.00325,
    "ev": -0.05976,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 3.5,
    "openOver": -147,
@@ -10647,12 +10671,18 @@
    "edge": 0.00082,
    "ev": -0.06231,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 9.5,
    "openOver": -133,
@@ -10698,12 +10728,18 @@
    "edge": 0.00409,
    "ev": -0.05855,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 10.5,
    "openOver": -132,
@@ -10749,12 +10785,18 @@
    "edge": 0.00468,
    "ev": -0.05234,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 15.5,
    "openOver": -109,
@@ -10800,12 +10842,18 @@
    "edge": 0.00032,
    "ev": -0.0659,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": -104,
@@ -10851,12 +10899,18 @@
    "edge": 0.00066,
    "ev": -0.05949,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 8.5,
    "openOver": -108,
@@ -10902,12 +10956,18 @@
    "edge": 0.00192,
    "ev": -0.06055,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": 103,
@@ -10953,12 +11013,18 @@
    "edge": 0.00079,
    "ev": -0.05871,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -122,
@@ -11004,12 +11070,18 @@
    "edge": 0.00797,
    "ev": -0.05269,
    "value": false,
-   "verdict": "none",
-   "flags": [],
-   "flagText": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
+   "flagText": [
+    "Injury news after the line: Bones Hyland out",
+    "Minutes unclear — Bones Hyland out; waiting for the confirmed lineup"
+   ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-17T01:59:54Z",
+   "savedAt": "2026-12-17T02:04:54Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": -132,
@@ -19118,5 +19190,5 @@
    "locked": true
   }
  },
- "updated": "2026-12-17T01:59:54Z"
+ "updated": "2026-12-17T02:04:54Z"
 }
