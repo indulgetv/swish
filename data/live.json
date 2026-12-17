@@ -1,11 +1,11 @@
 {
  "meta": {
   "slateDate": "2026-12-17",
-  "mode": "odds",
+  "mode": "light",
   "errors": [],
   "lastFullAt": "2026-12-17T14:00:30Z",
   "season": 2027,
-  "writtenAt": "2026-12-17T15:55:31Z"
+  "writtenAt": "2026-12-17T16:00:30Z"
  },
  "games": [
   {
@@ -587,7 +587,7 @@
    "updated": "2026-12-16T15:46Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-19T19:38Z",
    "confirmed": true
   },
@@ -602,7 +602,7 @@
    "updated": "2026-12-15T18:49Z",
    "returnDate": "2026-12-26",
    "news": "injury",
-   "checks": 6273,
+   "checks": 6274,
    "since": "2026-11-17T21:20:38Z",
    "confirmed": true
   },
@@ -617,7 +617,7 @@
    "updated": "2026-12-14T23:24Z",
    "returnDate": "2026-12-26",
    "news": "injury",
-   "checks": 706,
+   "checks": 707,
    "since": "2026-12-14T00:15:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -633,7 +633,7 @@
    "updated": "2026-11-17T21:16Z",
    "returnDate": "2027-03-17",
    "news": "injury",
-   "checks": 8159,
+   "checks": 8160,
    "since": "2026-11-08T22:20:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -649,9 +649,41 @@
    "updated": "2026-09-21T19:50Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-09-21T19:50Z",
    "confirmed": true
+  },
+  {
+   "team": "BOS",
+   "player": "Derrick White",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Rest",
+   "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+   "updated": "2026-12-17T14:47Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "BOS",
+   "player": "Paul George",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Knee",
+   "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+   "updated": "2026-12-17T14:47Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "BOS",
@@ -664,40 +696,9 @@
    "updated": "2026-12-17T00:12Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 88,
+   "checks": 89,
    "since": "2026-12-17T00:34:54Z",
    "was": "Probable",
-   "confirmed": true
-  },
-  {
-   "team": "BOS",
-   "player": "Paul George",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Knee",
-   "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
-   "updated": "2026-12-16T23:41Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 97,
-   "since": "2026-12-16T23:49:54Z",
-   "confirmed": true
-  },
-  {
-   "team": "BOS",
-   "player": "Derrick White",
-   "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Rest",
-   "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
-   "updated": "2026-12-16T17:52Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 164,
-   "since": "2026-12-16T17:59:43Z",
-   "was": "Doubtful",
    "confirmed": true
   },
   {
@@ -711,7 +712,7 @@
    "updated": "2026-12-16T22:59Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 3687,
+   "checks": 3688,
    "since": "2026-11-29T22:20:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -727,7 +728,7 @@
    "updated": "2026-11-23T15:22Z",
    "returnDate": "2027-01-27",
    "news": "injury",
-   "checks": 5187,
+   "checks": 5188,
    "since": "2026-11-22T20:50:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -741,12 +742,27 @@
    "detail": "Left Hamstring Strain",
    "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
    "updated": "2026-12-10T22:44Z",
-   "returnDate": "2026-12-18",
+   "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 8808,
+   "checks": 8809,
    "since": "2026-11-05T22:15:29Z",
    "was": "Questionable",
    "confirmed": true
+  },
+  {
+   "team": "CHI",
+   "player": "Noa Essengue",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Back",
+   "comment": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+   "updated": "2026-12-17T15:25Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
   },
   {
    "team": "CHI",
@@ -759,7 +775,7 @@
    "updated": "2026-12-16T22:07Z",
    "returnDate": "2027-01-02",
    "news": "injury",
-   "checks": 7323,
+   "checks": 7324,
    "since": "2026-11-12T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -775,9 +791,41 @@
    "updated": "2026-12-14T22:05Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 7089,
+   "checks": 7090,
    "since": "2026-11-13T23:40:31Z",
    "confirmed": true
+  },
+  {
+   "team": "DAL",
+   "player": "Jett Howard",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Right Knee",
+   "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "updated": "2026-12-17T14:52Z",
+   "returnDate": "2026-12-17",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "DAL",
+   "player": "Tobi Lawal",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Left Ankle Sprain",
+   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+   "updated": "2026-12-17T14:51Z",
+   "returnDate": "2026-12-17",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DAL",
@@ -790,7 +838,7 @@
    "updated": "2026-12-17T11:54Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 8,
+   "checks": 9,
    "since": "2026-12-17T13:50:38Z",
    "confirmed": true
   },
@@ -805,40 +853,9 @@
    "updated": "2026-12-16T23:07Z",
    "returnDate": "2026-12-26",
    "news": "status",
-   "checks": 167,
+   "checks": 168,
    "since": "2026-12-16T17:44:43Z",
    "was": "Doubtful",
-   "confirmed": true
-  },
-  {
-   "team": "DAL",
-   "player": "Tobi Lawal",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Left Ankle Sprain",
-   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-   "updated": "2026-12-16T21:52Z",
-   "returnDate": "2026-12-17",
-   "news": null,
-   "checks": 118,
-   "since": "2026-12-16T21:59:44Z",
-   "confirmed": true
-  },
-  {
-   "team": "DAL",
-   "player": "Jett Howard",
-   "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Right Knee",
-   "comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-   "updated": "2026-12-16T17:46Z",
-   "returnDate": "2026-12-17",
-   "news": null,
-   "checks": 164,
-   "since": "2026-12-16T17:59:43Z",
-   "was": "Questionable",
    "confirmed": true
   },
   {
@@ -852,7 +869,7 @@
    "updated": "2026-12-16T17:41Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 167,
+   "checks": 168,
    "since": "2026-12-16T17:44:43Z",
    "was": "Doubtful",
    "confirmed": true
@@ -868,7 +885,7 @@
    "updated": "2026-12-07T15:11Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-22T20:10Z",
    "confirmed": true
   },
@@ -883,9 +900,54 @@
    "updated": "2026-12-01T23:22Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 10068,
+   "checks": 10069,
    "since": "2026-10-30T22:20:29Z",
    "confirmed": true
+  },
+  {
+   "team": "DEN",
+   "player": "Rui Hachimura",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
+   "updated": "2026-12-17T15:17Z",
+   "returnDate": "2026-12-17",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
+  },
+  {
+   "team": "DEN",
+   "player": "Derrick Jones Jr.",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
+   "updated": "2026-12-17T15:16Z",
+   "returnDate": "2026-12-17",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
+  },
+  {
+   "team": "DEN",
+   "player": "Kris Dunn",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
+   "updated": "2026-12-17T15:16Z",
+   "returnDate": "2026-12-17",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
   },
   {
    "team": "DEN",
@@ -898,7 +960,7 @@
    "updated": "2026-12-17T00:06Z",
    "returnDate": "2026-12-23",
    "news": "status",
-   "checks": 3268,
+   "checks": 3269,
    "since": "2026-12-01T22:22:24Z",
    "was": "Questionable",
    "confirmed": true
@@ -907,17 +969,17 @@
    "team": "DET",
    "player": "Isaiah Joe",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Illness",
    "comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
-   "updated": "2026-12-16T23:08Z",
+   "updated": "2026-12-17T14:49Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 103,
-   "since": "2026-12-16T23:14:54Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "DET",
@@ -930,7 +992,7 @@
    "updated": "2026-12-15T22:16Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 561,
+   "checks": 562,
    "since": "2026-12-14T18:30:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -946,7 +1008,7 @@
    "updated": "2026-12-15T22:15Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 561,
+   "checks": 562,
    "since": "2026-12-14T18:30:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -962,7 +1024,7 @@
    "updated": "2026-12-10T20:24Z",
    "returnDate": "2026-12-27",
    "news": "status",
-   "checks": 3120,
+   "checks": 3121,
    "since": "2026-12-02T18:23:04Z",
    "was": "Questionable",
    "confirmed": true
@@ -978,7 +1040,7 @@
    "updated": "2026-11-24T18:33Z",
    "returnDate": "2026-12-27",
    "news": "injury",
-   "checks": 5843,
+   "checks": 5844,
    "since": "2026-11-19T22:00:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -987,33 +1049,33 @@
    "team": "GSW",
    "player": "De'Anthony Melton",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Left Knee Soreness",
    "comment": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
-   "updated": "2026-12-16T23:38Z",
+   "updated": "2026-12-17T14:50Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 97,
-   "since": "2026-12-16T23:49:54Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "GSW",
    "player": "Stephen Curry",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Right Elbow Inflammation",
    "comment": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
-   "updated": "2026-12-16T21:34Z",
+   "updated": "2026-12-17T14:50Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 120,
-   "since": "2026-12-16T21:44:44Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "GSW",
@@ -1026,7 +1088,7 @@
    "updated": "2026-12-11T01:09Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-16T16:14Z",
    "confirmed": true
   },
@@ -1041,7 +1103,7 @@
    "updated": "2026-12-11T01:02Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-16T16:11Z",
    "confirmed": true
   },
@@ -1056,9 +1118,24 @@
    "updated": "2026-11-06T21:26Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-28T14:25Z",
    "confirmed": true
+  },
+  {
+   "team": "HOU",
+   "player": "Steven Adams",
+   "pos": "C",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Back",
+   "comment": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+   "updated": "2026-12-17T15:21Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
   },
   {
    "team": "IND",
@@ -1071,7 +1148,7 @@
    "updated": "2026-12-17T01:43Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 73,
+   "checks": 74,
    "since": "2026-12-17T01:49:54Z",
    "was": "Probable",
    "confirmed": true
@@ -1087,7 +1164,7 @@
    "updated": "2026-12-16T16:24Z",
    "returnDate": "2026-12-17",
    "news": null,
-   "checks": 342,
+   "checks": 343,
    "since": "2026-12-15T22:10:46Z",
    "confirmed": true
   },
@@ -1102,7 +1179,7 @@
    "updated": "2026-12-04T18:42Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 2699,
+   "checks": 2700,
    "since": "2026-12-04T18:41:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -1118,9 +1195,39 @@
    "updated": "2026-10-28T21:41Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-28T21:41Z",
    "confirmed": true
+  },
+  {
+   "team": "LAC",
+   "player": "Zeke Nnaji",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "updated": "2026-12-17T15:18Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
+  },
+  {
+   "team": "LAC",
+   "player": "Aaron Gordon",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "updated": "2026-12-17T15:18Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
   },
   {
    "team": "LAC",
@@ -1133,7 +1240,7 @@
    "updated": "2026-12-16T15:57Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 342,
+   "checks": 343,
    "since": "2026-12-15T22:10:46Z",
    "confirmed": true
   },
@@ -1148,7 +1255,7 @@
    "updated": "2026-10-15T01:03Z",
    "returnDate": "2026-12-31",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-15T01:03Z",
    "confirmed": true
   },
@@ -1163,57 +1270,57 @@
    "updated": "2026-08-26T20:04Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-08-26T20:04Z",
-   "confirmed": true
-  },
-  {
-   "team": "LAL",
-   "player": "Cameron Carr",
-   "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Illness",
-   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-   "updated": "2026-12-17T00:48Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 82,
-   "since": "2026-12-17T01:04:54Z",
-   "was": "Questionable",
    "confirmed": true
   },
   {
    "team": "LAL",
    "player": "Bronny James",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Illness",
    "comment": "James (illness) is out for Wednesday's game in Minnesota.",
-   "updated": "2026-12-15T23:09Z",
+   "updated": "2026-12-17T15:00Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 335,
-   "since": "2026-12-15T23:20:46Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "LAL",
+   "player": "Cameron Carr",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Illness",
+   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+   "updated": "2026-12-17T15:00Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "MEM",
    "player": "Quinten Post",
    "pos": "C",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Ankle",
    "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
-   "updated": "2026-12-17T00:04Z",
+   "updated": "2026-12-17T14:54Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 93,
-   "since": "2026-12-17T00:09:54Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "MEM",
@@ -1226,7 +1333,7 @@
    "updated": "2026-12-15T23:20Z",
    "returnDate": "2026-12-21",
    "news": null,
-   "checks": 333,
+   "checks": 334,
    "since": "2026-12-15T23:40:46Z",
    "was": "Questionable",
    "confirmed": true
@@ -1242,7 +1349,7 @@
    "updated": "2026-12-15T15:22Z",
    "returnDate": "2026-12-27",
    "news": null,
-   "checks": 398,
+   "checks": 399,
    "since": "2026-12-15T16:00:34Z",
    "confirmed": true
   },
@@ -1257,7 +1364,7 @@
    "updated": "2026-12-10T19:22Z",
    "returnDate": "2027-01-03",
    "news": "status",
-   "checks": 1438,
+   "checks": 1439,
    "since": "2026-12-10T19:29:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -1273,7 +1380,7 @@
    "updated": "2026-11-23T23:07Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 5170,
+   "checks": 5171,
    "since": "2026-11-22T22:30:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1289,7 +1396,7 @@
    "updated": "2026-11-17T23:18Z",
    "returnDate": "2027-01-18",
    "news": "injury",
-   "checks": 6676,
+   "checks": 6677,
    "since": "2026-11-15T22:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1305,9 +1412,57 @@
    "updated": "2026-11-07T17:24Z",
    "returnDate": "2027-01-18",
    "news": null,
-   "checks": 8428,
+   "checks": 8429,
    "since": "2026-11-07T18:20:28Z",
    "confirmed": true
+  },
+  {
+   "team": "MIL",
+   "player": "Kasparas Jakucionis",
+   "pos": "G",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Not Injury Related",
+   "comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Thursday.",
+   "updated": "2026-12-17T15:51Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "MIL",
+   "player": "Nate Ament",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Back Spasms",
+   "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+   "updated": "2026-12-17T15:00Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "MIL",
+   "player": "Jaime Jaquez Jr.",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Left Ankle Inflammation",
+   "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+   "updated": "2026-12-17T14:59Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "MIL",
@@ -1320,55 +1475,8 @@
    "updated": "2026-12-17T00:28Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 87,
+   "checks": 88,
    "since": "2026-12-17T00:39:54Z",
-   "was": "Questionable",
-   "confirmed": true
-  },
-  {
-   "team": "MIL",
-   "player": "Nate Ament",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Back Spasms",
-   "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-   "updated": "2026-12-16T18:26Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 156,
-   "since": "2026-12-16T18:39:43Z",
-   "was": "Questionable",
-   "confirmed": true
-  },
-  {
-   "team": "MIL",
-   "player": "Kasparas Jakucionis",
-   "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Not Injury Related",
-   "comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-   "updated": "2026-12-16T15:17Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 179,
-   "since": "2026-12-16T16:09:34Z",
-   "confirmed": true
-  },
-  {
-   "team": "MIL",
-   "player": "Jaime Jaquez Jr.",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Left Ankle Inflammation",
-   "comment": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-   "updated": "2026-12-15T22:10Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 341,
-   "since": "2026-12-15T22:20:46Z",
    "was": "Questionable",
    "confirmed": true
   },
@@ -1383,7 +1491,7 @@
    "updated": "2026-11-30T19:18Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 3681,
+   "checks": 3682,
    "since": "2026-11-29T22:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1392,17 +1500,17 @@
    "team": "MIN",
    "player": "Bones Hyland",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Lower Leg",
    "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-   "updated": "2026-12-17T01:49Z",
+   "updated": "2026-12-17T15:00Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 70,
-   "since": "2026-12-17T02:04:54Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "MIN",
@@ -1415,7 +1523,7 @@
    "updated": "2026-12-16T19:21Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 145,
+   "checks": 146,
    "since": "2026-12-16T19:34:43Z",
    "was": "Questionable",
    "confirmed": true
@@ -1431,7 +1539,7 @@
    "updated": "2026-12-16T17:45Z",
    "returnDate": "2026-12-25",
    "news": "injury",
-   "checks": 163,
+   "checks": 164,
    "since": "2026-12-16T18:04:43Z",
    "was": "Questionable",
    "confirmed": true
@@ -1447,7 +1555,7 @@
    "updated": "2026-12-07T20:00Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-05T20:53Z",
    "confirmed": true
   },
@@ -1462,7 +1570,7 @@
    "updated": "2026-10-29T18:33Z",
    "returnDate": "2026-12-21",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-29T18:33Z",
    "confirmed": true
   },
@@ -1477,7 +1585,7 @@
    "updated": "2026-12-16T17:28Z",
    "returnDate": "2026-12-27",
    "news": null,
-   "checks": 169,
+   "checks": 170,
    "since": "2026-12-16T17:34:43Z",
    "confirmed": true
   },
@@ -1492,7 +1600,7 @@
    "updated": "2026-12-15T23:14Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 693,
+   "checks": 694,
    "since": "2026-12-14T01:20:10Z",
    "was": "Probable",
    "confirmed": true
@@ -1508,10 +1616,26 @@
    "updated": "2026-12-15T23:11Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 693,
+   "checks": 694,
    "since": "2026-12-14T01:20:10Z",
    "was": "Questionable",
    "confirmed": true
+  },
+  {
+   "team": "NYK",
+   "player": "Mohamed Diawara",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Left Calf Strain",
+   "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+   "updated": "2026-12-17T14:55Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "NYK",
@@ -1524,24 +1648,8 @@
    "updated": "2026-12-16T23:48Z",
    "returnDate": "2026-12-23",
    "news": "injury",
-   "checks": 2467,
+   "checks": 2468,
    "since": "2026-12-05T22:15:31Z",
-   "was": "Questionable",
-   "confirmed": true
-  },
-  {
-   "team": "NYK",
-   "player": "Mohamed Diawara",
-   "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Left Calf Strain",
-   "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "updated": "2026-12-15T22:52Z",
-   "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 336,
-   "since": "2026-12-15T23:10:46Z",
    "was": "Questionable",
    "confirmed": true
   },
@@ -1556,10 +1664,26 @@
    "updated": "2026-12-15T22:48Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 336,
+   "checks": 337,
    "since": "2026-12-15T23:10:46Z",
    "was": "Questionable",
    "confirmed": true
+  },
+  {
+   "team": "OKC",
+   "player": "Isaiah Hartenstein",
+   "pos": "C",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Back Spasms",
+   "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+   "updated": "2026-12-17T14:56Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "OKC",
@@ -1570,26 +1694,10 @@
    "detail": "Left Ankle",
    "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
    "updated": "2026-12-17T05:33Z",
-   "returnDate": "2026-12-16",
-   "news": "injury",
-   "checks": 69,
-   "since": "2026-12-17T02:09:53Z",
-   "confirmed": true
-  },
-  {
-   "team": "OKC",
-   "player": "Isaiah Hartenstein",
-   "pos": "C",
-   "status": "Out",
-   "rawStatus": "Out",
-   "detail": "Back Spasms",
-   "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
-   "updated": "2026-12-17T00:22Z",
    "returnDate": "2026-12-18",
-   "news": null,
-   "checks": 87,
-   "since": "2026-12-17T00:39:54Z",
-   "was": "Questionable",
+   "news": "injury",
+   "checks": 70,
+   "since": "2026-12-17T02:09:53Z",
    "confirmed": true
   },
   {
@@ -1603,7 +1711,7 @@
    "updated": "2026-11-23T18:43Z",
    "returnDate": "2027-03-02",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-28T23:41Z",
    "confirmed": true
   },
@@ -1618,7 +1726,7 @@
    "updated": "2026-11-18T00:01Z",
    "returnDate": "2027-01-31",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-27T21:43Z",
    "confirmed": true
   },
@@ -1633,7 +1741,7 @@
    "updated": "2026-10-31T01:16Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-26T22:05Z",
    "confirmed": true
   },
@@ -1648,7 +1756,7 @@
    "updated": "2026-10-31T01:02Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 10065,
+   "checks": 10066,
    "since": "2026-10-30T22:35:30Z",
    "confirmed": true
   },
@@ -1663,7 +1771,7 @@
    "updated": "2026-12-15T22:37Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-17T22:19Z",
    "confirmed": true
   },
@@ -1678,7 +1786,7 @@
    "updated": "2026-12-15T22:34Z",
    "returnDate": "2026-12-29",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-29T18:29Z",
    "confirmed": true
   },
@@ -1693,7 +1801,7 @@
    "updated": "2026-12-15T22:33Z",
    "returnDate": "2026-12-23",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-24T16:47Z",
    "confirmed": true
   },
@@ -1708,7 +1816,7 @@
    "updated": "2026-12-13T21:38Z",
    "returnDate": "2026-12-23",
    "news": "injury",
-   "checks": 735,
+   "checks": 736,
    "since": "2026-12-13T21:45:09Z",
    "was": "Questionable",
    "confirmed": true
@@ -1724,7 +1832,7 @@
    "updated": "2026-12-11T04:48Z",
    "returnDate": "2027-01-01",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-09-28T21:33Z",
    "confirmed": true
   },
@@ -1741,7 +1849,7 @@
    "espnStatus": "Out",
    "statusFrom": "report",
    "news": "status",
-   "checks": 39,
+   "checks": 40,
    "since": "2026-12-17T05:00:06Z",
    "was": "Out",
    "confirmed": true
@@ -1757,7 +1865,7 @@
    "updated": "2026-12-16T22:14Z",
    "returnDate": "2026-12-17",
    "news": "status",
-   "checks": 113,
+   "checks": 114,
    "since": "2026-12-16T22:24:43Z",
    "was": "Out",
    "confirmed": true
@@ -1775,7 +1883,7 @@
    "espnStatus": "Out",
    "statusFrom": "report",
    "news": "status",
-   "checks": 39,
+   "checks": 40,
    "since": "2026-12-17T05:00:06Z",
    "was": "Out",
    "confirmed": true
@@ -1791,7 +1899,7 @@
    "updated": "2026-10-06T19:17Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-06T19:17Z",
    "confirmed": true
   },
@@ -1803,10 +1911,10 @@
    "rawStatus": "Out",
    "detail": "Back Sprain",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "updated": "2026-12-17T14:01Z",
+   "updated": "2026-12-17T15:23Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 108,
+   "checks": 109,
    "since": "2026-12-16T22:49:44Z",
    "was": "Doubtful",
    "confirmed": true
@@ -1815,33 +1923,33 @@
    "team": "PHX",
    "player": "Koa Peat",
    "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Left Ankle Soreness",
    "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-   "updated": "2026-12-15T22:26Z",
+   "updated": "2026-12-17T14:49Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 339,
-   "since": "2026-12-15T22:40:46Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "PHX",
    "player": "Collin Gillespie",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Right Ankle Sprain",
    "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "updated": "2026-12-15T22:23Z",
+   "updated": "2026-12-17T14:49Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 339,
-   "since": "2026-12-15T22:40:46Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "PHX",
@@ -1854,7 +1962,7 @@
    "updated": "2026-09-11T16:03Z",
    "returnDate": "2027-02-03",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-09-11T16:03Z",
    "confirmed": true
   },
@@ -1869,7 +1977,7 @@
    "updated": "2026-12-16T22:03Z",
    "returnDate": "2026-12-19",
    "news": "status",
-   "checks": 398,
+   "checks": 399,
    "since": "2026-12-15T16:00:34Z",
    "confirmed": true
   },
@@ -1886,7 +1994,7 @@
    "espnStatus": "Out",
    "statusFrom": "report",
    "news": "status",
-   "checks": 39,
+   "checks": 40,
    "since": "2026-12-17T05:00:06Z",
    "was": "Out",
    "confirmed": true
@@ -1902,7 +2010,7 @@
    "updated": "2026-12-15T20:08Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 352,
+   "checks": 353,
    "since": "2026-12-15T20:25:45Z",
    "was": "Doubtful",
    "confirmed": true
@@ -1918,7 +2026,7 @@
    "updated": "2026-11-11T19:56Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 8965,
+   "checks": 8966,
    "since": "2026-11-05T04:20:41Z",
    "confirmed": true
   },
@@ -1933,7 +2041,7 @@
    "updated": "2026-08-24T20:23Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-08-24T20:23Z",
    "confirmed": true
   },
@@ -1948,7 +2056,7 @@
    "updated": "2026-10-21T04:22Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-21T04:22Z",
    "confirmed": true
   },
@@ -1956,32 +2064,33 @@
    "team": "SAS",
    "player": "Luke Kornet",
    "pos": "C",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Personal",
    "comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "updated": "2026-12-16T18:50Z",
+   "updated": "2026-12-17T14:53Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 151,
-   "since": "2026-12-16T19:04:43Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "SAS",
    "player": "Tobias Harris",
    "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Calf",
    "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "updated": "2026-12-16T18:48Z",
+   "updated": "2026-12-17T14:53Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 151,
-   "since": "2026-12-16T19:04:43Z",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "SAS",
@@ -1994,7 +2103,7 @@
    "updated": "2026-12-14T22:27Z",
    "returnDate": "2027-01-01",
    "news": null,
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-05T21:43Z",
    "confirmed": true
   },
@@ -2009,7 +2118,7 @@
    "updated": "2026-12-14T17:28Z",
    "returnDate": "2027-01-06",
    "news": "status",
-   "checks": 572,
+   "checks": 573,
    "since": "2026-12-14T17:35:14Z",
    "was": "Questionable",
    "confirmed": true
@@ -2025,7 +2134,7 @@
    "updated": "2026-12-10T16:22Z",
    "returnDate": "2027-01-01",
    "news": "status",
-   "checks": 1473,
+   "checks": 1474,
    "since": "2026-12-10T16:34:09Z",
    "was": "Questionable",
    "confirmed": true
@@ -2034,17 +2143,32 @@
    "team": "TOR",
    "player": "Jamison Battle",
    "pos": "F",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Back Soreness",
    "comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
-   "updated": "2026-12-16T23:13Z",
+   "updated": "2026-12-17T14:53Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 101,
-   "since": "2026-12-16T23:29:54Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "was": "Out",
+   "confirmed": false
+  },
+  {
+   "team": "TOR",
+   "player": "Scottie Barnes",
+   "pos": "F",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Right Knee",
+   "comment": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
+   "updated": "2026-12-17T14:47Z",
+   "returnDate": "2026-12-18",
+   "news": null,
+   "checks": 1,
+   "since": "2026-12-17T16:00:30Z",
+   "confirmed": false
   },
   {
    "team": "TOR",
@@ -2057,7 +2181,7 @@
    "updated": "2026-12-16T22:51Z",
    "returnDate": "2026-12-18",
    "news": null,
-   "checks": 106,
+   "checks": 107,
    "since": "2026-12-16T22:59:54Z",
    "was": "Questionable",
    "confirmed": true
@@ -2073,7 +2197,7 @@
    "updated": "2026-12-15T15:07Z",
    "returnDate": "2026-12-22",
    "news": null,
-   "checks": 398,
+   "checks": 399,
    "since": "2026-12-15T16:00:34Z",
    "confirmed": true
   },
@@ -2088,7 +2212,7 @@
    "updated": "2026-12-07T15:38Z",
    "returnDate": "2026-12-22",
    "news": "status",
-   "checks": 2248,
+   "checks": 2249,
    "since": "2026-12-06T21:20:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -2104,7 +2228,7 @@
    "updated": "2026-12-15T17:32Z",
    "returnDate": "2026-12-23",
    "news": "status",
-   "checks": 378,
+   "checks": 379,
    "since": "2026-12-15T17:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -2120,7 +2244,7 @@
    "updated": "2026-12-05T21:34Z",
    "returnDate": "2026-12-23",
    "news": "injury",
-   "checks": 2475,
+   "checks": 2476,
    "since": "2026-12-05T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -2136,7 +2260,7 @@
    "updated": "2026-12-02T20:48Z",
    "returnDate": "2026-12-26",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-01T19:11Z",
    "confirmed": true
   },
@@ -2151,7 +2275,7 @@
    "updated": "2026-10-28T18:38Z",
    "returnDate": "2027-02-25",
    "news": "status",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-10-28T18:38Z",
    "confirmed": true
   },
@@ -2166,7 +2290,7 @@
    "updated": "2026-07-30T20:11Z",
    "returnDate": "2027-04-02",
    "news": "injury",
-   "checks": 10099,
+   "checks": 10100,
    "since": "2026-07-30T20:11Z",
    "confirmed": true
   }
@@ -113352,21 +113476,21 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-17T14:26:55Z",
+   "fetchedAt": "2026-12-17T16:00:30Z",
    "ok": true,
-   "count": 102
+   "count": 110
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-17T15:55:30Z",
+   "fetchedAt": "2026-12-17T16:00:30Z",
    "ok": true,
    "count": 3
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2026-12-17T14:26:54Z",
+   "fetchedAt": "2026-12-17T16:00:30Z",
    "ok": true,
-   "nba": "ok: 5 team lineups posted",
+   "nba": "ok: 6 team lineups posted",
    "espn": "0 team starting fives from box scores"
   },
   "players": {
@@ -113387,7 +113511,7 @@
    "away": {
     "starters": [
      {
-      "name": "Sidy Cissoko",
+      "name": "Jayson Kent",
       "pos": "SG"
      },
      {
@@ -113409,7 +113533,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T14:26:54Z"
+    "fetchedAt": "2026-12-17T16:00:30Z"
    },
    "home": {
     "starters": [
@@ -113422,7 +113546,7 @@
       "pos": "SF"
      },
      {
-      "name": "Tyrese Haliburton",
+      "name": "Braden Smith",
       "pos": "PG"
      },
      {
@@ -113436,7 +113560,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T14:26:54Z"
+    "fetchedAt": "2026-12-17T16:00:30Z"
    }
   },
   "401910131": {
@@ -113447,15 +113571,15 @@
       "pos": "SG"
      },
      {
-      "name": "Cooper Flagg",
+      "name": "Zaccharie Risacher",
       "pos": "SF"
      },
      {
-      "name": "Kyrie Irving",
+      "name": "Cooper Flagg",
       "pos": "PG"
      },
      {
-      "name": "Santi Aldama",
+      "name": "Morez Johnson Jr.",
       "pos": "PF"
      },
      {
@@ -113465,7 +113589,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T14:26:54Z"
+    "fetchedAt": "2026-12-17T16:00:30Z"
    },
    "home": {
     "starters": [
@@ -113492,7 +113616,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T14:26:54Z"
+    "fetchedAt": "2026-12-17T16:00:30Z"
    }
   },
   "401910132": {
@@ -113521,7 +113645,34 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T14:26:54Z"
+    "fetchedAt": "2026-12-17T16:00:30Z"
+   },
+   "home": {
+    "starters": [
+     {
+      "name": "Julian Strawther",
+      "pos": "SG"
+     },
+     {
+      "name": "Christian Braun",
+      "pos": "SF"
+     },
+     {
+      "name": "Jamal Murray",
+      "pos": "PG"
+     },
+     {
+      "name": "Cameron Johnson",
+      "pos": "PF"
+     },
+     {
+      "name": "Nikola Jokić",
+      "pos": "C"
+     }
+    ],
+    "status": "expected",
+    "source": "NBA.com",
+    "fetchedAt": "2026-12-17T16:00:30Z"
    }
   }
  },
