@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2026-12-16T14:01:11Z",
   "season": 2027,
-  "writtenAt": "2026-12-17T01:44:54Z"
+  "writtenAt": "2026-12-17T01:46:23Z"
  },
  "games": [
   {
@@ -14,10 +14,10 @@
    "home": "BOS",
    "tipoff": "2026-12-17T00:00Z",
    "state": "in",
-   "status": "11:19 - 3rd",
+   "status": "10:06 - 3rd",
    "completed": false,
-   "awayScore": "64",
-   "homeScore": "70",
+   "awayScore": "66",
+   "homeScore": "73",
    "espnLine": null
   },
   {
@@ -26,7 +26,7 @@
    "home": "CHA",
    "tipoff": "2026-12-17T00:00Z",
    "state": "in",
-   "status": "8.6 - 3rd",
+   "status": "End of 3rd",
    "completed": false,
    "awayScore": "63",
    "homeScore": "80",
@@ -38,10 +38,10 @@
    "home": "DET",
    "tipoff": "2026-12-17T00:00Z",
    "state": "in",
-   "status": "4:51 - 3rd",
+   "status": "4:26 - 3rd",
    "completed": false,
    "awayScore": "80",
-   "homeScore": "65",
+   "homeScore": "67",
    "espnLine": null
   },
   {
@@ -50,9 +50,9 @@
    "home": "IND",
    "tipoff": "2026-12-17T00:00Z",
    "state": "in",
-   "status": "2:28 - 3rd",
+   "status": "2:17 - 3rd",
    "completed": false,
-   "awayScore": "67",
+   "awayScore": "69",
    "homeScore": "94",
    "espnLine": null
   },
@@ -64,7 +64,7 @@
    "state": "in",
    "status": "4:52 - 3rd",
    "completed": false,
-   "awayScore": "80",
+   "awayScore": "81",
    "homeScore": "62",
    "espnLine": null
   },
@@ -98,10 +98,10 @@
    "home": "CHI",
    "tipoff": "2026-12-17T01:00Z",
    "state": "in",
-   "status": "11:07 - 2nd",
+   "status": "10:04 - 2nd",
    "completed": false,
    "awayScore": "33",
-   "homeScore": "43",
+   "homeScore": "46",
    "espnLine": null
   },
   {
@@ -110,9 +110,9 @@
    "home": "MEM",
    "tipoff": "2026-12-17T01:00Z",
    "state": "in",
-   "status": "11:20 - 2nd",
+   "status": "10:22 - 2nd",
    "completed": false,
-   "awayScore": "36",
+   "awayScore": "38",
    "homeScore": "30",
    "espnLine": null
   },
@@ -122,10 +122,10 @@
    "home": "NOP",
    "tipoff": "2026-12-17T01:00Z",
    "state": "in",
-   "status": "7:21 - 2nd",
+   "status": "6:31 - 2nd",
    "completed": false,
    "awayScore": "42",
-   "homeScore": "35",
+   "homeScore": "37",
    "espnLine": null
   },
   {
@@ -134,10 +134,10 @@
    "home": "OKC",
    "tipoff": "2026-12-17T01:00Z",
    "state": "in",
-   "status": "7:17 - 2nd",
+   "status": "7:12 - 2nd",
    "completed": false,
    "awayScore": "33",
-   "homeScore": "33",
+   "homeScore": "35",
    "espnLine": null
   },
   {
@@ -146,10 +146,10 @@
    "home": "HOU",
    "tipoff": "2026-12-17T01:30Z",
    "state": "in",
-   "status": "9:29 - 1st",
+   "status": "8:41 - 1st",
    "completed": false,
    "awayScore": "2",
-   "homeScore": "6",
+   "homeScore": "7",
    "espnLine": null
   },
   {
@@ -165,7 +165,7 @@
    "espnLine": {
     "details": "LAL -1.5",
     "overUnder": 224.5,
-    "provider": "Draft Kings"
+    "provider": "DraftKings"
    }
   }
  ],
@@ -1159,6 +1159,23 @@
   },
   {
    "team": "IND",
+   "player": "Tyrese Haliburton",
+   "pos": "G",
+   "status": "Probable",
+   "rawStatus": "Day-To-Day",
+   "detail": "Undisclosed",
+   "comment": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
+   "updated": "2026-12-17T01:37Z",
+   "returnDate": "2026-12-16",
+   "espnStatus": "Questionable",
+   "statusFrom": "report",
+   "news": "status",
+   "checks": 1,
+   "since": "2026-12-17T01:46:23Z",
+   "confirmed": true
+  },
+  {
+   "team": "IND",
    "player": "Johnny Furphy",
    "pos": "G",
    "status": "Out",
@@ -1719,21 +1736,6 @@
   },
   {
    "team": "ORL",
-   "player": "Wendell Carter Jr.",
-   "pos": "C",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Left Lower Leg",
-   "comment": "Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",
-   "updated": "2026-12-17T01:14Z",
-   "returnDate": "2026-12-16",
-   "news": null,
-   "checks": 6,
-   "since": "2026-12-17T01:19:54Z",
-   "confirmed": true
-  },
-  {
-   "team": "ORL",
    "player": "Noah Penda",
    "pos": "F",
    "status": "Out",
@@ -1878,7 +1880,7 @@
    "rawStatus": "Out",
    "detail": "Back Sprain",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "updated": "2026-12-17T01:13Z",
+   "updated": "2026-12-17T01:40Z",
    "returnDate": "2026-12-18",
    "news": "status",
    "checks": 35,
@@ -485409,19 +485411,19 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-17T01:44:54Z",
+   "fetchedAt": "2026-12-17T01:46:23Z",
    "ok": true,
    "count": 100
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-17T01:44:53Z",
+   "fetchedAt": "2026-12-17T01:46:22Z",
    "ok": true,
    "count": 13
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2026-12-17T01:44:53Z",
+   "fetchedAt": "2026-12-17T01:46:22Z",
    "ok": true,
    "nba": "ok: 4 team lineups posted",
    "espn": "2 team starting fives from box scores"
@@ -486086,7 +486088,7 @@
     ],
     "status": "started",
     "source": "ESPN box score",
-    "fetchedAt": "2026-12-17T01:44:53Z"
+    "fetchedAt": "2026-12-17T01:46:22Z"
    },
    "home": {
     "starters": [
@@ -486108,7 +486110,7 @@
     ],
     "status": "started",
     "source": "ESPN box score",
-    "fetchedAt": "2026-12-17T01:44:53Z"
+    "fetchedAt": "2026-12-17T01:46:22Z"
    }
   },
   "401910129": {
@@ -486137,7 +486139,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T01:44:53Z"
+    "fetchedAt": "2026-12-17T01:46:22Z"
    },
    "home": {
     "starters": [
@@ -486164,7 +486166,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-17T01:44:53Z"
+    "fetchedAt": "2026-12-17T01:46:22Z"
    }
   }
  },
