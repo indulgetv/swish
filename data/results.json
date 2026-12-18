@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T23:35:38Z",
+ "generatedAt": "2026-12-18T23:40:39Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 9007,
+  "saved": 9005,
   "graded": 8635,
   "void": 31,
-  "pending": 341
+  "pending": 339
  },
  "strong": {
   "n": 31,
@@ -1797,11 +1797,11 @@
   },
   {
    "slate": "2026-12-18",
-   "saved": 341,
+   "saved": 339,
    "games": 12,
    "graded": 0,
    "void": 0,
-   "pending": 341,
+   "pending": 339,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -2438,8 +2438,11 @@
    "mktP": 0.48974,
    "edge": 0.01048,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line",
+    "min_unclear"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2466,6 +2469,8 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
+    "min_unclear",
     "big_gap"
    ],
    "actual": null,
@@ -2492,65 +2497,10 @@
    "mktP": 0.49083,
    "edge": 0.01052,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
-   "actual": null,
-   "result": null,
-   "profit": null,
-   "backfilled": false,
-   "locked": null,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-18",
-   "game": "401910136",
-   "away": "UTA",
-   "home": "BOS",
-   "tipoff": "2026-12-19T00:30Z",
-   "player": "Baylor Scheierman",
-   "team": "BOS",
-   "market": "PTS",
-   "line": 6.5,
-   "side": "over",
-   "price": -116,
-   "projection": 9.695,
-   "modelP": 0.52165,
-   "mktP": 0.50623,
-   "edge": 0.01542,
-   "value": false,
    "verdict": "check",
    "flags": [
-    "status",
-    "big_gap"
-   ],
-   "actual": null,
-   "result": null,
-   "profit": null,
-   "backfilled": false,
-   "locked": null,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-18",
-   "game": "401910136",
-   "away": "UTA",
-   "home": "BOS",
-   "tipoff": "2026-12-19T00:30Z",
-   "player": "Baylor Scheierman",
-   "team": "BOS",
-   "market": "REB",
-   "line": 3.5,
-   "side": "over",
-   "price": -115,
-   "projection": 5.749,
-   "modelP": 0.5187,
-   "mktP": 0.5,
-   "edge": 0.0187,
-   "value": false,
-   "verdict": "check",
-   "flags": [
-    "status",
-    "big_gap"
+    "injury_after_line",
+    "min_unclear"
    ],
    "actual": null,
    "result": null,
@@ -2979,10 +2929,8 @@
    "mktP": 0.50523,
    "edge": 0.01462,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3007,10 +2955,8 @@
    "mktP": 0.52683,
    "edge": 0.01495,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3035,10 +2981,8 @@
    "mktP": 0.44845,
    "edge": 0.01023,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3063,10 +3007,8 @@
    "mktP": 0.49491,
    "edge": 0.01369,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3091,10 +3033,8 @@
    "mktP": 0.40327,
    "edge": 0.01146,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3225,10 +3165,8 @@
    "mktP": 0.49377,
    "edge": 0.0102,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3253,10 +3191,8 @@
    "mktP": 0.46366,
    "edge": 0.01357,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3281,10 +3217,8 @@
    "mktP": 0.4797,
    "edge": 0.01055,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -4026,6 +3960,60 @@
    "actual": 6,
    "result": "loss",
    "profit": -10.0,
+   "backfilled": false,
+   "locked": true,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
+  {
+   "slate": "2026-12-16",
+   "game": "401910124",
+   "away": "UTA",
+   "home": "CHI",
+   "tipoff": "2026-12-17T01:00Z",
+   "player": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "market": "PTS",
+   "line": 11.5,
+   "side": "over",
+   "price": -132,
+   "projection": 15.166,
+   "modelP": 0.5454,
+   "mktP": 0.53226,
+   "edge": 0.01314,
+   "value": false,
+   "verdict": "slight",
+   "flags": [],
+   "actual": 12,
+   "result": "win",
+   "profit": 7.58,
+   "backfilled": false,
+   "locked": true,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
+  {
+   "slate": "2026-12-16",
+   "game": "401910124",
+   "away": "UTA",
+   "home": "CHI",
+   "tipoff": "2026-12-17T01:00Z",
+   "player": "Brice Sensabaugh",
+   "team": "UTA",
+   "market": "PTS",
+   "line": 10.5,
+   "side": "over",
+   "price": -118,
+   "projection": 15.317,
+   "modelP": 0.5221,
+   "mktP": 0.50713,
+   "edge": 0.01497,
+   "value": false,
+   "verdict": "check",
+   "flags": [
+    "big_gap"
+   ],
+   "actual": 13,
+   "result": "win",
+   "profit": 8.47,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
