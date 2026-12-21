@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:30:54Z",
+ "generatedAt": "2026-12-21T23:35:50Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2310,10 +2310,10 @@
    "line": 7.5,
    "side": "under",
    "price": -108,
-   "projection": 5.625,
-   "modelP": 0.50348,
+   "projection": 5.614,
+   "modelP": 0.50356,
    "mktP": 0.48768,
-   "edge": 0.01579,
+   "edge": 0.01588,
    "value": false,
    "verdict": "check",
    "flags": [
@@ -2338,10 +2338,10 @@
    "line": 6.5,
    "side": "under",
    "price": -116,
-   "projection": 4.793,
-   "modelP": 0.52376,
+   "projection": 4.784,
+   "modelP": 0.52386,
    "mktP": 0.5041,
-   "edge": 0.01966,
+   "edge": 0.01976,
    "value": false,
    "verdict": "check",
    "flags": [
@@ -2727,10 +2727,8 @@
    "mktP": 0.4959,
    "edge": 0.01099,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2755,10 +2753,8 @@
    "mktP": 0.51876,
    "edge": 0.01022,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
