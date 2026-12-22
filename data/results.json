@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:55:50Z",
+ "generatedAt": "2026-12-22T00:00:50Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -92,10 +92,10 @@
  },
  "clv": {
   "leans": {
-   "n": 432,
-   "ourWay": 104,
-   "against": 209,
-   "avg": -0.0225
+   "n": 438,
+   "ourWay": 106,
+   "against": 212,
+   "avg": -0.0223
   },
   "strong": {
    "n": 0,
@@ -104,47 +104,47 @@
    "avg": null
   },
   "noLean": {
-   "n": 901,
-   "ourWay": 277,
-   "against": 358,
+   "n": 917,
+   "ourWay": 282,
+   "against": 363,
    "avg": -0.0055
   },
   "over": {
-   "n": 187,
+   "n": 189,
    "ourWay": 59,
-   "against": 59,
-   "avg": -0.0004
+   "against": 61,
+   "avg": -0.0007
   },
   "under": {
-   "n": 245,
-   "ourWay": 45,
-   "against": 150,
-   "avg": -0.0395
+   "n": 249,
+   "ourWay": 47,
+   "against": 151,
+   "avg": -0.0387
   },
   "onHold": {
-   "n": 89,
-   "ourWay": 26,
+   "n": 90,
+   "ourWay": 27,
    "against": 38,
-   "avg": -0.0111
+   "avg": -0.0108
   },
   "clear": {
-   "n": 343,
-   "ourWay": 78,
-   "against": 171,
-   "avg": -0.0255
+   "n": 348,
+   "ourWay": 79,
+   "against": 174,
+   "avg": -0.0253
   },
   "byMarket": {
    "PTS": {
-    "n": 227,
-    "ourWay": 60,
-    "against": 109,
-    "avg": -0.0211
+    "n": 230,
+    "ourWay": 61,
+    "against": 110,
+    "avg": -0.0209
    },
    "REB": {
-    "n": 155,
-    "ourWay": 34,
-    "against": 78,
-    "avg": -0.0226
+    "n": 158,
+    "ourWay": 35,
+    "against": 80,
+    "avg": -0.0223
    },
    "AST": {
     "n": 50,
@@ -165,7 +165,7 @@
     "avg": null
    }
   },
-  "lineMoved": 109,
+  "lineMoved": 110,
   "tol": 0.005
  },
  "byMarket": {
@@ -2287,10 +2287,8 @@
    "mktP": 0.50102,
    "edge": 0.01143,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2315,10 +2313,8 @@
    "mktP": 0.48768,
    "edge": 0.01588,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2343,10 +2339,8 @@
    "mktP": 0.5041,
    "edge": 0.01976,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2484,7 +2478,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2510,7 +2504,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2536,7 +2530,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2562,7 +2556,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2588,7 +2582,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2614,7 +2608,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2642,7 +2636,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2668,7 +2662,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2694,7 +2688,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2720,7 +2714,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2746,7 +2740,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2772,7 +2766,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2800,7 +2794,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2828,7 +2822,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -2856,7 +2850,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
