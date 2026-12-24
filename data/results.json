@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-23T23:55:37Z",
+ "generatedAt": "2026-12-24T00:00:38Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 10088,
+  "saved": 10086,
   "graded": 9669,
   "void": 33,
-  "pending": 386
+  "pending": 384
  },
  "strong": {
   "n": 31,
@@ -92,10 +92,10 @@
  },
  "clv": {
   "leans": {
-   "n": 441,
+   "n": 444,
    "ourWay": 106,
-   "against": 215,
-   "avg": -0.0225
+   "against": 217,
+   "avg": -0.023
   },
   "strong": {
    "n": 0,
@@ -104,22 +104,22 @@
    "avg": null
   },
   "noLean": {
-   "n": 938,
-   "ourWay": 286,
-   "against": 374,
-   "avg": -0.0055
+   "n": 958,
+   "ourWay": 291,
+   "against": 387,
+   "avg": -0.0056
   },
   "over": {
-   "n": 189,
+   "n": 190,
    "ourWay": 59,
    "against": 61,
    "avg": -0.0007
   },
   "under": {
-   "n": 252,
+   "n": 254,
    "ourWay": 47,
-   "against": 154,
-   "avg": -0.0388
+   "against": 156,
+   "avg": -0.0396
   },
   "onHold": {
    "n": 90,
@@ -128,23 +128,23 @@
    "avg": -0.0108
   },
   "clear": {
-   "n": 351,
+   "n": 354,
    "ourWay": 79,
-   "against": 177,
-   "avg": -0.0254
+   "against": 179,
+   "avg": -0.026
   },
   "byMarket": {
    "PTS": {
-    "n": 232,
+    "n": 234,
     "ourWay": 61,
-    "against": 112,
-    "avg": -0.021
+    "against": 113,
+    "avg": -0.0216
    },
    "REB": {
-    "n": 159,
+    "n": 160,
     "ourWay": 35,
-    "against": 81,
-    "avg": -0.0227
+    "against": 82,
+    "avg": -0.023
    },
    "AST": {
     "n": 50,
@@ -165,7 +165,7 @@
     "avg": null
    }
   },
-  "lineMoved": 111,
+  "lineMoved": 112,
   "tol": 0.005
  },
  "byMarket": {
@@ -1947,11 +1947,11 @@
   },
   {
    "slate": "2026-12-23",
-   "saved": 386,
+   "saved": 384,
    "games": 15,
    "graded": 0,
    "void": 0,
-   "pending": 386,
+   "pending": 384,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -2565,34 +2565,6 @@
    "verdict": "check",
    "flags": [
     "min_unclear"
-   ],
-   "actual": null,
-   "result": null,
-   "profit": null,
-   "backfilled": false,
-   "locked": null,
-   "modelVersion": "v1.10 (2026-11-05)"
-  },
-  {
-   "slate": "2026-12-23",
-   "game": "401910180",
-   "away": "TOR",
-   "home": "MEM",
-   "tipoff": "2026-12-24T01:00Z",
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "market": "PTS",
-   "line": 9.5,
-   "side": "over",
-   "price": -116,
-   "projection": 11.697,
-   "modelP": 0.51379,
-   "mktP": 0.50305,
-   "edge": 0.01074,
-   "value": false,
-   "verdict": "check",
-   "flags": [
-    "status"
    ],
    "actual": null,
    "result": null,
@@ -3272,7 +3244,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3298,7 +3270,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3326,7 +3298,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3352,7 +3324,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3378,7 +3350,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3404,7 +3376,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3430,7 +3402,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3456,7 +3428,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -4163,6 +4135,32 @@
    "actual": 13,
    "result": "loss",
    "profit": -10.0,
+   "backfilled": false,
+   "locked": true,
+   "modelVersion": "v1.10 (2026-11-05)"
+  },
+  {
+   "slate": "2026-12-21",
+   "game": "401910159",
+   "away": "PHI",
+   "home": "CHA",
+   "tipoff": "2026-12-22T00:00Z",
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "market": "PTS",
+   "line": 13.5,
+   "side": "over",
+   "price": -102,
+   "projection": 15.755,
+   "modelP": 0.4866,
+   "mktP": 0.47526,
+   "edge": 0.01134,
+   "value": false,
+   "verdict": "slight",
+   "flags": [],
+   "actual": 22,
+   "result": "win",
+   "profit": 9.8,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
