@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2026-12-26T14:00:36Z",
   "season": 2027,
-  "writtenAt": "2026-12-26T23:05:36Z"
+  "writtenAt": "2026-12-26T23:07:37Z"
  },
  "games": [
   {
@@ -38,10 +38,10 @@
    "home": "UTA",
    "tipoff": "2026-12-26T22:00Z",
    "state": "in",
-   "status": "1:05 - 2nd",
+   "status": "3.4 - 2nd",
    "completed": false,
    "awayScore": "61",
-   "homeScore": "44",
+   "homeScore": "49",
    "espnLine": null
   },
   {
@@ -57,7 +57,7 @@
    "espnLine": {
     "details": "BKN -2.5",
     "overUnder": 221.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   },
   {
@@ -73,7 +73,7 @@
    "espnLine": {
     "details": "ORL -4.5",
     "overUnder": 216.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   },
   {
@@ -89,7 +89,7 @@
    "espnLine": {
     "details": "DET -4.5",
     "overUnder": 225.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   },
   {
@@ -105,7 +105,7 @@
    "espnLine": {
     "details": "DAL -2.5",
     "overUnder": 220.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   },
   {
@@ -121,7 +121,7 @@
    "espnLine": {
     "details": "MEM -9.5",
     "overUnder": 222.5,
-    "provider": "DraftKings"
+    "provider": "Draft Kings"
    }
   }
  ],
@@ -2164,11 +2164,13 @@
    "player": "Jamison Battle",
    "pos": "F",
    "status": "Questionable",
-   "rawStatus": "Day-To-Day",
+   "rawStatus": "Out",
    "detail": "Left Ankle",
    "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
-   "updated": "2026-12-25T22:11Z",
+   "updated": "2026-12-26T22:56Z",
    "returnDate": "2026-12-28",
+   "espnStatus": "Out",
+   "statusFrom": "report",
    "news": "status",
    "checks": 305,
    "since": "2026-12-25T16:05:33Z",
@@ -308636,19 +308638,19 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2026-12-26T23:05:35Z",
+   "fetchedAt": "2026-12-26T23:07:36Z",
    "ok": true,
    "count": 109
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2026-12-26T23:05:34Z",
+   "fetchedAt": "2026-12-26T23:07:35Z",
    "ok": true,
    "count": 8
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2026-12-26T23:05:34Z",
+   "fetchedAt": "2026-12-26T23:07:35Z",
    "ok": true,
    "nba": "ok: 10 team lineups posted",
    "espn": "0 team starting fives from box scores"
@@ -308932,7 +308934,7 @@
     ],
     "status": "confirmed",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    },
    "home": {
     "starters": [
@@ -308959,7 +308961,7 @@
     ],
     "status": "confirmed",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    }
   },
   "401910191": {
@@ -308988,7 +308990,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    },
    "home": {
     "starters": [
@@ -309015,7 +309017,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    }
   },
   "401910192": {
@@ -309044,7 +309046,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    },
    "home": {
     "starters": [
@@ -309071,7 +309073,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    }
   },
   "401910193": {
@@ -309100,7 +309102,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    },
    "home": {
     "starters": [
@@ -309127,7 +309129,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    }
   },
   "401910194": {
@@ -309156,7 +309158,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    },
    "home": {
     "starters": [
@@ -309183,7 +309185,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2026-12-26T23:05:34Z"
+    "fetchedAt": "2026-12-26T23:07:35Z"
    }
   }
  },
