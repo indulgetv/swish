@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:25:34Z",
+ "generatedAt": "2026-12-27T23:30:35Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2583,8 +2583,10 @@
    "mktP": 0.46939,
    "edge": 0.01824,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2609,8 +2611,10 @@
    "mktP": 0.54653,
    "edge": 0.01221,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2635,8 +2639,10 @@
    "mktP": 0.49287,
    "edge": 0.01754,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2661,8 +2667,10 @@
    "mktP": 0.4601,
    "edge": 0.01099,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2687,8 +2695,10 @@
    "mktP": 0.49287,
    "edge": 0.01416,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2713,8 +2723,10 @@
    "mktP": 0.5302,
    "edge": 0.01597,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2900,10 +2912,8 @@
    "mktP": 0.50623,
    "edge": 0.01065,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2928,10 +2938,8 @@
    "mktP": 0.53879,
    "edge": 0.01011,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2956,10 +2964,8 @@
    "mktP": 0.51783,
    "edge": 0.01112,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2984,10 +2990,8 @@
    "mktP": 0.46691,
    "edge": 0.01785,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3012,10 +3016,8 @@
    "mktP": 0.45722,
    "edge": 0.01868,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
@@ -3040,10 +3042,8 @@
    "mktP": 0.53268,
    "edge": 0.01929,
    "value": false,
-   "verdict": "check",
-   "flags": [
-    "min_unclear"
-   ],
+   "verdict": "slight",
+   "flags": [],
    "actual": null,
    "result": null,
    "profit": null,
