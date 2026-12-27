@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:30:35Z",
+ "generatedAt": "2026-12-27T21:35:35Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2145,6 +2145,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "min_unclear"
    ],
    "actual": null,
@@ -2173,6 +2174,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "min_unclear"
    ],
    "actual": null,
@@ -2201,6 +2203,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "min_unclear"
    ],
    "actual": null,
@@ -2445,6 +2448,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "min_unclear"
    ],
    "actual": null,
@@ -3343,8 +3347,6 @@
    "value": false,
    "verdict": "check",
    "flags": [
-    "status",
-    "back_injury",
     "big_gap"
    ],
    "actual": null,
