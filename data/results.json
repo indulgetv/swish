@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:00:42Z",
+ "generatedAt": "2026-12-29T23:05:42Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -2714,6 +2714,7 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
     "big_gap"
    ],
    "actual": null,
@@ -2740,8 +2741,10 @@
    "mktP": 0.49385,
    "edge": 0.0152,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2766,8 +2769,10 @@
    "mktP": 0.50516,
    "edge": 0.01406,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2792,8 +2797,10 @@
    "mktP": 0.45107,
    "edge": 0.01079,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2818,8 +2825,10 @@
    "mktP": 0.47107,
    "edge": 0.01013,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
@@ -2844,8 +2853,10 @@
    "mktP": 0.56462,
    "edge": 0.01316,
    "value": false,
-   "verdict": "slight",
-   "flags": [],
+   "verdict": "check",
+   "flags": [
+    "injury_after_line"
+   ],
    "actual": null,
    "result": null,
    "profit": null,
