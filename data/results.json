@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-30T03:20:52Z",
+ "generatedAt": "2026-12-30T03:25:57Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
   "saved": 11085,
-  "graded": 10909,
+  "graded": 10922,
   "void": 33,
-  "pending": 143
+  "pending": 130
  },
  "strong": {
   "n": 31,
@@ -21,40 +21,40 @@
   "avgPrice": 1.91
  },
  "leans": {
-  "n": 2628,
+  "n": 2629,
   "wins": 1320,
-  "losses": 1308,
+  "losses": 1309,
   "pushes": 0,
-  "hitRate": 0.5023,
-  "profit": -1255.71,
-  "roi": -0.0478,
+  "hitRate": 0.5021,
+  "profit": -1265.71,
+  "roi": -0.0481,
   "avgPrice": 1.902
  },
  "all": {
-  "n": 10909,
-  "wins": 5467,
-  "losses": 5442,
+  "n": 10922,
+  "wins": 5472,
+  "losses": 5450,
   "pushes": 0,
-  "hitRate": 0.5011,
-  "profit": -6055.28,
-  "roi": -0.0555,
+  "hitRate": 0.501,
+  "profit": -6087.82,
+  "roi": -0.0557,
   "avgPrice": 1.898
  },
  "accuracy": {
-  "n": 10909,
-  "brierMarket": 0.24781,
+  "n": 10922,
+  "brierMarket": 0.24782,
   "brierSwish": 0.248,
-  "brierModel": 0.25343,
-  "skillSwish": -0.0008,
+  "brierModel": 0.25344,
+  "skillSwish": -0.0007,
   "skillModel": -0.0227
  },
  "calibration": [
   {
    "from": 0.5,
    "to": 0.53,
-   "n": 3651,
+   "n": 3656,
    "predicted": 0.5145,
-   "actual": 0.5144
+   "actual": 0.5145
   },
   {
    "from": 0.53,
@@ -86,7 +86,7 @@
   }
  ],
  "projection": {
-  "n": 10909,
+  "n": 10922,
   "maeSwish": 3.537,
   "maeLine": 3.445
  },
@@ -170,13 +170,13 @@
  },
  "byMarket": {
   "PTS": {
-   "n": 1436,
+   "n": 1437,
    "wins": 716,
-   "losses": 720,
+   "losses": 721,
    "pushes": 0,
-   "hitRate": 0.4986,
-   "profit": -857.15,
-   "roi": -0.0597,
+   "hitRate": 0.4983,
+   "profit": -867.15,
+   "roi": -0.0603,
    "avgPrice": 1.884
   },
   "REB": {
@@ -255,13 +255,13 @@
     "avgPrice": null
    },
    "leans": {
-    "n": 1388,
+    "n": 1389,
     "wins": 705,
-    "losses": 683,
+    "losses": 684,
     "pushes": 0,
-    "hitRate": 0.5079,
-    "profit": -386.6,
-    "roi": -0.0279,
+    "hitRate": 0.5076,
+    "profit": -396.6,
+    "roi": -0.0286,
     "avgPrice": 1.914
    }
   },
@@ -2099,9 +2099,9 @@
    "slate": "2026-12-29",
    "saved": 247,
    "games": 9,
-   "graded": 104,
+   "graded": 117,
    "void": 0,
-   "pending": 143,
+   "pending": 130,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -2114,13 +2114,13 @@
     "avgPrice": null
    },
    "leans": {
-    "n": 16,
+    "n": 17,
     "wins": 5,
-    "losses": 11,
+    "losses": 12,
     "pushes": 0,
-    "hitRate": 0.3125,
-    "profit": -62.33,
-    "roi": -0.3896,
+    "hitRate": 0.2941,
+    "profit": -72.33,
+    "roi": -0.4255,
     "avgPrice": 1.919
    },
    "strongCumProfit": -52.59
@@ -2128,24 +2128,24 @@
  ],
  "overs": {
   "listed": {
-   "n": 4434,
-   "wins": 2090,
-   "losses": 2344,
+   "n": 4440,
+   "wins": 2093,
+   "losses": 2347,
    "pushes": 0,
    "hitRate": 0.4714,
-   "profit": -4421.24,
-   "roi": -0.0997,
+   "profit": -4423.64,
+   "roi": -0.0996,
    "avgPrice": 1.921,
    "predicted": 0.4978
   },
   "allOvers": {
-   "n": 10909,
-   "wins": 5220,
-   "losses": 5689,
+   "n": 10922,
+   "wins": 5228,
+   "losses": 5694,
    "pushes": 0,
-   "hitRate": 0.4785,
-   "profit": -10618.26,
-   "roi": -0.0973,
+   "hitRate": 0.4787,
+   "profit": -10597.43,
+   "roi": -0.097,
    "avgPrice": 1.9,
    "predicted": 0.4959
   },
@@ -2173,13 +2173,13 @@
     "predicted": 0.567
    },
    "low": {
-    "n": 4190,
-    "wins": 1952,
-    "losses": 2238,
+    "n": 4196,
+    "wins": 1955,
+    "losses": 2241,
     "pushes": 0,
     "hitRate": 0.4659,
-    "profit": -4299.54,
-    "roi": -0.1026,
+    "profit": -4301.94,
+    "roi": -0.1025,
     "avgPrice": 1.934,
     "predicted": 0.4937
    }
@@ -2363,9 +2363,9 @@
    "value": false,
    "verdict": "slight",
    "flags": [],
-   "actual": null,
-   "result": null,
-   "profit": null,
+   "actual": 40,
+   "result": "loss",
+   "profit": -10.0,
    "backfilled": false,
    "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
