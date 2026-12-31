@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:55:36Z",
+ "generatedAt": "2026-12-31T00:00:36Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
@@ -92,10 +92,10 @@
  },
  "clv": {
   "leans": {
-   "n": 459,
-   "ourWay": 112,
-   "against": 225,
-   "avg": -0.0226
+   "n": 461,
+   "ourWay": 113,
+   "against": 226,
+   "avg": -0.0225
   },
   "strong": {
    "n": 0,
@@ -104,10 +104,10 @@
    "avg": null
   },
   "noLean": {
-   "n": 1001,
-   "ourWay": 307,
-   "against": 410,
-   "avg": -0.006
+   "n": 1030,
+   "ourWay": 316,
+   "against": 421,
+   "avg": -0.0058
   },
   "over": {
    "n": 196,
@@ -116,10 +116,10 @@
    "avg": -0.0
   },
   "under": {
-   "n": 263,
-   "ourWay": 48,
-   "against": 163,
-   "avg": -0.0394
+   "n": 265,
+   "ourWay": 49,
+   "against": 164,
+   "avg": -0.0391
   },
   "onHold": {
    "n": 95,
@@ -128,23 +128,23 @@
    "avg": -0.0095
   },
   "clear": {
-   "n": 364,
-   "ourWay": 81,
-   "against": 186,
-   "avg": -0.026
+   "n": 366,
+   "ourWay": 82,
+   "against": 187,
+   "avg": -0.0258
   },
   "byMarket": {
    "PTS": {
-    "n": 242,
+    "n": 243,
     "ourWay": 64,
-    "against": 117,
-    "avg": -0.0217
+    "against": 118,
+    "avg": -0.0219
    },
    "REB": {
-    "n": 167,
-    "ourWay": 38,
+    "n": 168,
+    "ourWay": 39,
     "against": 86,
-    "avg": -0.0221
+    "avg": -0.0215
    },
    "AST": {
     "n": 50,
@@ -165,7 +165,7 @@
     "avg": null
    }
   },
-  "lineMoved": 118,
+  "lineMoved": 120,
   "tol": 0.005
  },
  "byMarket": {
@@ -3454,7 +3454,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
@@ -3480,7 +3480,7 @@
    "result": null,
    "profit": null,
    "backfilled": false,
-   "locked": null,
+   "locked": true,
    "modelVersion": "v1.10 (2026-11-05)"
   },
   {
