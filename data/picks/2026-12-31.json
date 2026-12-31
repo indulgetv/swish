@@ -2366,7 +2366,13 @@
    "openUnder": -102,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 19.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910230|Marvin Bagley III|REB": {
    "game": "401910230",
@@ -2423,7 +2429,13 @@
    "openUnder": -146,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 19.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": 11.0
   },
   "401910230|Christian Braun|PTS": {
    "game": "401910230",
@@ -3050,7 +3062,13 @@
    "openUnder": -104,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 16,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 22.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": 8.06
   },
   "401910230|Julian Strawther|REB": {
    "game": "401910230",
@@ -3107,7 +3125,13 @@
    "openUnder": 127,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 2,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 22.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910229|T.J. McConnell|PTS": {
    "game": "401910229",
@@ -5408,7 +5432,13 @@
    "openUnder": -114,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 3,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 24.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910230|Donte DiVincenzo|REB": {
    "game": "401910230",
@@ -5467,7 +5497,13 @@
    "openUnder": 129,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 1,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 24.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910230|Ayo Dosunmu|PTS": {
    "game": "401910230",
@@ -5748,7 +5784,13 @@
    "openUnder": -124,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 5,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 15.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": 8.06
   },
   "401910230|Trey Lyles|REB": {
    "game": "401910230",
@@ -5807,7 +5849,13 @@
    "openUnder": -143,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 3,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 15.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910230|Jaden McDaniels|PTS": {
    "game": "401910230",
@@ -5984,7 +6032,13 @@
    "openUnder": -119,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 19,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910230|Cody Williams|REB": {
    "game": "401910230",
@@ -6043,7 +6097,13 @@
    "openUnder": 102,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 3,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 30.0,
+   "settledAt": "2026-12-31T23:35:33Z",
+   "profit": -10.0
   },
   "401910229|Desmond Bane|PTS": {
    "game": "401910229",
@@ -8038,7 +8098,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 33.5,
    "openOver": -111,
@@ -8097,7 +8157,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 10.5,
    "openOver": -126,
@@ -8154,7 +8214,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 6.5,
    "openOver": -108,
@@ -8211,7 +8271,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 23.5,
    "openOver": -117,
@@ -8268,7 +8328,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": -116,
@@ -8325,7 +8385,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 6.5,
    "openOver": 102,
@@ -8382,7 +8442,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 14.5,
    "openOver": -117,
@@ -8437,7 +8497,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -105,
@@ -8492,7 +8552,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -103,
@@ -8549,7 +8609,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T23:30:33Z",
+   "savedAt": "2026-12-31T23:35:33Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -105,
@@ -8818,5 +8878,5 @@
    "locked": true
   }
  },
- "updated": "2026-12-31T23:30:33Z"
+ "updated": "2026-12-31T23:35:33Z"
 }
