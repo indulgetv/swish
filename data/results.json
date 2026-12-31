@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T23:25:33Z",
+ "generatedAt": "2026-12-31T23:30:33Z",
  "stake": 10.0,
  "modelVersion": "v1.10 (2026-11-05)",
  "modelWeight": 0.1,
  "since": "2026-10-28",
  "totals": {
-  "saved": 11444,
+  "saved": 11443,
   "graded": 11359,
   "void": 35,
-  "pending": 50
+  "pending": 49
  },
  "strong": {
   "n": 31,
@@ -2157,11 +2157,11 @@
   },
   {
    "slate": "2026-12-31",
-   "saved": 153,
+   "saved": 152,
    "games": 7,
    "graded": 103,
    "void": 0,
-   "pending": 50,
+   "pending": 49,
    "backfilled": false,
    "strong": {
     "n": 0,
@@ -2265,6 +2265,8 @@
    "value": false,
    "verdict": "check",
    "flags": [
+    "injury_after_line",
+    "min_unclear",
     "big_gap"
    ],
    "actual": null,
