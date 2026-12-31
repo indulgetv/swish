@@ -895,7 +895,13 @@
    "openUnder": -102,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 14,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 26.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 8.0
   },
   "401910226|Moussa Diabate|PTS": {
    "game": "401910226",
@@ -951,7 +957,13 @@
    "openUnder": -110,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 8,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 23.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Moussa Diabate|REB": {
    "game": "401910226",
@@ -1007,7 +1019,13 @@
    "openUnder": 109,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 23.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 10.9
   },
   "401910226|Brandon Miller|PTS": {
    "game": "401910226",
@@ -1063,7 +1081,13 @@
    "openUnder": -117,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 14,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 37.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 8.55
   },
   "401910226|Brandon Miller|REB": {
    "game": "401910226",
@@ -1119,7 +1143,13 @@
    "openUnder": 102,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 7,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 37.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 7.52
   },
   "401910226|Naz Reid|PTS": {
    "game": "401910226",
@@ -1175,7 +1205,13 @@
    "openUnder": -112,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 15,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 40.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Naz Reid|REB": {
    "game": "401910226",
@@ -1231,7 +1267,13 @@
    "openUnder": -136,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 8,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 40.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Dennis Schroder|PTS": {
    "game": "401910226",
@@ -2125,7 +2167,7 @@
    ],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 6.5,
    "openOver": -127,
@@ -2181,7 +2223,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 110,
@@ -2237,7 +2279,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": -112,
@@ -2293,7 +2335,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -113,
@@ -2349,7 +2391,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 7.5,
    "openOver": 102,
@@ -2405,7 +2447,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 3.5,
    "openOver": -139,
@@ -2461,7 +2503,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": -111,
@@ -2517,7 +2559,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 3.5,
    "openOver": -127,
@@ -2573,7 +2615,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 25.5,
    "openOver": -125,
@@ -2629,7 +2671,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 10.5,
    "openOver": 101,
@@ -2685,7 +2727,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 25.5,
    "openOver": -126,
@@ -2741,7 +2783,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 103,
@@ -2797,7 +2839,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": -124,
@@ -2853,7 +2895,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 2.5,
    "openOver": -169,
@@ -4819,7 +4861,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 21.5,
    "openOver": -107,
@@ -4877,7 +4919,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": -150,
@@ -4935,7 +4977,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 10.5,
    "openOver": -114,
@@ -4993,7 +5035,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 2.5,
    "openOver": -172,
@@ -5051,7 +5093,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 17.5,
    "openOver": -122,
@@ -5109,7 +5151,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 4.5,
    "openOver": 104,
@@ -5160,7 +5202,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 12.5,
    "openOver": -105,
@@ -5211,7 +5253,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 11.5,
    "openOver": -139,
@@ -5269,7 +5311,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 9.5,
    "openOver": -105,
@@ -5327,7 +5369,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": 108,
@@ -5385,7 +5427,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 19.5,
    "openOver": -104,
@@ -5443,7 +5485,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 5.5,
    "openOver": -127,
@@ -5501,7 +5543,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 6.5,
    "openOver": -109,
@@ -5559,7 +5601,7 @@
    "flagText": [],
    "modelVersion": "v1.10 (2026-11-05)",
    "modelWeight": 0.1,
-   "savedAt": "2026-12-31T20:25:32Z",
+   "savedAt": "2026-12-31T20:30:33Z",
    "backfilled": false,
    "openLine": 2.5,
    "openOver": -134,
@@ -6349,7 +6391,13 @@
    "openUnder": -126,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 0,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 27.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Carter Bryant|REB": {
    "game": "401910226",
@@ -6401,7 +6449,13 @@
    "openUnder": 134,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 5,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 27.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Stephon Castle|PTS": {
    "game": "401910226",
@@ -6453,7 +6507,13 @@
    "openUnder": -122,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 28,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 35.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.62
   },
   "401910226|Stephon Castle|REB": {
    "game": "401910226",
@@ -6505,7 +6565,13 @@
    "openUnder": -108,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 2,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 35.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.26
   },
   "401910226|Julian Champagnie|PTS": {
    "game": "401910226",
@@ -6661,7 +6727,13 @@
    "openUnder": -106,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "under",
+   "result": "win",
+   "minutesPlayed": 31.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.43
   },
   "401910226|Dylan Harper|REB": {
    "game": "401910226",
@@ -6713,7 +6785,13 @@
    "openUnder": 102,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "over",
+   "result": "loss",
+   "minutesPlayed": 31.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Tobias Harris|PTS": {
    "game": "401910226",
@@ -6765,7 +6843,13 @@
    "openUnder": -130,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 13,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 21.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 10.0
   },
   "401910226|Tobias Harris|REB": {
    "game": "401910226",
@@ -6821,7 +6905,13 @@
    "openUnder": 116,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 4,
+   "went": "under",
+   "result": "loss",
+   "minutesPlayed": 21.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": -10.0
   },
   "401910226|Devin Vassell|PTS": {
    "game": "401910226",
@@ -6873,7 +6963,13 @@
    "openUnder": -117,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 16,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.01
   },
   "401910226|Devin Vassell|REB": {
    "game": "401910226",
@@ -6925,7 +7021,13 @@
    "openUnder": -125,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 6,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 32.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.52
   },
   "401910226|Victor Wembanyama|PTS": {
    "game": "401910226",
@@ -6977,7 +7079,13 @@
    "openUnder": -115,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 31,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 28.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 8.93
   },
   "401910226|Victor Wembanyama|REB": {
    "game": "401910226",
@@ -7029,8 +7137,14 @@
    "openUnder": -129,
    "firstSaved": "2026-12-31T14:30:38Z",
    "openFetched": "2026-12-31T14:30:35Z",
-   "locked": true
+   "locked": true,
+   "actual": 14,
+   "went": "over",
+   "result": "win",
+   "minutesPlayed": 28.0,
+   "settledAt": "2026-12-31T20:30:33Z",
+   "profit": 9.9
   }
  },
- "updated": "2026-12-31T20:25:32Z"
+ "updated": "2026-12-31T20:30:33Z"
 }
