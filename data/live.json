@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2027-01-01T14:00:47Z",
   "season": 2027,
-  "writtenAt": "2027-01-01T21:20:32Z"
+  "writtenAt": "2027-01-01T21:22:29Z"
  },
  "games": [
   {
@@ -2523,6 +2523,22 @@
   },
   {
    "team": "WAS",
+   "player": "Will Riley",
+   "pos": "G",
+   "status": "Out",
+   "rawStatus": "Out",
+   "detail": "Head",
+   "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
+   "updated": "2027-01-01T21:10Z",
+   "returnDate": "2027-01-03",
+   "news": "status",
+   "checks": 1,
+   "since": "2027-01-01T21:22:29Z",
+   "was": "Questionable",
+   "confirmed": false
+  },
+  {
+   "team": "WAS",
    "player": "Draymond Green",
    "pos": "PF",
    "status": "Out",
@@ -2565,22 +2581,6 @@
    "news": null,
    "checks": 671,
    "since": "2026-12-29T19:06:33Z",
-   "confirmed": true
-  },
-  {
-   "team": "WAS",
-   "player": "Will Riley",
-   "pos": "G",
-   "status": "Questionable",
-   "rawStatus": "Day-To-Day",
-   "detail": "Head",
-   "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-   "updated": "2026-12-31T21:55Z",
-   "returnDate": "2027-01-03",
-   "news": "status",
-   "checks": 371,
-   "since": "2026-12-31T05:02:55Z",
-   "was": "Out",
    "confirmed": true
   },
   {
@@ -247914,19 +247914,19 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2027-01-01T21:20:32Z",
+   "fetchedAt": "2027-01-01T21:22:29Z",
    "ok": true,
    "count": 129
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2027-01-01T21:20:31Z",
+   "fetchedAt": "2027-01-01T21:22:28Z",
    "ok": true,
    "count": 6
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2027-01-01T21:20:31Z",
+   "fetchedAt": "2027-01-01T21:22:28Z",
    "ok": true,
    "nba": "ok: 12 team lineups posted",
    "espn": "0 team starting fives from box scores"
@@ -248025,7 +248025,7 @@
     ],
     "status": "confirmed",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248052,7 +248052,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   },
   "401910236": {
@@ -248081,7 +248081,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248108,7 +248108,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   },
   "401910237": {
@@ -248137,7 +248137,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248164,7 +248164,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   },
   "401910238": {
@@ -248193,7 +248193,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248220,7 +248220,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   },
   "401910239": {
@@ -248249,7 +248249,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248276,7 +248276,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   },
   "401910240": {
@@ -248305,7 +248305,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    },
    "home": {
     "starters": [
@@ -248332,7 +248332,7 @@
     ],
     "status": "expected",
     "source": "NBA.com",
-    "fetchedAt": "2027-01-01T21:20:31Z"
+    "fetchedAt": "2027-01-01T21:22:28Z"
    }
   }
  },
@@ -248786,14 +248786,6 @@
    "at": "2027-01-01T21:00:52Z"
   },
   "Tre Johnson|REB": {
-   "open": 2.5,
-   "at": "2027-01-01T21:00:52Z"
-  },
-  "Will Riley|PTS": {
-   "open": 9.5,
-   "at": "2027-01-01T21:00:52Z"
-  },
-  "Will Riley|REB": {
    "open": 2.5,
    "at": "2027-01-01T21:00:52Z"
   },
