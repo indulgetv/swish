@@ -3,9 +3,9 @@
   "slateDate": "2027-01-02",
   "mode": "full",
   "errors": [],
-  "lastFullAt": "2027-01-02T07:01:26Z",
+  "lastFullAt": "2027-01-02T07:07:55Z",
   "season": 2027,
-  "writtenAt": "2027-01-02T07:07:54Z"
+  "writtenAt": "2027-01-02T07:11:48Z"
  },
  "games": [
   {
@@ -115,7 +115,7 @@
    "awayScore": "0",
    "homeScore": "0",
    "espnLine": {
-    "details": "OKC -11.5",
+    "details": "OKC -12.5",
     "overUnder": 230.5,
     "provider": "DraftKings"
    }
@@ -388057,38 +388057,38 @@
  "sections": {
   "standings": {
    "source": "ESPN standings",
-   "fetchedAt": "2027-01-02T07:01:27Z",
+   "fetchedAt": "2027-01-02T07:07:56Z",
    "ok": true
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2027-01-02T07:01:28Z",
+   "fetchedAt": "2027-01-02T07:07:56Z",
    "ok": true,
    "count": 132
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2027-01-02T07:01:27Z",
+   "fetchedAt": "2027-01-02T07:07:55Z",
    "ok": true,
    "count": 10
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2027-01-02T07:01:28Z",
+   "fetchedAt": "2027-01-02T07:07:56Z",
    "ok": true,
    "nba": "failed: HTTP Error 404: Not Found",
    "espn": "0 team starting fives from box scores"
   },
   "players": {
    "source": "ESPN game logs",
-   "fetchedAt": "2027-01-02T07:07:43Z",
+   "fetchedAt": "2027-01-02T07:11:40Z",
    "ok": true,
    "count": 343,
    "failures": 0
   },
   "h2h": {
    "source": "ESPN team schedules",
-   "fetchedAt": "2027-01-02T07:07:54Z",
+   "fetchedAt": "2027-01-02T07:11:48Z",
    "ok": true
   }
  },
