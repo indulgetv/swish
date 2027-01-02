@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2027-01-01T14:00:47Z",
   "season": 2027,
-  "writtenAt": "2027-01-02T05:31:03Z"
+  "writtenAt": "2027-01-02T05:36:04Z"
  },
  "games": [
   {
@@ -162,7 +162,11 @@
    "completed": false,
    "awayScore": "0",
    "homeScore": "0",
-   "espnLine": null
+   "espnLine": {
+    "details": "BOS -2.5",
+    "overUnder": 215.5,
+    "provider": "DraftKings"
+   }
   }
  ],
  "teams": {
@@ -695,7 +699,7 @@
    "updated": "2027-01-01T22:17Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 81,
+   "checks": 82,
    "since": "2027-01-01T22:25:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -711,7 +715,7 @@
    "updated": "2026-12-28T23:11Z",
    "returnDate": "2027-01-11",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-19T19:38Z",
    "confirmed": true
   },
@@ -726,7 +730,7 @@
    "updated": "2026-12-28T23:11Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 3072,
+   "checks": 3073,
    "since": "2026-12-18T22:25:39Z",
    "was": "Questionable",
    "confirmed": true
@@ -742,7 +746,7 @@
    "updated": "2026-12-28T23:10Z",
    "returnDate": "2027-01-07",
    "news": "injury",
-   "checks": 4047,
+   "checks": 4048,
    "since": "2026-12-14T00:15:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -758,7 +762,7 @@
    "updated": "2026-11-17T21:16Z",
    "returnDate": "2027-03-17",
    "news": "injury",
-   "checks": 11500,
+   "checks": 11501,
    "since": "2026-11-08T22:20:30Z",
    "was": "Questionable",
    "confirmed": true
@@ -774,7 +778,7 @@
    "updated": "2026-09-21T19:50Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-09-21T19:50Z",
    "confirmed": true
   },
@@ -789,10 +793,10 @@
    "updated": "2027-01-02T05:25Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "BOS",
@@ -805,10 +809,10 @@
    "updated": "2027-01-02T05:25Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "BOS",
@@ -821,10 +825,10 @@
    "updated": "2027-01-02T05:25Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "BOS",
@@ -837,7 +841,7 @@
    "updated": "2027-01-02T05:03Z",
    "returnDate": "2027-01-01",
    "news": null,
-   "checks": 8,
+   "checks": 9,
    "since": "2027-01-02T04:56:03Z",
    "confirmed": true
   },
@@ -852,7 +856,7 @@
    "updated": "2026-11-23T15:22Z",
    "returnDate": "2027-01-27",
    "news": "injury",
-   "checks": 8528,
+   "checks": 8529,
    "since": "2026-11-22T20:50:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -868,7 +872,7 @@
    "updated": "2026-12-29T19:33Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 12149,
+   "checks": 12150,
    "since": "2026-11-05T22:15:29Z",
    "was": "Questionable",
    "confirmed": true
@@ -884,7 +888,7 @@
    "updated": "2026-12-29T19:29Z",
    "returnDate": "2027-01-07",
    "news": "injury",
-   "checks": 941,
+   "checks": 942,
    "since": "2026-12-28T22:25:37Z",
    "was": "Questionable",
    "confirmed": true
@@ -900,7 +904,7 @@
    "updated": "2027-01-01T21:22Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 90,
+   "checks": 91,
    "since": "2027-01-01T21:40:32Z",
    "confirmed": true
   },
@@ -915,7 +919,7 @@
    "updated": "2026-12-31T16:14Z",
    "returnDate": "2027-01-01",
    "news": null,
-   "checks": 357,
+   "checks": 358,
    "since": "2026-12-31T16:25:36Z",
    "confirmed": true
   },
@@ -930,7 +934,7 @@
    "updated": "2026-12-27T00:30Z",
    "returnDate": "2027-01-04",
    "news": "injury",
-   "checks": 2259,
+   "checks": 2260,
    "since": "2026-12-22T19:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -948,7 +952,7 @@
    "espnStatus": "Out",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Out",
    "confirmed": true
@@ -964,7 +968,7 @@
    "updated": "2027-01-01T21:49Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 86,
+   "checks": 87,
    "since": "2027-01-01T22:00:31Z",
    "confirmed": true
   },
@@ -979,7 +983,7 @@
    "updated": "2027-01-01T15:43Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 150,
+   "checks": 151,
    "since": "2027-01-01T16:00:49Z",
    "confirmed": true
   },
@@ -994,7 +998,7 @@
    "updated": "2026-12-14T22:05Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 10430,
+   "checks": 10431,
    "since": "2026-11-13T23:40:31Z",
    "confirmed": true
   },
@@ -1009,7 +1013,7 @@
    "updated": "2027-01-02T05:24Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 1,
+   "checks": 2,
    "since": "2027-01-02T05:31:03Z",
    "was": "Out",
    "confirmed": false
@@ -1025,7 +1029,7 @@
    "updated": "2027-01-02T05:23Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 1,
+   "checks": 2,
    "since": "2027-01-02T05:31:03Z",
    "was": "Out",
    "confirmed": false
@@ -1041,7 +1045,7 @@
    "updated": "2027-01-02T05:23Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 1,
+   "checks": 2,
    "since": "2027-01-02T05:31:03Z",
    "was": "Out",
    "confirmed": false
@@ -1057,7 +1061,7 @@
    "updated": "2026-12-31T22:56Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 934,
+   "checks": 935,
    "since": "2026-12-28T23:00:37Z",
    "was": "Questionable",
    "confirmed": true
@@ -1073,7 +1077,7 @@
    "updated": "2026-12-31T18:28Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 2497,
+   "checks": 2498,
    "since": "2026-12-21T17:15:40Z",
    "was": "Questionable",
    "confirmed": true
@@ -1089,7 +1093,7 @@
    "updated": "2026-12-31T15:43Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-22T20:10Z",
    "confirmed": true
   },
@@ -1104,7 +1108,7 @@
    "updated": "2026-12-28T22:51Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 3508,
+   "checks": 3509,
    "since": "2026-12-16T17:44:43Z",
    "was": "Doubtful",
    "confirmed": true
@@ -1120,7 +1124,7 @@
    "updated": "2026-12-23T21:07Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 3060,
+   "checks": 3061,
    "since": "2026-12-18T23:35:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1136,7 +1140,7 @@
    "updated": "2027-01-02T02:05Z",
    "returnDate": "2027-01-03",
    "news": "status",
-   "checks": 42,
+   "checks": 43,
    "since": "2027-01-02T02:07:54Z",
    "confirmed": true
   },
@@ -1151,7 +1155,7 @@
    "updated": "2027-01-01T22:57Z",
    "returnDate": "2027-01-03",
    "news": "status",
-   "checks": 73,
+   "checks": 74,
    "since": "2027-01-01T23:05:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1167,7 +1171,7 @@
    "updated": "2027-01-01T22:52Z",
    "returnDate": "2027-01-03",
    "news": "status",
-   "checks": 897,
+   "checks": 898,
    "since": "2026-12-29T02:15:48Z",
    "was": "Doubtful",
    "confirmed": true
@@ -1183,7 +1187,7 @@
    "updated": "2026-12-28T20:11Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 1794,
+   "checks": 1795,
    "since": "2026-12-25T01:05:34Z",
    "confirmed": true
   },
@@ -1198,7 +1202,7 @@
    "updated": "2027-01-02T02:16Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 40,
+   "checks": 41,
    "since": "2027-01-02T02:16:03Z",
    "confirmed": true
   },
@@ -1213,7 +1217,7 @@
    "updated": "2026-12-30T15:38Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 588,
+   "checks": 589,
    "since": "2026-12-30T16:00:36Z",
    "confirmed": true
   },
@@ -1228,7 +1232,7 @@
    "updated": "2026-12-29T18:12Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 772,
+   "checks": 773,
    "since": "2026-12-29T18:21:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1244,7 +1248,7 @@
    "updated": "2026-12-27T18:43Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 9184,
+   "checks": 9185,
    "since": "2026-11-19T22:00:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -1260,7 +1264,7 @@
    "updated": "2026-12-26T22:11Z",
    "returnDate": "2027-01-10",
    "news": "injury",
-   "checks": 6461,
+   "checks": 6462,
    "since": "2026-12-02T18:23:04Z",
    "was": "Questionable",
    "confirmed": true
@@ -1276,7 +1280,7 @@
    "updated": "2027-01-02T01:31Z",
    "returnDate": "2027-01-06",
    "news": "status",
-   "checks": 2186,
+   "checks": 2187,
    "since": "2026-12-23T03:00:53Z",
    "was": "Questionable",
    "confirmed": true
@@ -1292,7 +1296,7 @@
    "updated": "2027-01-02T01:27Z",
    "returnDate": "2027-01-06",
    "news": "status",
-   "checks": 49,
+   "checks": 50,
    "since": "2027-01-02T01:31:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -1308,7 +1312,7 @@
    "updated": "2027-01-02T01:23Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 458,
+   "checks": 459,
    "since": "2026-12-31T05:52:55Z",
    "was": "Out",
    "confirmed": true
@@ -1324,7 +1328,7 @@
    "updated": "2026-12-31T21:39Z",
    "returnDate": "2027-01-15",
    "news": "status",
-   "checks": 301,
+   "checks": 302,
    "since": "2026-12-31T21:40:33Z",
    "was": "Questionable",
    "confirmed": true
@@ -1340,7 +1344,7 @@
    "updated": "2026-12-11T01:02Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-16T16:11Z",
    "confirmed": true
   },
@@ -1348,17 +1352,17 @@
    "team": "HOU",
    "player": "Marcus Smart",
    "pos": "G",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Illness",
    "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
-   "updated": "2027-01-02T00:10Z",
+   "updated": "2027-01-02T05:24Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 61,
-   "since": "2027-01-02T00:20:32Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2027-01-02T05:36:03Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "HOU",
@@ -1371,7 +1375,7 @@
    "updated": "2026-12-30T16:59Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 574,
+   "checks": 575,
    "since": "2026-12-30T17:10:37Z",
    "confirmed": true
   },
@@ -1386,7 +1390,7 @@
    "updated": "2026-12-31T18:35Z",
    "returnDate": "2027-03-22",
    "news": "injury",
-   "checks": 6040,
+   "checks": 6041,
    "since": "2026-12-04T18:41:13Z",
    "was": "Questionable",
    "confirmed": true
@@ -1402,7 +1406,7 @@
    "updated": "2026-12-19T00:26Z",
    "returnDate": "2027-01-09",
    "news": "injury",
-   "checks": 3098,
+   "checks": 3099,
    "since": "2026-12-18T20:10:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1418,7 +1422,7 @@
    "updated": "2026-10-28T21:41Z",
    "returnDate": "2027-01-04",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-28T21:41Z",
    "confirmed": true
   },
@@ -1433,10 +1437,10 @@
    "updated": "2027-01-02T05:21Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "LAC",
@@ -1449,7 +1453,7 @@
    "updated": "2027-01-02T02:35Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Out",
    "confirmed": true
@@ -1465,7 +1469,7 @@
    "updated": "2027-01-01T18:07Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 122,
+   "checks": 123,
    "since": "2027-01-01T18:20:50Z",
    "confirmed": true
   },
@@ -1480,7 +1484,7 @@
    "updated": "2026-10-15T01:03Z",
    "returnDate": "2027-01-05",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-15T01:03Z",
    "confirmed": true
   },
@@ -1495,7 +1499,7 @@
    "updated": "2026-08-26T20:04Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-08-26T20:04Z",
    "confirmed": true
   },
@@ -1510,7 +1514,7 @@
    "updated": "2027-01-01T23:05Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 71,
+   "checks": 72,
    "since": "2027-01-01T23:25:32Z",
    "was": "Out",
    "confirmed": true
@@ -1526,7 +1530,7 @@
    "updated": "2026-12-31T17:08Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 347,
+   "checks": 348,
    "since": "2026-12-31T17:15:36Z",
    "confirmed": true
   },
@@ -1541,7 +1545,7 @@
    "updated": "2027-01-01T21:25Z",
    "returnDate": "2027-07-01",
    "news": "status",
-   "checks": 3674,
+   "checks": 3675,
    "since": "2026-12-15T23:40:46Z",
    "was": "Questionable",
    "confirmed": true
@@ -1557,7 +1561,7 @@
    "updated": "2026-12-30T15:04Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 588,
+   "checks": 589,
    "since": "2026-12-30T16:00:36Z",
    "was": "Out",
    "confirmed": true
@@ -1573,7 +1577,7 @@
    "updated": "2026-12-28T23:28Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 2857,
+   "checks": 2858,
    "since": "2026-12-19T23:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -1589,7 +1593,7 @@
    "updated": "2026-12-15T15:22Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 3739,
+   "checks": 3740,
    "since": "2026-12-15T16:00:34Z",
    "confirmed": true
   },
@@ -1604,7 +1608,7 @@
    "updated": "2026-12-10T19:22Z",
    "returnDate": "2027-01-05",
    "news": "status",
-   "checks": 4779,
+   "checks": 4780,
    "since": "2026-12-10T19:29:10Z",
    "was": "Questionable",
    "confirmed": true
@@ -1620,7 +1624,7 @@
    "updated": "2026-11-17T23:18Z",
    "returnDate": "2027-01-18",
    "news": "injury",
-   "checks": 10017,
+   "checks": 10018,
    "since": "2026-11-15T22:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1636,7 +1640,7 @@
    "updated": "2026-11-07T17:24Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 11769,
+   "checks": 11770,
    "since": "2026-11-07T18:20:28Z",
    "confirmed": true
   },
@@ -1653,7 +1657,7 @@
    "espnStatus": "Questionable",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Questionable",
    "confirmed": true
@@ -1669,7 +1673,7 @@
    "updated": "2027-01-01T05:24Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 210,
+   "checks": 211,
    "since": "2027-01-01T05:30:49Z",
    "was": "Out",
    "confirmed": true
@@ -1685,7 +1689,7 @@
    "updated": "2027-01-01T23:06Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 72,
+   "checks": 73,
    "since": "2027-01-01T23:15:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -1701,7 +1705,7 @@
    "updated": "2027-01-01T19:05Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 525,
+   "checks": 526,
    "since": "2026-12-30T21:55:37Z",
    "was": "Questionable",
    "confirmed": true
@@ -1717,7 +1721,7 @@
    "updated": "2026-12-28T20:51Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 3264,
+   "checks": 3265,
    "since": "2026-12-17T23:00:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -1733,7 +1737,7 @@
    "updated": "2026-11-30T19:18Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 7022,
+   "checks": 7023,
    "since": "2026-11-29T22:55:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -1751,7 +1755,7 @@
    "espnStatus": "Out",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Out",
    "confirmed": true
@@ -1767,7 +1771,7 @@
    "updated": "2027-01-01T22:08Z",
    "returnDate": "2027-01-05",
    "news": "status",
-   "checks": 966,
+   "checks": 967,
    "since": "2026-12-28T20:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1783,7 +1787,7 @@
    "updated": "2026-12-30T22:20Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 518,
+   "checks": 519,
    "since": "2026-12-30T22:35:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1799,7 +1803,7 @@
    "updated": "2026-12-28T21:23Z",
    "returnDate": "2027-01-27",
    "news": "status",
-   "checks": 966,
+   "checks": 967,
    "since": "2026-12-28T20:15:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -1815,7 +1819,7 @@
    "updated": "2026-12-28T20:14Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 3504,
+   "checks": 3505,
    "since": "2026-12-16T18:04:43Z",
    "was": "Questionable",
    "confirmed": true
@@ -1831,7 +1835,7 @@
    "updated": "2026-12-24T19:06Z",
    "returnDate": "2027-01-18",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-29T18:33Z",
    "confirmed": true
   },
@@ -1846,7 +1850,7 @@
    "updated": "2027-01-01T23:02Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 209,
+   "checks": 210,
    "since": "2027-01-01T05:35:48Z",
    "was": "Out",
    "confirmed": true
@@ -1864,7 +1868,7 @@
    "espnStatus": "Questionable",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Questionable",
    "confirmed": true
@@ -1882,7 +1886,7 @@
    "espnStatus": "Questionable",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Questionable",
    "confirmed": true
@@ -1898,7 +1902,7 @@
    "updated": "2027-01-01T22:50Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 209,
+   "checks": 210,
    "since": "2027-01-01T05:35:48Z",
    "was": "Out",
    "confirmed": true
@@ -1916,7 +1920,7 @@
    "espnStatus": "Questionable",
    "statusFrom": "report",
    "news": "status",
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Questionable",
    "confirmed": true
@@ -1932,7 +1936,7 @@
    "updated": "2027-01-01T23:52Z",
    "returnDate": "2027-01-04",
    "news": "status",
-   "checks": 64,
+   "checks": 65,
    "since": "2027-01-02T00:05:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -1948,7 +1952,7 @@
    "updated": "2027-01-01T23:50Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 210,
+   "checks": 211,
    "since": "2027-01-01T05:30:49Z",
    "was": "Out",
    "confirmed": true
@@ -1964,7 +1968,7 @@
    "updated": "2026-12-31T01:18Z",
    "returnDate": "2027-01-09",
    "news": null,
-   "checks": 3677,
+   "checks": 3678,
    "since": "2026-12-15T23:10:46Z",
    "was": "Questionable",
    "confirmed": true
@@ -1980,7 +1984,7 @@
    "updated": "2026-12-30T23:20Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 3141,
+   "checks": 3142,
    "since": "2026-12-18T16:03:03Z",
    "was": "Questionable",
    "confirmed": true
@@ -1996,7 +2000,7 @@
    "updated": "2026-12-28T16:36Z",
    "returnDate": "2027-01-01",
    "news": null,
-   "checks": 1003,
+   "checks": 1004,
    "since": "2026-12-28T16:40:40Z",
    "confirmed": true
   },
@@ -2011,7 +2015,7 @@
    "updated": "2026-12-30T23:29Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 13406,
+   "checks": 13407,
    "since": "2026-10-30T22:35:30Z",
    "confirmed": true
   },
@@ -2026,7 +2030,7 @@
    "updated": "2026-12-19T19:23Z",
    "returnDate": "2027-10-01",
    "news": "status",
-   "checks": 2904,
+   "checks": 2905,
    "since": "2026-12-19T19:15:38Z",
    "was": "Questionable",
    "confirmed": true
@@ -2042,7 +2046,7 @@
    "updated": "2026-11-23T18:43Z",
    "returnDate": "2027-03-02",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-28T23:41Z",
    "confirmed": true
   },
@@ -2057,7 +2061,7 @@
    "updated": "2026-11-18T00:01Z",
    "returnDate": "2027-01-31",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-27T21:43Z",
    "confirmed": true
   },
@@ -2072,7 +2076,7 @@
    "updated": "2026-10-31T01:16Z",
    "returnDate": "2027-03-02",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-26T22:05Z",
    "confirmed": true
   },
@@ -2087,7 +2091,7 @@
    "updated": "2026-12-30T22:34Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 4076,
+   "checks": 4077,
    "since": "2026-12-13T21:45:09Z",
    "was": "Questionable",
    "confirmed": true
@@ -2103,7 +2107,7 @@
    "updated": "2026-12-30T15:26Z",
    "returnDate": "2027-01-12",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-17T22:19Z",
    "confirmed": true
   },
@@ -2118,7 +2122,7 @@
    "updated": "2026-12-28T19:21Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-29T18:29Z",
    "confirmed": true
   },
@@ -2133,7 +2137,7 @@
    "updated": "2026-12-28T19:21Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-24T16:47Z",
    "confirmed": true
   },
@@ -2148,7 +2152,7 @@
    "updated": "2026-12-20T20:01Z",
    "returnDate": "2027-10-01",
    "news": "status",
-   "checks": 2681,
+   "checks": 2682,
    "since": "2026-12-20T20:05:34Z",
    "was": "Questionable",
    "confirmed": true
@@ -2164,7 +2168,7 @@
    "updated": "2026-12-11T04:48Z",
    "returnDate": "2027-01-05",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-09-28T21:33Z",
    "confirmed": true
   },
@@ -2179,10 +2183,10 @@
    "updated": "2027-01-02T05:22Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "PHI",
@@ -2195,10 +2199,10 @@
    "updated": "2027-01-02T05:22Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 2,
+   "checks": 3,
    "since": "2027-01-02T05:26:03Z",
    "was": "Out",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "team": "PHI",
@@ -2211,7 +2215,7 @@
    "updated": "2026-10-06T19:17Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-06T19:17Z",
    "confirmed": true
   },
@@ -2226,7 +2230,7 @@
    "updated": "2026-12-30T23:25Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 3259,
+   "checks": 3260,
    "since": "2026-12-17T23:25:37Z",
    "was": "Questionable",
    "confirmed": true
@@ -2242,7 +2246,7 @@
    "updated": "2026-12-30T23:21Z",
    "returnDate": "2027-01-08",
    "news": null,
-   "checks": 2206,
+   "checks": 2207,
    "since": "2026-12-23T00:30:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -2258,7 +2262,7 @@
    "updated": "2026-09-11T16:03Z",
    "returnDate": "2027-02-03",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-09-11T16:03Z",
    "confirmed": true
   },
@@ -2273,7 +2277,7 @@
    "updated": "2027-01-02T01:36Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 47,
+   "checks": 48,
    "since": "2027-01-02T01:41:03Z",
    "confirmed": true
   },
@@ -2288,7 +2292,7 @@
    "updated": "2026-12-30T16:26Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 581,
+   "checks": 582,
    "since": "2026-12-30T16:35:37Z",
    "confirmed": true
   },
@@ -2303,7 +2307,7 @@
    "updated": "2026-11-11T19:56Z",
    "returnDate": "2027-01-12",
    "news": "injury",
-   "checks": 12306,
+   "checks": 12307,
    "since": "2026-11-05T04:20:41Z",
    "confirmed": true
   },
@@ -2318,7 +2322,7 @@
    "updated": "2026-08-24T20:23Z",
    "returnDate": "2027-03-02",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-08-24T20:23Z",
    "confirmed": true
   },
@@ -2333,7 +2337,7 @@
    "updated": "2027-01-02T00:42Z",
    "returnDate": "2027-01-02",
    "news": "status",
-   "checks": 210,
+   "checks": 211,
    "since": "2027-01-01T05:30:49Z",
    "was": "Out",
    "confirmed": true
@@ -2349,7 +2353,7 @@
    "updated": "2026-12-31T01:07Z",
    "returnDate": "2027-01-08",
    "news": null,
-   "checks": 910,
+   "checks": 911,
    "since": "2026-12-29T01:00:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -2365,7 +2369,7 @@
    "updated": "2026-12-31T01:04Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 488,
+   "checks": 489,
    "since": "2026-12-31T01:10:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -2381,7 +2385,7 @@
    "updated": "2026-10-21T04:22Z",
    "returnDate": "2027-10-01",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-21T04:22Z",
    "confirmed": true
   },
@@ -2396,7 +2400,7 @@
    "updated": "2027-01-02T02:46Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Out",
    "confirmed": true
@@ -2412,7 +2416,7 @@
    "updated": "2027-01-02T02:45Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 7,
+   "checks": 8,
    "since": "2027-01-02T05:01:03Z",
    "was": "Out",
    "confirmed": true
@@ -2428,7 +2432,7 @@
    "updated": "2027-01-01T17:25Z",
    "returnDate": "2027-01-06",
    "news": null,
-   "checks": 4814,
+   "checks": 4815,
    "since": "2026-12-10T16:34:09Z",
    "was": "Questionable",
    "confirmed": true
@@ -2444,7 +2448,7 @@
    "updated": "2026-12-30T23:28Z",
    "returnDate": "2027-01-07",
    "news": null,
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-05T21:43Z",
    "confirmed": true
   },
@@ -2459,7 +2463,7 @@
    "updated": "2026-12-22T16:11Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 2294,
+   "checks": 2295,
    "since": "2026-12-22T16:30:35Z",
    "confirmed": true
   },
@@ -2474,7 +2478,7 @@
    "updated": "2026-12-14T17:28Z",
    "returnDate": "2027-01-06",
    "news": "status",
-   "checks": 3913,
+   "checks": 3914,
    "since": "2026-12-14T17:35:14Z",
    "was": "Questionable",
    "confirmed": true
@@ -2483,17 +2487,17 @@
    "team": "TOR",
    "player": "Jakob Poeltl",
    "pos": "C",
-   "status": "Out",
-   "rawStatus": "Out",
+   "status": "Questionable",
+   "rawStatus": "Day-To-Day",
    "detail": "Right Ribs Bruise",
    "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-   "updated": "2027-01-01T22:54Z",
+   "updated": "2027-01-02T05:22Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 73,
-   "since": "2027-01-01T23:05:32Z",
-   "was": "Questionable",
-   "confirmed": true
+   "checks": 1,
+   "since": "2027-01-02T05:36:03Z",
+   "was": "Out",
+   "confirmed": false
   },
   {
    "team": "TOR",
@@ -2506,7 +2510,7 @@
    "updated": "2026-12-28T19:09Z",
    "returnDate": "2027-01-05",
    "news": "injury",
-   "checks": 2881,
+   "checks": 2882,
    "since": "2026-12-19T21:40:34Z",
    "was": "Questionable",
    "confirmed": true
@@ -2522,7 +2526,7 @@
    "updated": "2026-12-27T21:19Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 5589,
+   "checks": 5590,
    "since": "2026-12-06T21:20:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -2538,7 +2542,7 @@
    "updated": "2026-12-17T19:26Z",
    "returnDate": "2027-02-26",
    "news": "injury",
-   "checks": 3739,
+   "checks": 3740,
    "since": "2026-12-15T16:00:34Z",
    "confirmed": true
   },
@@ -2553,7 +2557,7 @@
    "updated": "2027-01-01T00:13Z",
    "returnDate": "2027-01-04",
    "news": null,
-   "checks": 5816,
+   "checks": 5817,
    "since": "2026-12-05T21:35:31Z",
    "was": "Questionable",
    "confirmed": true
@@ -2569,7 +2573,7 @@
    "updated": "2027-01-01T00:09Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 271,
+   "checks": 272,
    "since": "2027-01-01T00:15:32Z",
    "confirmed": true
   },
@@ -2584,7 +2588,7 @@
    "updated": "2027-01-01T00:06Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 271,
+   "checks": 272,
    "since": "2027-01-01T00:15:32Z",
    "was": "Questionable",
    "confirmed": true
@@ -2600,7 +2604,7 @@
    "updated": "2027-01-01T00:02Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 707,
+   "checks": 708,
    "since": "2026-12-30T00:20:41Z",
    "was": "Questionable",
    "confirmed": true
@@ -2616,7 +2620,7 @@
    "updated": "2026-12-31T16:39Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 353,
+   "checks": 354,
    "since": "2026-12-31T16:45:36Z",
    "confirmed": true
   },
@@ -2631,7 +2635,7 @@
    "updated": "2026-12-31T16:25Z",
    "returnDate": "2027-01-02",
    "news": null,
-   "checks": 357,
+   "checks": 358,
    "since": "2026-12-31T16:25:36Z",
    "confirmed": true
   },
@@ -2646,7 +2650,7 @@
    "updated": "2026-12-26T20:06Z",
    "returnDate": "2027-01-04",
    "news": "injury",
-   "checks": 3719,
+   "checks": 3720,
    "since": "2026-12-15T17:40:35Z",
    "was": "Questionable",
    "confirmed": true
@@ -2662,7 +2666,7 @@
    "updated": "2027-01-02T02:47Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 32,
+   "checks": 33,
    "since": "2027-01-02T02:56:03Z",
    "was": "Out",
    "confirmed": true
@@ -2678,7 +2682,7 @@
    "updated": "2026-12-31T23:28Z",
    "returnDate": "2027-01-05",
    "news": null,
-   "checks": 549,
+   "checks": 550,
    "since": "2026-12-30T19:15:37Z",
    "was": "Questionable",
    "confirmed": true
@@ -2694,7 +2698,7 @@
    "updated": "2026-12-31T23:06Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 763,
+   "checks": 764,
    "since": "2026-12-29T19:06:33Z",
    "confirmed": true
   },
@@ -2709,7 +2713,7 @@
    "updated": "2026-12-31T21:49Z",
    "returnDate": "2027-01-03",
    "news": null,
-   "checks": 564,
+   "checks": 565,
    "since": "2026-12-30T18:00:36Z",
    "was": "Questionable",
    "confirmed": true
@@ -2725,7 +2729,7 @@
    "updated": "2026-12-29T18:35Z",
    "returnDate": "2027-01-15",
    "news": null,
-   "checks": 766,
+   "checks": 767,
    "since": "2026-12-29T18:51:32Z",
    "confirmed": true
   },
@@ -2740,7 +2744,7 @@
    "updated": "2026-10-28T18:38Z",
    "returnDate": "2027-02-25",
    "news": "status",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-10-28T18:38Z",
    "confirmed": true
   },
@@ -2755,7 +2759,7 @@
    "updated": "2026-07-30T20:11Z",
    "returnDate": "2027-04-02",
    "news": "injury",
-   "checks": 13440,
+   "checks": 13441,
    "since": "2026-07-30T20:11Z",
    "confirmed": true
   }
@@ -243627,19 +243631,19 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2027-01-02T05:31:03Z",
+   "fetchedAt": "2027-01-02T05:36:03Z",
    "ok": true,
    "count": 132
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2027-01-02T05:31:02Z",
+   "fetchedAt": "2027-01-02T05:36:03Z",
    "ok": true,
    "count": 10
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2027-01-02T05:31:02Z",
+   "fetchedAt": "2027-01-02T05:36:03Z",
    "ok": true,
    "nba": "failed: HTTP Error 404: Not Found",
    "espn": "0 team starting fives from box scores"
