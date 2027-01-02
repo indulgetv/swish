@@ -5,7 +5,7 @@
   "errors": [],
   "lastFullAt": "2027-01-01T14:00:47Z",
   "season": 2027,
-  "writtenAt": "2027-01-02T02:41:03Z"
+  "writtenAt": "2027-01-02T02:42:17Z"
  },
  "games": [
   {
@@ -26,10 +26,10 @@
    "home": "DET",
    "tipoff": "2027-01-02T00:30Z",
    "state": "in",
-   "status": "7:54 - 4th",
+   "status": "7:38 - 4th",
    "completed": false,
    "awayScore": "93",
-   "homeScore": "102",
+   "homeScore": "104",
    "espnLine": null
   },
   {
@@ -40,7 +40,7 @@
    "state": "in",
    "status": "7:13 - 4th",
    "completed": false,
-   "awayScore": "81",
+   "awayScore": "84",
    "homeScore": "103",
    "espnLine": null
   },
@@ -73,16 +73,12 @@
    "away": "BOS",
    "home": "UTA",
    "tipoff": "2027-01-02T02:30Z",
-   "state": "pre",
-   "status": "1/1 - 9:30 PM EST",
+   "state": "in",
+   "status": "11:04 - 1st",
    "completed": false,
-   "awayScore": "0",
-   "homeScore": "0",
-   "espnLine": {
-    "details": "BOS -9.5",
-    "overUnder": 224.5,
-    "provider": "DraftKings"
-   }
+   "awayScore": "5",
+   "homeScore": "3",
+   "espnLine": null
   }
  ],
  "teams": {
@@ -1339,7 +1335,7 @@
    "statusFrom": "report",
    "news": "status",
    "checks": 1,
-   "since": "2027-01-02T02:41:03Z",
+   "since": "2027-01-02T02:42:17Z",
    "confirmed": true
   },
   {
@@ -248777,22 +248773,21 @@
   },
   "injuries": {
    "source": "ESPN injuries",
-   "fetchedAt": "2027-01-02T02:41:03Z",
+   "fetchedAt": "2027-01-02T02:42:17Z",
    "ok": true,
    "count": 133
   },
   "games": {
    "source": "ESPN scoreboard",
-   "fetchedAt": "2027-01-02T02:41:02Z",
+   "fetchedAt": "2027-01-02T02:42:16Z",
    "ok": true,
    "count": 6
   },
   "lineups": {
    "source": "NBA.com daily lineups (experimental) + ESPN box scores",
-   "fetchedAt": "2027-01-02T02:41:02Z",
+   "fetchedAt": "2027-01-02T02:42:16Z",
    "ok": true,
-   "nba": "ok: 2 team lineups posted",
-   "espn": "0 team starting fives from box scores"
+   "espn": "2 team starting fives from box scores"
   },
   "players": {
    "source": "ESPN game logs",
@@ -249148,56 +249143,46 @@
    "away": {
     "starters": [
      {
-      "name": "Jordan Walsh",
-      "pos": "SG"
+      "name": "Paul George"
      },
      {
-      "name": "Paul George",
-      "pos": "SF"
+      "name": "Neemias Queta"
      },
      {
-      "name": "Derrick White",
-      "pos": "PG"
+      "name": "Derrick White"
      },
      {
-      "name": "Baylor Scheierman",
-      "pos": "PF"
+      "name": "Baylor Scheierman"
      },
      {
-      "name": "Neemias Queta",
-      "pos": "C"
+      "name": "Jordan Walsh"
      }
     ],
-    "status": "confirmed",
-    "source": "NBA.com",
-    "fetchedAt": "2027-01-02T02:41:02Z"
+    "status": "started",
+    "source": "ESPN box score",
+    "fetchedAt": "2027-01-02T02:42:16Z"
    },
    "home": {
     "starters": [
      {
-      "name": "Josh Okogie",
-      "pos": "SG"
+      "name": "Lauri Markkanen"
      },
      {
-      "name": "Svi Mykhailiuk",
-      "pos": "SF"
+      "name": "Jaren Jackson Jr."
      },
      {
-      "name": "Keyonte George",
-      "pos": "PG"
+      "name": "Svi Mykhailiuk"
      },
      {
-      "name": "Lauri Markkanen",
-      "pos": "PF"
+      "name": "Josh Okogie"
      },
      {
-      "name": "Jaren Jackson Jr.",
-      "pos": "C"
+      "name": "Keyonte George"
      }
     ],
-    "status": "confirmed",
-    "source": "NBA.com",
-    "fetchedAt": "2027-01-02T02:41:02Z"
+    "status": "started",
+    "source": "ESPN box score",
+    "fetchedAt": "2027-01-02T02:42:16Z"
    }
   }
  },
